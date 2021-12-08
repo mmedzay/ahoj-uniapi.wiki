@@ -2,7 +2,7 @@ Pre zobrazenie a prekreslenie produktového mini baneru služby KTZo30d na stran
 základné informácie o ponuke na nákup tovaru s možnosťou odkladu platby za tovar o počet
 dní definovaných obchodnými podmienkami Poskytovateľa je nutné vykonať niežšie uvedené kroky:
 * Inicializovať JavaScript objekt Ahoj
-* Realizovať volanie API Ahoj metódy [/calculation](Ahoj-API-Endpointy#Calculation), ktorá pre konečnú cenu produktu vráti sadu finančných parametrov pôžičky v objekte `CalculatedProduct`.
+* Realizovať volanie API Ahoj metódy [/calculation](Ahoj-API-Endpointy#Calculation), ktorá pre sumu jednotkovej ceny za tovar a všetkých zvolených doplnkových služieb produktu (Suma je uvádzaná v EUR s DPH) vráti sadu finančných parametrov pôžičky v objekte `CalculatedProduct`.
 * Pre vykreslenie produktového mini banneru použijeme metódu [Ahoj.renderProductBanner](https://github.com/TomasJendek/ahoj-uniapi/wiki/renderProductBanner), kde na vstupe vložíme výsledok kalkulácie produktu z predošlého volania - objekt `CalculatedProduct`.
 
 ##### Príklad: Generovanie banneru produktu
