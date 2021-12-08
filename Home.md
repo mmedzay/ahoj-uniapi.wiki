@@ -1,6 +1,7 @@
 # Sprievodca integráciou Ahoj UNI API rozhrania
-Sprievodca integráciou je určený pre registrovaných partnerov spoločnosti Amico
-Finance a.s., ktorí prevádzkujú elektronický obchod.
+Tento dokument slúži ako podklad pre integráciu registrovaných partnerov spoločnosti Amico
+Finance a.s., ktorí prevádzkujú obchodné miesto na ktorom sa má poskytovať služba „Kúp teraz, zaplať o 30 dní“.
+
 
 ## Definícia pojmov a skratiek ##
 | Skratka | Popis |
@@ -13,7 +14,7 @@ Finance a.s., ktorí prevádzkujú elektronický obchod.
 | Obchodné miesto | Elektronická služba spostredkujúca KTZo30d |
 | Ahoj.js  | Ahoj JavaScript-ová knižnica |
 
-Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prostriedkov na výmenu informácií medzi Ahoj API, Ahoj.js knižnicou a online službou obchodníka za účelom realizácie poskytnutia služby KTZo30d. Technicky je integrácia realizovaná kombináciou volaní na API Ahoj a použitím JavaScript knižnice Ahoj.js na client site strane integrátora.
+Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prostriedkov na výmenu informácií medzi Ahoj API, Ahoj.js knižnicou a obchodným miestom za účelom realizácie poskytnutia služby KTZo30d. Technicky je integrácia realizovaná kombináciou volaní na API Ahoj a použitím JavaScript knižnice Ahoj.js na client site strane integrátora.
 
 
 
