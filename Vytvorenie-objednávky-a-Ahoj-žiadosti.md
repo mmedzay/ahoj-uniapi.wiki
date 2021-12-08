@@ -6,6 +6,6 @@ prostredníctvom služby KTZo30d je nutné vykonať nasledovné kroky:
 * Integrátor zavolá API Ahoj metódu /application/{applicationInfo.contractNumber}/application-url. Kde na vstupe vloží výsledok predošlého volania - `ApplicationInfo.contractNumber` (pridelené číslo žiadosti/budúcej zmluvy)  Súčasťou výstupných parametrov volania /application je URL odkaz,
   prostredníctvom ktorého sa zobrazuje iframe s obrazovkou obsahujúcou formulár s predvyplnenými fakturačnými údajmi Zákazníka
   z objednávky uskutočnenej na strane integrátora.
-
+* Realizovať volanie Ahoj.openApplicationIframe 
 
 ![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/checkout-sequence-diagram.png)
