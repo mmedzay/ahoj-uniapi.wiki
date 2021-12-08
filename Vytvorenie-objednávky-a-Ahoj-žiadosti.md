@@ -8,5 +8,5 @@ prostredníctvom služby KTZo30d je nutné vykonať nasledovné kroky:
 definovanú vo vstupných parametroch metódy [/application](Ahoj-API-Endpointy#Application) (completionUrl alebo terminationUrl).
 
 
-#### Sekvenčný diagram vytvorenia objednávky a Ahoj žiadosti:
+#### Sekvenčný diagram zobrazenia platobných metód, vytvorenia objednávky a Ahoj žiadosti:
 ![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/checkout-sequence-diagram.png)
