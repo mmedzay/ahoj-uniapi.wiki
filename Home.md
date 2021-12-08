@@ -10,6 +10,7 @@ Finance a.s., ktorí prevádzkujú elektronický obchod.
 | KTZo30d  | Služba Ahoj „Kúp teraz, zaplať o 30 dní“. | 
 | API Ahoj  | Application Programming Interface – aplikačné programové REST rozhranie back-endových služieb Ahoj|
 | Integrátor  | Osoba na strane obchodníka, ktorá implementuje integráciu Ahoj UNI API rozhrania |
+| Obchodné miesto | Elektronická služba spostredkujúca KTZo30d |
 | Ahoj.js  | Ahoj JavaScript-ová knižnica |
 
 Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prostriedkov na výmenu informácií medzi Ahoj API, Ahoj.js knižnicou a online službou obchodníka za účelom realizácie poskytnutia služby KTZo30d. Technicky je integrácia realizovaná kombináciou volaní na API Ahoj a použitím JavaScript knižnice Ahoj.js na client site strane integrátora.
