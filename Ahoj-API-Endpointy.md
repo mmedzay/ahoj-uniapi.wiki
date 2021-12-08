@@ -142,14 +142,15 @@ Array of [`CalculatedProduct`]: Objekt reprezentuje finančné parametre pre pro
 
 #### Príklad volania:
 
-`POST https://api.test.psws.xyz/eshop/{businessPlace}/calculation/`
-
-```json
+```
 POST /eshop/{businessPlace}/calculation
 Content-Type: application/json
 Accept: application/json
-API_KEY: ...
-        
+API_KEY: {}
+```
+
+
+```json        
 {
    "amount": 900,
    "depositAmount": 100,
