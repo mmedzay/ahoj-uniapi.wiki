@@ -3,7 +3,7 @@ základné informácie o ponuke na nákup tovaru s možnosťou odkladu platby za
 dní definovaných obchodnými podmienkami Poskytovateľa je nutné vykonať niežšie uvedené kroky:
 * [Inicializovať JavaScript objekt Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
 * Realizovať volanie API Ahoj metódy [/calculation](Ahoj-API-Endpointy#Calculation), ktorá pre sumu jednotkovej ceny za tovar a všetkých zvolených doplnkových služieb produktu (Suma je uvádzaná v EUR s DPH) vráti sadu finančných parametrov pôžičky v objekte `CalculatedProduct`.
-* Pre vykreslenie/prekreslenie (pri aktualizácii ceny, alebo pridaní doplnkových služieb) produktového mini banneru použijeme metódu [Ahoj.renderProductBanner](https://github.com/TomasJendek/ahoj-uniapi/wiki/renderProductBanner), kde na vstupe vložíme výsledok kalkulácie produktu z predošlého volania - objekt `CalculatedProduct` a selector pozície v HTML stránke integrátora pre zobrazenie obsahu produktového mini baneru .
+* Pre vykreslenie/prekreslenie (pri aktualizácii ceny, alebo pridaní doplnkových služieb) produktového mini banneru použijeme metódu [Ahoj.renderProductBanner](renderProductBanner), kde na vstupe vložíme výsledok kalkulácie produktu z predošlého volania - objekt `CalculatedProduct` a selector pozície v HTML stránke integrátora pre zobrazenie obsahu produktového mini baneru .
 
 ##### Príklad: Generovanie banneru produktu
 
