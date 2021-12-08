@@ -1,16 +1,18 @@
 ## Inštalácia a inicializácia Ahoj UNI API rozhrania
-Ahoj UNI API rozhranie je realizované pomocou kombinácie volaní **API Ahoj** (REST-ové API) a **Ahoj.js** JavaSkriptovou knižnicou. 
+Ahoj UNI API rozhranie je realizované pomocou kombinácie volaní **API Ahoj** (REST-ové API) a **Ahoj.js** JavaSkript-ovou knižnicou. 
 Ahoj UNI API rozhranie umožňuje napríklad:
 * [Zobrazenie produktového banneru](Zobrazenie-produktového-banneru)
 * [Zobrazenie platobných metód](Zobrazenie-platobných-metód)
 * [Vytvorenie objednávky a Ahoj žiadosti](Vytvorenie-objednávky-a-Ahoj-žiadosti)
 
+## Používania Ahoj API
 Pri používaní volaní na **Ahoj API** je potrebné:
 * Prístup k API_KEY - autorizačný kľúč predajného miesta
 * V testovacom prostredí nastaviť BASE_URL = https://api.test.psws.xyz
 * V produkčnom prostredí nastaviť BASE_URL = https://api.ahojsplatky.sk
 * Každé HTTPS volanie Ahoj API musí obsahovať hlavičku (header) a v nej parameter API_KEY. Zodpovednosť pri používaní API_KEY je na strane integrátora. 
 
+## Inštalácia a inicializácia Ahoj.js
 Pre inicializáciu knižnice **Ahoj.js** je potrebné :
 * Importovanie JavaScript skriptu ahoj.min.js do kódu hlavičky stránky.
 * Importovanie CSS súboru ahoj.min.css do kódu hlavičky stránky.
