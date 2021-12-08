@@ -4,6 +4,13 @@ ____
 
 Metóda pre získanie dostupnosti konkrétnej produktovej akcie pre konečnú sumu.
 
+Metóda overuje či suma objednávky (spolu s doplnkovými službami k tovaru -
+poistenie, predĺžená záruka a pod.) vyhovuje intervalu medzi minimálnou a maximálnou
+sumou objednávky, ktorý definujú parametre minGoodsPrice a maxGoodsPrice nasledovne:
+`minGoodsPrice <= suma objednávky <= maxGoodsPrice`
+Do sumy objednávky sa nezapočítavajú náklady spojené s prepravou tovaru (poštovné, balné
+a pod.).
+
 #### Použitie
 ```javascript
 const productFinalPrice = 123.45;
