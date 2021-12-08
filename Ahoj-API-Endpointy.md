@@ -18,7 +18,10 @@ Array of [`PaymentMethod`]: Objekt reprezentuje platobnú metódu dostupnú pre 
 
 #### Príklad volania:
 
-`GET https://api.test.psws.xyz/eshop/TEST_ESHOP/product/payment-methods`
+`GET /eshop/{businessPlace}/product/payment-methods
+Content-Type: */*
+Accept: application/json
+API_KEY: {}`
 
 #### Príklad návratovej hodnoty:
 
