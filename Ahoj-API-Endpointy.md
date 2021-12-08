@@ -153,8 +153,8 @@ API_KEY: {}
 ```json        
 {
   {
-  "depositAmount" : 100,
-  "instalmentCount" : 12,
+  "depositAmount" : 0,
+  "instalmentCount" : 3,
   "promotion" : {
     "code" : "SP_SPLIT_IT"
   },
