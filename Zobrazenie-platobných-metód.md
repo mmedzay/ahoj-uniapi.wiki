@@ -6,21 +6,53 @@ strane integrátora sa realizujú nasledovné kroky:
 * Pre vykreslenie/prekreslenie opisu pratobnej metódy použijeme metódu [Ahoj.renderPaymentMethodDescription](renderPaymentMethodDescription). 
 
 
-#### Príklad zobrazenia platobných metód
-```javascript
-const productFinalPrice = 123.45;
-const availablePromotions = ahoj.getAvailablePromotions(); // list of all available promotions
+# Príklad: Generovanie popisu platobnej metódy
+____
 
-availablePromotions.forEach(availablePromotion => {
-    const {disabled} = ahoj.getPromotionAvailability(promotion, productFinalPrice);
+```html
+<div class="checkout">
+    <div class="form-control">
+        <input type="radio" name="paymentMethod" value="card" checked>
+    </div>
+    <div class="form-control" data-ahoj-payment-method="DP_DEFER_IT">
+        <input type="radio" name="paymentMethod" value="DP_DEFER_IT">
+        <div class="ahoj-description"></div>
+    </div>
+    <div class="form-control" data-ahoj-payment-method="SP_SPLIT_IT">
+        <input type="radio" name="paymentMethod" value="SP_SPLIT_IT">
+        <div class="ahoj-description"></div>
+    </div>
+</div>
+
+<script>
+    const cart = {finalPrice: 123.45};
+
+    // objekt potrebný na vygenerovanie popisu platobnej metódy
+    const checkoutPayload = {
+        fullPrice: cart.finalPrice,
+        calculatedProduct: {
+            /** tu bude výsledok kalkulácie produktu **/
+        }
+    };
+
+    // získame si pole dostupných platobných metód (bezohľadu na cenu)
+    const availablePromotions = ahoj.getAvailablePromotions();
     
-    // if promotion is not available for given price, disable it
-    if (disabled) {
-        const promotionCode = availablePromotion.code;
-        const promotionRadioInput = document.querySelector(`input[name="payment-option-${promotionCode}"]`);
-        promotionRadioInput.setAttribute('disabled', true);
-    }
-});
+    // pre každú dostupnú platobnú metódu (produktovú akciu) vygeneruj popis platobnej metódy
+    availablePromotions.forEach(promotion => {
+        const $formControl = $(`[data-ahoj-payment-method="${promotion.code}"]`);
+
+        // ak platobná metóda nie je k dispozícii pre danú cenu, deaktivuj ju vo formulári
+        const {disabled} = ahoj.getPromotionAvailability(promotion, cart.finalPrice);
+        if (disabled) {
+            $formControl.querySelector("input[name='paymentMethod']").setAttribute("disabled", "disabled");
+        }
+        
+        // vygeneruj popis platobnej metódy vnútri .ahoj-description
+        const $description = $formControl.querySelector(".ahoj-description");
+        ahoj.renderPaymentMethodDescription($description, checkoutPayload, promotion.code);
+    });
+</script>
 ```
 
 #### Príklad zobrazenia platobných metód na stránke košíka/podkladne
