@@ -1,2 +1,2 @@
-1. [Homepage](home)
-2. XXX
+1. [Inštalácia a inicializácia](home)
+2. [Ahoj API Endpointy](Ahoj-API-Endpointy)
