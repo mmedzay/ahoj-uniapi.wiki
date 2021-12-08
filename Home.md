@@ -1,6 +1,6 @@
 # Sprievodca integráciou Ahoj UNI API rozhrania
 Tento dokument slúži ako podklad pre integráciu registrovaných partnerov spoločnosti Amico
-Finance a.s., ktorí prevádzkujú obchodné miesto na ktorom sa má poskytovať služba „Kúp teraz, zaplať o 30 dní“.
+Finance a.s., ktorí prevádzkujú obchodné miesto na ktorom sa má poskytovať služba „Kúp teraz, zaplať o 30 dní“ a chcú využiť platformovo nezávislú implementáciu.
 
 
 ## Definícia pojmov a skratiek ##
