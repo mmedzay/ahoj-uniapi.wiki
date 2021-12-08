@@ -18,3 +18,6 @@ availablePromotions.forEach(availablePromotion => {
     }
 });
 ```
+
+#### Príklad zobrazenia platobných metód
+![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/payment-methods-boxes.png)
