@@ -2,7 +2,7 @@ Na odoslanie žiadosti zo strany integrátora pre zaplatenie tovaru z objednávk
 prostredníctvom služby KTZo30d je nutné vykonať nasledovné kroky:
 * Inicializovať JavaScript objekt Ahoj
 * Po vytvorení objednávky Zákazníkom integrátor validuje vstupy od Klienta 
-* Integrátor zavolá API Ahoj metódu /application so vstupmi z objednávky doplnené o konfiguračné údaje potrebné pre spracovanie požiadavky na strane API Ahoj. Detailný popis vstupných argumentov je dostupný tu: /application.
+* Integrátor zavolá API Ahoj metódu [/application](Ahoj-API-Endpointy#Application) so vstupmi z objednávky doplnené o konfiguračné údaje potrebné pre spracovanie požiadavky na strane API Ahoj. Detailný popis vstupných argumentov je dostupný tu: [/application](Ahoj-API-Endpointy#Application).
 * Integrátor zavolá API Ahoj metódu /application/{applicationInfo.contractNumber}/application-url. Kde na vstupe vloží výsledok predošlého volania - `ApplicationInfo.contractNumber` (pridelené číslo žiadosti/budúcej zmluvy)  Súčasťou výstupných parametrov volania /application je `applicationUrl` - URL odkaz, prostredníctvom ktorého sa zobrazuje iframe s obrazovkou obsahujúcou formulár s predvyplnenými fakturačnými údajmi Zákazníka z objednávky uskutočnenej na strane integrátora.
 * Realizovať volanie metódy [Ahoj.openApplicationIframe](openApplicationIframe), ktorá ako vstup použije parameter `applicationUrl` z predošlého volania. Metóda vykreslí iframe s obrazovkou obsahujúcou formulár.  
 
