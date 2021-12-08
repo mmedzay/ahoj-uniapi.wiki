@@ -3,7 +3,7 @@ Ahoj UNI API rozhranie je realizované pomocou kombinácie volaní **API Ahoj** 
 Ahoj UNI API rozhranie umožňuje napríklad:
 * [Zobrazenie produktového banneru](Zobrazenie-produktového-banneru)
 * [Zobrazenie platobných metód](Zobrazenie-platobných-metód)
-1. [Vytvorenie objednávky a Ahoj žiadosti](Vytvorenie-objednávky-a-Ahoj-žiadosti)
+* [Vytvorenie objednávky a Ahoj žiadosti](Vytvorenie-objednávky-a-Ahoj-žiadosti)
 
 Pri používaní volaní na **Ahoj API** je potrebné:
 * Prístup k API_KEY - autorizačný kľúč predajného miesta
