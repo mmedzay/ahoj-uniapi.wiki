@@ -1,5 +1,5 @@
 Pre účel získania dostupných platobných metód pre daný obsah nákupného košíka sa realizujú nasledovné kroky:
-* Volanie metódy Ahoj.getAvailablePromotions, ktorá vráti zoznam dostupných produktových akcií e-shopu - array of `Promotion`. Metóda vracia všetky dostupné produktové akcie dostupné pre e-shop, bezohľadu na to, či sú k dispozozícii pre určitú konečnú sumu produktu. 
+* Volanie metódy [Ahoj.getAvailablePromotions](getAvailablePromotions), ktorá vráti zoznam dostupných produktových akcií e-shopu - array of `Promotion`. Metóda vracia všetky dostupné produktové akcie dostupné pre e-shop, bezohľadu na to, či sú k dispozozícii pre určitú konečnú sumu produktu. 
 * Volanie metódy [Ahoj.getPromotionAvailability](getPromotionAvailability), ktorá vypočíta dostupnosť produktovej akcie pre konečnú sumu.  Vstupnými parametrami metódy je: objekt `Promotion` z výstuppu ptedošlej metódy a konečná suma nákupného košíka. 
 
 #### Príklad zobrazenia platobných metód
