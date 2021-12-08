@@ -21,6 +21,8 @@ dní definovaných obchodnými podmienkami Poskytovateľa je nutné vykonať nie
 </script>
 ```
 
+#### Ukážka produktového mini banneru:
+![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/broduct-banner.png)
 
 
 #### Sekvenčný diagram zobrazenia produktového banneru:
