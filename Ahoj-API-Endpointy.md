@@ -392,3 +392,37 @@ API_KEY: example123apikey
 
 ```
 Detailný opis metódy nájdete v [API dokumentácii](/).
+
+### Application-url
+`[GET] /eshop/application/{contractNumber}/application-url`
+
+Metóda slúžiaca na získanie URL linky pre zobrazenie formulára editácie žiadosti, resp. súvisiacich akcií nad žiadosťou podľa jej stavu.
+
+#### Vstupné parametre
+
+| Názov | Typ | Popis | Povinný |
+|:-------|:---------:|:------|:------|
+| API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
+| contractNumber | path | Číslo zmluvy resp. žiadosti | Áno |
+
+
+#### Návratová hodnota
+ String `applicationJson`: URL link pre zobrazenie iframe formuláru
+
+
+#### Príklad volania:
+
+```
+GET /eshop/application/1234354433}/application-url
+Content-Type: */*
+Accept: application/json
+API_KEY: example123apikey
+```
+
+#### Príklad návratovej hodnoty:
+
+```text
+https://eshop.test.psws.xyz/dp/ziadost/2112000108?cn=2112000108&cislooz=TEST_ESHOP&sign=B4143920DF57347D&earlyTerminationUrl=%2F&completionUrl=%2F
+```
+Detailný opis metódy nájdete v [API dokumentácii](/).
+
