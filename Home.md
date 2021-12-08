@@ -25,7 +25,7 @@ Pri používaní volaní na Ahoj API je potrebné:
 Pre inicializáciu knižnice Ahoj.js je potrebné :
 * Importovanie JavaScript skriptu ahoj.min.js do kódu hlavičky stránky.
 * Importovanie CSS súboru ahoj.min.css do kódu hlavičky stránky.
-* Realizovať volanie API Ahoj metódy [/payment-methods](#Payment-methods) ktorej výstupom je zoznam dostupných platobných metód `paymentMethods`.
+* Realizovať volanie API Ahoj metódy [/payment-methods](/Ahoj-API-Endpointy#Payment-methods) ktorej výstupom je zoznam dostupných platobných metód `paymentMethods`.
 * Vytvoriť JavaScript-ový objekt Ahoj pomocou konfigurácie, ktorá obsahuje zoznam dostupných platobných metód z predošlého volania API Ahoj .
 
 #### Príklad inicializácie Ahoj.js
