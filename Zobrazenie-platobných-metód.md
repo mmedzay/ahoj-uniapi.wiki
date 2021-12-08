@@ -2,3 +2,19 @@ Pre účel získania dostupných platobných metód pre daný obsah nákupného 
 * Volanie metódy Ahoj.getAvailablePromotions, ktorá vráti zoznam dostupných produktových akcií e-shopu - array of `Promotion`. Metóda vracia všetky dostupné produktové akcie dostupné pre e-shop, bezohľadu na to, či sú k dispozozícii pre určitú konečnú sumu produktu. 
 * Volanie metódy Ahoj.getPromotionAvailability, ktorá vypočíta dostupnosť produktovej akcie pre konečnú sumu.  Vstupnými parametrami metódy je: objekt `Promotion` z výstuppu ptedošlej metódy a konečná suma nákupného košíka. 
 
+#### Príklad zobrazenia platobných metód
+```javascript
+const productFinalPrice = 123.45;
+const availablePromotions = ahoj.getAvailablePromotions(); // list of all available promotions
+
+availablePromotions.forEach(availablePromotion => {
+    const {disabled} = ahoj.getPromotionAvailability(promotion, productFinalPrice);
+    
+    // if promotion is not available for given price, disable it
+    if (disabled) {
+        const promotionCode = availablePromotion.code;
+        const promotionRadioInput = document.querySelector(`input[name="payment-option-${promotionCode}"]`);
+        promotionRadioInput.setAttribute('disabled', true);
+    }
+});
+```
