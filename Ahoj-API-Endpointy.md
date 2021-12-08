@@ -220,6 +220,9 @@ Detailný opis metódy nájdete v [API dokumentácii](/).
 Metóda slúži na odoslanie žiadosti zo strany integrátora pre zaplatenie tovaru z objednávky
 prostredníctvom služby KTZo30d. Integrátor volá službu následne po potvrdení objednávky Zákazníkom na obrazovke „Výber platby v E-shope“.
 
+Vstupom do metódy sú fakturačné údaje Zákazníka, zoznam objednaných tovarov a služieb vrátane počtu kusov a jednotkových cien, cien prípadných
+doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Služba KTZo30d vyžaduje aby objednaný tovar bol doručený jednorázovo (t.j. nesmie byť rozdelený do viacerých dodávok).
+
 #### Vstupné parametre
 
 | Názov | Typ | Popis | Povinný |
