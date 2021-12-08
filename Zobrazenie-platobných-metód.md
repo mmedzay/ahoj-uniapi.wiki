@@ -19,5 +19,5 @@ availablePromotions.forEach(availablePromotion => {
 });
 ```
 
-#### Príklad zobrazenia platobných metód
+#### Príklad zobrazenia platobných metód na stránke košíka/podkladne
 ![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/payment-methods-boxes.png)
