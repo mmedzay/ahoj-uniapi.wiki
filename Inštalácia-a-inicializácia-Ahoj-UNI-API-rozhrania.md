@@ -2,7 +2,7 @@
 Pri používaní volaní na Ahoj API je potrebné:
 * V testovacom prostredí nastaviť BASE_URL = https://api.test.psws.xyz
 * V produkčnom prostredí nastaviť BASE_URL = https://api.ahojsplatky.sk
-* Každé HTTPS volanie Ahoj API musí obsahovať hlavičku (header) a v nej parameter API_KEY. Zodpovednosť pri používaní API_KEY je na strane integrátora. API_KEY bude dodaný zo strany Ahoj TBD.
+* Každé HTTPS volanie Ahoj API musí obsahovať hlavičku (header) a v nej parameter API_KEY. Zodpovednosť pri používaní API_KEY je na strane integrátora. 
 
 Pre inicializáciu knižnice Ahoj.js je potrebné :
 * Importovanie JavaScript skriptu ahoj.min.js do kódu hlavičky stránky.
