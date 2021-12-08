@@ -217,7 +217,8 @@ Detailný opis metódy nájdete v [API dokumentácii](/).
 ### Application
 `[POST] /eshop/application`
 
-Vytvorenie žiadosti podľa vyplnených údajov na vstupe metódy. Vracia skrátené info o identifikácii a stave žiadosti.
+Metóda slúži na odoslanie žiadosti zo strany integrátora pre zaplatenie tovaru z objednávky
+prostredníctvom služby KTZo30d. Integrátor volá službu následne po potvrdení objednávky Zákazníkom na obrazovke „Výber platby v E-shope“.
 
 #### Vstupné parametre
 
@@ -268,6 +269,10 @@ Vytvorenie žiadosti podľa vyplnených údajov na vstupe metódy. Vracia skrát
 | product.goods[].additionalServices[].price  | cena doplnkovej služby v EUR s DPH, v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových  kupónov na danú položku | string  | áno | 
 | product.goods[].additionalServices[].typeText  | zrozumiteľný kód, názov, prípadne identifikátor typu doplnkovej služby – poistenie, predĺžená záruka, montáž a pod. | string  | nie |
 | product.goodsDeliveryCosts  | cena nákladov na dopravu tovaru v EUR s DPH, v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane  zľavových kupónov | decimal number  | áno |
+| state  | "DRAFT" - defaultný stav | string  | áno | 
+| salesChannel  | "ESHOP" - defaultný stav | string  | áno | 
+| eshopRegisteredCustomer  | Príznak registrovaného klienta e-shopu, nastavený na hodnotu „true“ ak eshop objednávku vypĺňal prihlásený registrovaný zákazník. | boolean  | áno | 
+| notificationCallbackUrl  | URL adresa notifikačného endpointu na strane partnera/predajne určená na notifikáciu pri zmene stavov žiadosti. | string  | áno | 
 
 
 #### Návratová hodnota
