@@ -371,41 +371,6 @@ API_KEY: example123apikey
     }
   },
   "businessPlace": "TEST_ESHOP",
-  "allowedProducts": [
-    {
-      "code": "DP_DEFER_IT",
-      "name": "Zaplať o 30 dní",
-      "description": "Nakúp teraz, splať o 30 dní",
-      "instalmentIntervalDays": 30,
-      "minGoodsPrice": 10,
-      "minGoodsItemPrice": 2,
-      "maxGoodsPrice": 300,
-      "maxGoodsPriceProspect": 300,
-      "deposit": {
-        "from": 0,
-        "to": 0,
-        "step": 0
-      },
-      "depositPercent": {
-        "from": 0,
-        "to": 0,
-        "step": 0
-      },
-      "instalmentCount": {
-        "from": 1,
-        "to": 1,
-        "step": 1
-      },
-      "loanAmount": {
-        "from": 10,
-        "to": 350
-      },
-      "productType": {
-        "code": "GOODS_DEFERRED_PAYMENT",
-        "name": "Kúp teraz, zaplať neskôr"
-      }
-    }
-  ],
   "completionUrl": "/",
   "terminationUrl": "/",
   "eshopRegisteredCustomer": false,
