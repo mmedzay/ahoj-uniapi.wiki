@@ -1,2 +1,2 @@
-1. [Homepage](https://gitlab.com/webgate/uni_plugin/-/tree/develop/public/docs)
+1. [Homepage](home)
 2. XXX
