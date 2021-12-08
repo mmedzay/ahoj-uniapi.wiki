@@ -1,6 +1,3 @@
-## Ahoj API endpointy
-
-<a name="api-payment-methods"></a>
 ### Payment-methods
 `[GET] /eshop/{businessPlace}/product/payment-methods`
 
