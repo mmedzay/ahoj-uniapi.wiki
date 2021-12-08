@@ -152,44 +152,16 @@ API_KEY: {}
 
 ```json        
 {
-   "amount": 900,
-   "depositAmount": 100,
-   "depositPercent": 0.1,
-   "instalmentCount": 12,
-   "promotion": {
-      "code": "SP_SPLIT_IT",
-      "name": "rozlož to",
-      "description": "3 bezúročné platby",
-      "instalmentIntervalDays": 1,
-      "minGoodsPrice": 50,
-      "minGoodsItemPrice": 20,
-      "maxGoodsPrice": 300,
-      "maxGoodsPriceProspect": 300,
-      "productType": {
-         "code": "GOODS_SPLIT_PAYMENT",
-         "name": "Rozlož to",
-         "instalmentDayOfMonth": 20
-      }
-   },
-   "goods": [
-      {
-         "price": 1000,
-         "totalPrice": 1000
-      }
-   ],
-   "instalment": {
-      "amount": 75,
-      "amountWithInsurance": 75,
-      "insuranceAmount": 0
-   },
-   "averageRpmn": 0,
-   "interest": 0,
-   "maxReward": 0,
-   "reward": 0,
-   "rpmn": 0,
-   "totalAmount": 900,
-   "totalAmountWithInsurance": 900,
-   "totalCosts": 0
+  {
+  "depositAmount" : 100,
+  "instalmentCount" : 12,
+  "promotion" : {
+    "code" : "SP_SPLIT_IT"
+  },
+  "goods" : [ {
+    "price" : 1000
+  } ]
+}
 }
 ```
 
