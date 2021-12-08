@@ -5,3 +5,19 @@ Pre zobrazenie a prekreslenie produktového mini banneru služby KTZo30d na stra
 
 #### Sekvenčný diagram zobrazenia produktového banneru:
 ![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/product-banner-sequence-diagram.png?raw=true)
+
+##### Príklad: Generovanie banneru produktu
+
+```html
+<div class="product-banner"></div>
+
+<script>
+    const productBannerPayload = {
+        fullPrice: /** konečná suma produktu **/,
+        calculatedProduct: {
+            /** sem je potrebné vložiť výsledok kalkulácie produktu **/
+        }
+    }
+    const productBannerRendered = ahoj.renderProductBanner(".product-banner", productBannerPayload);
+</script>
+```
