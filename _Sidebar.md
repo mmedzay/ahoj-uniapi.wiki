@@ -8,9 +8,12 @@
     * [calculation](Ahoj-API-Endpointy#Calculation)
     * [application](Ahoj-API-Endpointy#Application)
     * [application/{applicationInfo.contractNumber}/application-url](Ahoj-API-Endpointy#Application-url)
-
-
-
+1. Ahoj.js metódy
+    * [Ahoj.renderProductBanner](renderProductBanner)
+    * [Ahoj.renderPaymentMethodDescription](renderPaymentMethodDescription)
+    * [Ahoj.getAvailablePromotions](getAvailablePromotions)
+    * [Ahoj.getPromotionAvailability](getPromotionAvailability)
+    * [Ahoj.openApplicationIframe](openApplicationIframe)
 
 
 
