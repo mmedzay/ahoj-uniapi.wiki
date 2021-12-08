@@ -6,8 +6,7 @@ strane integrátora sa realizujú nasledovné kroky:
 * Pre vykreslenie/prekreslenie opisu pratobnej metódy použijeme metódu [Ahoj.renderPaymentMethodDescription](renderPaymentMethodDescription). 
 
 
-# Príklad: Generovanie popisu platobnej metódy
-____
+#### Príklad: Generovanie popisu platobnej metódy
 
 ```html
 <div class="checkout">
