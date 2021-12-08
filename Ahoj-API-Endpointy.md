@@ -19,10 +19,10 @@ Array of [`PaymentMethod`]: Objekt reprezentuje platobnú metódu dostupnú pre 
 #### Príklad volania:
 
 ```
-GET /eshop/{businessPlace}/product/payment-methods
+GET /eshop/TEST_SHOP/product/payment-methods
 Content-Type: */*
 Accept: application/json
-API_KEY: {}
+API_KEY: example123apikey
 ```
 
 
@@ -143,10 +143,10 @@ Array of [`CalculatedProduct`]: Objekt reprezentuje finančné parametre pre pro
 #### Príklad volania:
 
 ```
-POST /eshop/{businessPlace}/calculation
+POST /eshop/TEST_SHOP/calculation
 Content-Type: application/json
 Accept: application/json
-API_KEY: {}
+API_KEY: example123apikey
 ```
 
 
