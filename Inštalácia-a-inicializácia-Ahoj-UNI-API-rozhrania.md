@@ -5,7 +5,7 @@ Ahoj UNI API rozhranie umožňuje napríklad:
 * [Zobrazenie platobných metód](Zobrazenie-platobných-metód)
 * [Vytvorenie Ahoj žiadosti](Vytvorenie-objednávky-a-Ahoj-žiadosti)
 
-## Používania Ahoj API
+## Používanie Ahoj API
 Pri používaní volaní na **Ahoj API** je potrebné:
 * Prístup k autorizačnému kľúču predajného miesta (`API_KEY`). *Zodpovednosť nad týmto kľúčom je na strane integrátora*.
 * API Ahoj volania sa skladajú z `BASE_URL` napr. `https://api.test.psws.xyz` a špecifického endpointu napr. `/calculation`
