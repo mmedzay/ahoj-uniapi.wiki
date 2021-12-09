@@ -4,7 +4,8 @@ strane integrátora sa realizujú nasledovné kroky:
 * Realizácia HTTP volania typu POST na prístupový bod [/calculation](Ahoj-API-Endpointy#Calculation) API Ahoj, ktorého odpoveďou je sada finančných parametrov pôžičky (`CalculatedProduct`) pre sumu jednotkovej ceny za tovar a všetkých zvolených doplnkových služieb produktu (Suma je uvádzaná v EUR s DPH). Tento objekt neskôr používame pri vykreslení opisu platobnej metódy pomocou Ahoj.js metódy [Ahoj.renderPaymentMethodDescription](renderPaymentMethodDescription)
 * Volanie Ahoj.js metódy [Ahoj.getAvailablePromotions](getAvailablePromotions), ktorá vráti zoznam dostupných produktových akcií e-shopu - array of `Promotion`. Metóda vracia všetky dostupné produktové akcie dostupné pre e-shop, bezohľadu na to, či sú k dispozozícii pre určitú konečnú sumu produktu. 
 * Volanie Ahoj.js metódy [Ahoj.getPromotionAvailability](getPromotionAvailability), ktorá vypočíta dostupnosť produktovej akcie pre celkovú sumu objednaných tovarov. Vstupnými parametrami metódy je: objekt `Promotion` z výstupu predošlej metódy a celková suma objednaných tovarov (vrátane doplnkových služieb bez ceny nákladov na prepravu tovaru v EUR s DPH).
-* Pre vykreslenie alebo prekreslenie opisu platobnej metódy použijeme Ahoj.js metódu [Ahoj.renderPaymentMethodDescription](renderPaymentMethodDescription). 
+* Pre vykreslenie alebo prekreslenie popisu platobnej metódy použijeme Ahoj.js metódu [Ahoj.renderPaymentMethodDescription](renderPaymentMethodDescription). 
+* Pre vykreslenie názvu platobnej metódy použijeme Ahoj.js metódu [Ahoj.renderPaymentMethodTitle](renderPaymentMethodTitle). 
 
 
 #### Príklad: Generovanie popisu platobnej metódy
