@@ -46,3 +46,5 @@ Pre inicializáciu Ahoj.js je potrebné
     </script>
 </head>
 ```
+#### Diagram komponentov pre AHOJ UNI API rozhranie
+![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/component-diagram.png)
