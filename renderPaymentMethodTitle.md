@@ -2,7 +2,7 @@
 ____
 `Ahoj.renderPaymentMethodTitle(selector, promotionCode)`
 
-Metóda na vykreslenie názvu platobnej metódy.
+Metóda slúži na vykreslenie názvu platobnej metódy.
 
 #### Použitie
 ```html
