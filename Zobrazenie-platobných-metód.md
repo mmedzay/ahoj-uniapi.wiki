@@ -8,7 +8,7 @@ strane integrátora sa realizujú nasledovné kroky:
 * Pre vykreslenie názvu platobnej metódy použijeme Ahoj.js metódu [Ahoj.renderPaymentMethodTitle](renderPaymentMethodTitle). 
 
 
-#### Príklad: Generovanie popisu platobnej metódy
+#### Príklad: Generovanie názvu a popisu platobných metód
 
 ```html
 <div class="checkout">
@@ -16,10 +16,12 @@ strane integrátora sa realizujú nasledovné kroky:
         <input type="radio" name="paymentMethod" value="card" checked>
     </div>
     <div class="form-control" data-ahoj-payment-method="DP_DEFER_IT">
+        <span class="ahoj-title"></span>
         <input type="radio" name="paymentMethod" value="DP_DEFER_IT">
         <div class="ahoj-description"></div>
     </div>
     <div class="form-control" data-ahoj-payment-method="SP_SPLIT_IT">
+        <span class="ahoj-title"></span>
         <input type="radio" name="paymentMethod" value="SP_SPLIT_IT">
         <div class="ahoj-description"></div>
     </div>
@@ -49,11 +51,17 @@ strane integrátora sa realizujú nasledovné kroky:
             $formControl.querySelector("input[name='paymentMethod']").setAttribute("disabled", "disabled");
         }
         
+        // vygeneruj nadpis platobnej metody vnutri .ahoj-title
+        const $paymentMethodTitle = $formControl.querySelector('.ahoj-title');
+        ahoj.renderPaymentMethodTitle($paymentMethodTitle, promotion.code);
+        
         // vygeneruj popis platobnej metódy vnútri .ahoj-description
         const $description = $formControl.querySelector(".ahoj-description");
         ahoj.renderPaymentMethodDescription($description, checkoutPayload, promotion.code);
     });
 </script>
+```
+
 ```
 
 #### Príklad zobrazenia platobných metód na stránke košíka/podkladne
