@@ -1,4 +1,4 @@
-Pre zobrazenie a prekreslenie produktového mini baneru služby KTZo30d na strane integrátora (stránky detail produktu), ktorý obsahuje
+Pre zobrazenie a prekreslenie produktového mini baneru služby Ahoj platby na strane integrátora (stránky detail produktu), ktorý obsahuje
 základné informácie o ponuke na nákup tovaru s možnosťou odkladu platby za tovar o počet
 dní definovaných obchodnými podmienkami Poskytovateľa je nutné vykonať niežšie uvedené kroky:
 * [Inicializovať JavaScript objekt Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
