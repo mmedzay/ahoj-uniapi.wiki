@@ -9,6 +9,22 @@ param1: {
     }
 }
 ```
+#### Chybové odpovede
+
+| Kód | Podmienka | Typ | 
+|:-------|:---------:|:------|
+| 500  | Server Error | 	Error (JSON)   | 
+| 400  | Bad Request | 	Error (JSON)   | 
+
+#### Error 
+| Názov | Typ | Popis | 
+|:-------|:---------:|:------|
+| code  | string | 	kód chyby   | 
+| message  | string | 	popis chyby   | 
+
+
+
+
 
 ### Payment-methods
 `[GET] /eshop/{businessPlace}/product/payment-methods`
