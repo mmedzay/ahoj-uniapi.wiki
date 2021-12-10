@@ -1,15 +1,17 @@
 # Sprievodca integráciou Ahoj UNI API rozhrania
-Tento dokument slúži ako podklad pre integráciu registrovaných partnerov spoločnosti Amico
-Finance a.s., ktorí prevádzkujú obchodné miesto na ktorom sa má poskytovať služba „Kúp teraz, zaplať o 30 dní“ a chcú využiť platformovo nezávislú implementáciu.
-
+Tento dokument slúži ako podklad pre platformovo nezávislú integráciu registrovaných partnerov spoločnosti Ahoj, a.s., ktorí prevádzkujú obchodné miesto.
 
 ## Definícia pojmov a skratiek ##
 | Skratka | Popis |
 |:-------:|:---------|
-| Poskytovateľ  | Poskytovateľom Služby Ahoj „Kúp teraz, zaplať o 30 dní“ je Amico Finance, a.s. | 
-| Ahoj platby “Kúpteraz, zaplať neskôr”  | Súbor komerčných produktov Ahoj platby, poskytovaných spoločnosťou Ahoj, a. s. | 
+| Poskytovateľ  | Poskytovateľom produktov Ahoj platby je Ahoj, a. s | 
+| Ahoj platby “Kúp teraz, zaplať neskôr”  | Súbor komerčných produktov Ahoj platby, poskytovaných spoločnosťou Ahoj, a. s. | 
+| Ahoj platby „o 30 dní bez navýšenia“  |  Produkt zo súboru komerčných produktov Ahoj platby | 
+| Ahoj platby „v 3 platbách bez navýšenia“  |  Produkt zo súboru komerčných produktov Ahoj platby | 
 | API Ahoj  | Application Programming Interface – aplikačné programové REST rozhranie back-endových služieb Ahoj|
-| Integrátor  | Integrujúci partner |
+| Integrátor  | Prevádzkovateľ obchodného miesta ktorý realizuje integráciu s Ahoj UNI API rozhraním |
+| Klient  | Osoba, ktorá využíva Ahoj platby. Má aktívny účet Ahoj zóny |
+| Zákazník  | Osoba, ktorá využíva služby Obchodníka. |
 | Obchodné miesto | Elektronická služba spostredkujúca Ahoj platby |
 | Ahoj.js  | Ahoj JavaScript-ová knižnica |
 
