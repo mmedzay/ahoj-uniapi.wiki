@@ -1,4 +1,5 @@
 Pre účel zobrazenia platobných metód na strane integrátora je nutné realizovať nasledovné kroky:
+
 * [Inicializácia JavaScript objekt Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
 * Realizácia HTTP volania typu POST na prístupový bod [/calculation](Ahoj-API-Endpointy#Calculation) API Ahoj, ktorého odpoveďou je sada finančných parametrov pôžičky (`CalculatedProduct`) pre sumu jednotkovej ceny za tovar a všetkých zvolených doplnkových služieb produktu (Suma je uvádzaná v EUR s DPH). Tento objekt neskôr používame pri vykreslení opisu platobnej metódy pomocou Ahoj.js metódy [Ahoj.renderPaymentMethodDescription](renderPaymentMethodDescription)
 * Volanie Ahoj.js metódy [Ahoj.getAvailablePromotions](getAvailablePromotions), ktorá vráti zoznam dostupných produktových akcií pre obchodné miesto - array of `Promotion`. Metóda vracia všetky dostupné produktové akcie pre obchodné miesto, bezohľadu na to, či sú k dispozozícii pre určitú konečnú sumu produktu. 
