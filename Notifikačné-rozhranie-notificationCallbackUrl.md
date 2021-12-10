@@ -8,6 +8,16 @@ implementoval notifikačné rozhranie ako REST službu na uvedenom endpointe (no
 | businessPlace  | identifikátor E-shopu v rámci služieb produktov Ahoj platby pridelený v priebehu integrácie E-shopu (string) |  Áno |
 | contractNumber  | notifikovaný stav žiadosti (nadobúda hodnotu z Pluginu notifikácií uvedených nižšie) |  Áno |
 
+Zoznam notifikácií:
+
+| Názov  | Popis |  Ukončenie procesu |Akcia integrátora |
+|:-------|:------|:------|
+| REJECTED  | xx | áno | Ponuka iného spôsobu platby klientovi |
+| SIGNED  | xx | áno | Expedovať tovar |
+| CANCELLED  | xx | áno | Ponuka iného spôsobu platby klientovi |
+| DELETED  | xx | áno | Ponuka iného spôsobu platby klientovi |
+
+
 
 Výstupné parametre metódy: N/A
 Metóda neposkytuje žiadne výstupné parametre. Potvrdenie prijatia notifikácie je technicky realizované odoslaním HTTP kódu 200.
