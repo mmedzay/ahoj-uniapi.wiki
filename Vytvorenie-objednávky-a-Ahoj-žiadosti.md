@@ -1,5 +1,5 @@
 Na odoslanie žiadosti zo strany integrátora pre zaplatenie tovaru z objednávky
-prostredníctvom služby KTZo30d je nutné vykonať nasledovné kroky:
+prostredníctvom služby Ahoj platby je nutné vykonať nasledovné kroky:
 * [Inicializovať JavaScript objekt Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
 * Po vytvorení objednávky Zákazníkom integrátor validuje vstupy od Klienta. Určenie momentu volania nasledovných metód je ponechané na zvážení prevádzkovateľa E-shopu (napr. stlačenie tlačidla - Dokončiť nákup s povinnosťou platby).
 * Integrátor zavolá API Ahoj metódu [/application](Ahoj-API-Endpointy#Application) so vstupmi z objednávky doplnené o konfiguračné údaje potrebné pre spracovanie požiadavky na strane API Ahoj. 
