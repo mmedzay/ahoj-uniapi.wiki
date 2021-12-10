@@ -1,6 +1,6 @@
-# Metóda: renderPaymentMethodDescription
+# Metóda: renderPromotionDescription
 ____
-`Ahoj.renderPaymentMethodDescription(selector, checkoutPayload, promotionCode)`
+`Ahoj.renderPromotionDescription(selector, checkoutPayload, promotionCode)`
 
 Metóda na generovanie popisu platobnej metódy.
 
@@ -34,8 +34,8 @@ Metóda na generovanie popisu platobnej metódy.
         }
     }
 
-    ahoj.renderPaymentMethodDescription($rozlozToSelector, rozlozToCheckoutPayload, rozlozToPromotionCode);
-    ahoj.renderPaymentMethodDescription($odlozToSelector, odlozToCheckoutPayload, odlozToPromotionCode);
+    ahoj.renderPromotionDescription($rozlozToSelector, rozlozToCheckoutPayload, rozlozToPromotionCode);
+    ahoj.renderPromotionDescription($odlozToSelector, odlozToCheckoutPayload, odlozToPromotionCode);
 </script>
 ```
 
