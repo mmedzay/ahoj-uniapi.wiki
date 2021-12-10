@@ -6,9 +6,8 @@ Finance a.s., ktorí prevádzkujú obchodné miesto na ktorom sa má poskytovať
 ## Definícia pojmov a skratiek ##
 | Skratka | Popis |
 |:-------:|:---------|
-| Služby Ahoj  | Komerčné služby Ahoj, poskytované spoločnosťou Amico Finance, a.s. | 
 | Poskytovateľ  | Poskytovateľom Služby Ahoj „Kúp teraz, zaplať o 30 dní“ je Amico Finance, a.s. | 
-| Ahoj platby  | Služba Ahoj „Kúp teraz, zaplať o 30 dní“. | 
+| Ahoj platby “Kúpteraz, zaplať neskôr”  | Súbor komerčných produktov Ahoj platby, poskytovaných spoločnosťou Ahoj, a. s. | 
 | API Ahoj  | Application Programming Interface – aplikačné programové REST rozhranie back-endových služieb Ahoj|
 | Integrátor  | Integrujúci partner |
 | Obchodné miesto | Elektronická služba spostredkujúca Ahoj platby |
