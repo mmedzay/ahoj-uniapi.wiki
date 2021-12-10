@@ -14,18 +14,18 @@ param1: {
 ### Payment-methods
 `[GET] /eshop/{businessPlace}/product/payment-methods`
 
-Metóda sa volá pri inicializácii Ahoj.js JavaScript knižnice. Volanie metódy vráti zoznam platobných metód dostupných pre E-shop. Výstupný objekt obsahuje parametre služby ktoré definujú obchodné podmienky.
+Metóda sa volá pri inicializácii Ahoj.js JavaScript knižnice. Volanie metódy vráti zoznam platobných metód dostupných pre integrátora. Výstupný objekt obsahuje parametre služby ktoré definujú obchodné podmienky.
 
 #### Vstupné parametre
 
 | Názov | Typ | Popis | Povinný |
 |:-------|:---------:|:------|:------|
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
-| businessPlace | path | Identifikátor pre predajné miesto služby KTZo30d | Áno |
+| businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
 
 
 #### Návratová hodnota
-Array of [`PaymentMethod`]: Objekt reprezentuje platobnú metódu dostupnú pre E-shop v rámci KTZo30d.
+Array of [`PaymentMethod`]: Objekt reprezentuje platobnú metódu dostupnú pre integrátora v rámci Ahoj platby.
 
 
 
@@ -138,7 +138,7 @@ Metóda slúži na výpočet plnej sady finančných parametrov pôžičky na z�
 | Názov | Typ | Popis | Povinný |
 |:-------:|:---------:|:------|:------|
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
-| businessPlace | path | Identifikátor pre predajné miesto služby KTZo30d | Áno |
+| businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
 
 #### Telo volania
 
@@ -229,25 +229,25 @@ API_KEY: example123apikey
 `[POST] /eshop/application`
 
 Metóda slúži na odoslanie žiadosti zo strany integrátora pre zaplatenie tovaru z objednávky
-prostredníctvom služby KTZo30d. Integrátor volá službu následne po potvrdení objednávky Zákazníkom na obrazovke „Výber platby v E-shope“.
+prostredníctvom služby Ahoj platby. Integrátor volá službu následne po potvrdení objednávky Zákazníkom na obrazovke „Výber platby v E-shope“.
 
 Vstupom do metódy sú fakturačné údaje Zákazníka, zoznam objednaných tovarov a služieb vrátane počtu kusov a jednotkových cien, cien prípadných
-doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Služba KTZo30d vyžaduje aby objednaný tovar bol doručený jednorázovo (t.j. nesmie byť rozdelený do viacerých dodávok).
+doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Služba Ahoj platby vyžaduje aby objednaný tovar bol doručený jednorázovo (t.j. nesmie byť rozdelený do viacerých dodávok).
 
 #### Vstupné parametre
 
 | Názov | Typ | Popis | Povinný |
 |:-------:|:---------:|:------|:------|
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
-| businessPlace | path | Identifikátor pre predajné miesto služby KTZo30d | Áno |
+| businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
 
 #### Telo volania
 
 | Názov | Popis | Typ | Povinný |
 |:-------|:---------|:---------|:---------|
 | orderNumber  | číslo objednávky E-shopu  | string  | áno | 
-| completionUrl  | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade úspešného  poskytnutia služby KTZo30d.  napr.: https://eshop.com/application/complete/  | string  | nie | 
-| terminationUrl  | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade neposkytnutia  služby KTZo30d. napr.: https://eshop.com/application/terminated/ | string  | nie | 
+| completionUrl  | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade úspešného  poskytnutia služby Ahoj platby.  napr.: https://eshop.com/application/complete/  | string  | nie | 
+| terminationUrl  | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade neposkytnutia  služby Ahoj platby. napr.: https://eshop.com/application/terminated/ | string  | nie | 
 | product.promotion  | Zákazníkom zvolená Produktová akcia  | `Promotion`  | áno | 
 | eshopRegisteredCustomer  | informácia o tom, či je klient na E-shope registrovaný | (boolean - hodnota „true“ ak je klient registrovaný, inak „false“)  | áno | 
 | customer  | komplexný dátový typ zahŕňajúci informácie o zákazníkovi (rozdelený do jednotlivých polí) | Customer  | áno | 
