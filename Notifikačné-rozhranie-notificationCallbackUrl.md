@@ -12,10 +12,10 @@ Zoznam notifikácií:
 
 | Názov  | Popis |  Ukončenie procesu | Akcia integrátora |
 |:-------|:------|:------|:------|
-| REJECTED  | xx | áno | Ponuka iného spôsobu platby klientovi |
-| SIGNED  | xx | áno | Expedovať tovar |
-| CANCELLED  | xx | áno | Ponuka iného spôsobu platby klientovi |
-| DELETED  | xx | áno | Ponuka iného spôsobu platby klientovi |
+| REJECTED  | žiadosť zamietnutá na základe interných procesov Poskytovateľa – proces Pluginu končí v tomto stave. V prípade zamietnutia žiadosti bude zároveň E-shop partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj | áno | Ponuka iného spôsobu platby klientovi |
+| SIGNED  | žiadosť bola podpísaná klientom a zároveň bude Eshop partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj. | áno | Expedovať tovar |
+| CANCELLED  | žiadosť bola zrušená. V prípade zrušenia žiadosti bude zároveň E-shop partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj. | áno | Ponuka iného spôsobu platby klientovi |
+| DELETED  | žiadosť zmazaná na základe interných procesov Poskytovateľa - proces Pluginu končí v tomto stave a zároveň bude E-shop partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj. | áno | Ponuka iného spôsobu platby klientovi |
 
 
 
