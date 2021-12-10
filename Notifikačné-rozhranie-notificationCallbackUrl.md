@@ -10,8 +10,8 @@ implementoval notifikačné rozhranie ako REST službu na uvedenom endpointe (no
 
 Zoznam notifikácií:
 
-| Názov  | Popis |  Ukončenie procesu |Akcia integrátora |
-|:-------|:------|:------|
+| Názov  | Popis |  Ukončenie procesu | Akcia integrátora |
+|:-------|:------|:------||:------|
 | REJECTED  | xx | áno | Ponuka iného spôsobu platby klientovi |
 | SIGNED  | xx | áno | Expedovať tovar |
 | CANCELLED  | xx | áno | Ponuka iného spôsobu platby klientovi |
