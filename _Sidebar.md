@@ -11,8 +11,8 @@
     * [application/{applicationInfo.contractNumber}/application-url](Ahoj-API-Endpointy#Application-url)
 1. Ahoj.js metódy
     * [renderProductBanner](renderProductBanner)
-    * [renderPaymentMethodTitle](renderPaymentMethodTitle)
-    * [renderPaymentMethodDescription](renderPaymentMethodDescription)
+    * [renderPromotionTitle](renderPromotionTitle)
+    * [renderPromotionDescription](renderPromotionDescription)
     * [getAvailablePromotions](getAvailablePromotions)
     * [getPromotionAvailability](getPromotionAvailability)
     * [openApplicationIframe](openApplicationIframe)
