@@ -1,3 +1,13 @@
+Pre identifikáciu parametrov komplexných dátových typov služieb sa používa bodková
+notácia v tvare:
+param1.param2.param3
+Param1 je objekt najvyššej úrovne, ktorý sa skladá z podobjektu param2, ktorý sa skladá z podobjektu/parametra param3.
+param1: {
+    param2: {
+        param3 : // primitívny dátový typ
+    }
+}
+
 ### Payment-methods
 `[GET] /eshop/{businessPlace}/product/payment-methods`
 
