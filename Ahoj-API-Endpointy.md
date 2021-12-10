@@ -9,21 +9,6 @@ param1: {
     }
 }
 ```
-#### Chybové odpovede
-
-| Kód | Podmienka | Typ | 
-|:-------|:---------:|:------|
-| 500  | Server Error | 	Error (JSON)   | 
-| 400  | Bad Request | 	Error (JSON)   | 
-
-#### Error 
-| Názov | Typ | Popis | 
-|:-------|:---------:|:------|
-| code  | string | 	kód chyby   | 
-| message  | string | 	popis chyby   | 
-
-
-
 
 
 ### Payment-methods
@@ -141,7 +126,6 @@ API_KEY: example123apikey
   }
 ]
 ```
-Detailný opis metódy nájdete v [API dokumentácii](/).
 
 
 <a name="api-calculation"></a>
@@ -239,7 +223,6 @@ API_KEY: example123apikey
   }
 ]
 ```
-Detailný opis metódy nájdete v [API dokumentácii](/).
 
 
 ### Application
@@ -419,7 +402,7 @@ API_KEY: example123apikey
 ```json
 
 ```
-Detailný opis metódy nájdete v [API dokumentácii](/).
+
 
 ### Application-url
 `[GET] /eshop/application/{contractNumber}/application-url`
@@ -452,5 +435,19 @@ API_KEY: example123apikey
 ```text
 https://eshop.test.psws.xyz/dp/ziadost/2112000108?cn=2112000108&cislooz=TEST_ESHOP&sign=B4143920DF57347D&earlyTerminationUrl=%2F&completionUrl=%2F
 ```
-Detailný opis metódy nájdete v [API dokumentácii](/).
+
+
+
+#### Chybové odpovede
+
+| Kód | Podmienka | Typ | 
+|:-------|:---------:|:------|
+| 500  | Server Error | 	Error (JSON)   | 
+| 400  | Bad Request | 	Error (JSON)   | 
+
+#### Error (JSON) objekt
+| Názov | Typ | Popis | 
+|:-------|:---------:|:------|
+| code  | string | 	kód chyby   | 
+| message  | string | 	popis chyby   | 
 
