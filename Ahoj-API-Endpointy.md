@@ -28,6 +28,16 @@ Metóda sa volá pri inicializácii Ahoj.js JavaScript knižnice. Volanie metód
 Array of [`PaymentMethod`]: Objekt reprezentuje platobnú metódu dostupnú pre integrátora v rámci Ahoj platby.
 
 
+#### Objekt `PaymentMethod` 
+| Názov | Typ | Popis |
+|:-------|:---------:|:------|:------|
+| code  | string | Kód platobnej metódy   |  
+| name  | string | Názov platobnej metódy   |  
+| title  | string | Nadpis platobnej metódy zobrazovaný v eshop košíku   |  
+| promotions  | array of `Promotion` | Zoznam všetkých produktov/akcií platobnej metódy   |  
+
+
+
 
 #### Príklad volania:
 
