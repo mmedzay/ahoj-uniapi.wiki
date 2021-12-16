@@ -157,9 +157,10 @@ Metóda slúži na výpočet plnej sady finančných parametrov úveru bez navý
 | application/json  | `Product` | Vstupné parametre pre výpočet parametrov pôžičky  | 
 
 
-#### Návratová hodnota
-Array of [`CalculatedProduct`]: Objekt reprezentuje finančné parametre pre produkty na vstupe.
+Trieda `Product` reprezentuje základné údaje finančného produktu. Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov produktu.
 
+#### Návratová hodnota
+`CalculatedProduct`: Objekt reprezentuje finančné parametre pre produkty na vstupe. Ide o rozšírenie triedy Produktu o parametre, ktoré sú výstupom kalkulácie.
 
 
 #### Príklad volania:
