@@ -160,7 +160,7 @@ Metóda slúži na výpočet plnej sady finančných parametrov úveru bez navý
 Trieda `Product` reprezentuje základné údaje finančného produktu. Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov produktu.
 
 #### Návratová hodnota
-`CalculatedProduct`: Objekt reprezentuje finančné parametre pre produkty na vstupe. Ide o rozšírenie triedy Produktu o parametre, ktoré sú výstupom kalkulácie.
+`CalculatedProduct`: Objekt reprezentuje finančné parametre pre zvolený produkt Ahoj platby. Ide o rozšírenie triedy Produktu o parametre, ktoré sú výstupom kalkulácie.
 
 
 #### Príklad volania:
@@ -239,7 +239,7 @@ API_KEY: example123apikey
 ### Application
 `[POST] /eshop/application`
 
-Metóda slúži na odoslanie žiadosti zo strany integrátora pre zaplatenie tovaru z objednávky
+Metóda slúži na vytvorenie žiadosti o bezúročný úver zo strany integrátora pre financovanie objednávky
 prostredníctvom služby Ahoj platby. Integrátor volá službu následne po potvrdení objednávky Zákazníkom na obrazovke „Výber platby v E-shope“.
 
 Vstupom do metódy sú fakturačné údaje Zákazníka, zoznam objednaných tovarov a služieb vrátane počtu kusov a jednotkových cien, cien prípadných
@@ -302,7 +302,7 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 
 
 #### Návratová hodnota
-Array of [`CalculatedProduct`]: Objekt reprezentuje finančné parametre pre produkty na vstupe.
+`ApplicationInfo `: Objekt reprezentuje skrátené vybrané informácie o žiadosti.
 
 
 
@@ -411,7 +411,99 @@ API_KEY: example123apikey
 #### Príklad návratovej hodnoty:
 
 ```json
-
+{
+    "businessPlace": "TEST_ESHOP",
+    "contractNumber": "2112000106",
+    "orderNumber": "e5873cef-fbc7-4d47-a0ca-9dd86b875a6e",
+    "product": {
+        "amount": 147.76,
+        "depositAmount": 0,
+        "depositPercent": 0.0000,
+        "instalmentCount": 1,
+        "promotion": {
+            "code": "DP_DEFER_IT",
+            "name": "Zaplať o 30 dní",
+            "description": "Nakúp teraz, splať o 30 dní",
+            "instalmentIntervalDays": 30,
+            "minGoodsPrice": 10.0,
+            "minGoodsItemPrice": 2.0,
+            "maxGoodsPrice": 300.0,
+            "maxGoodsPriceProspect": 300.0,
+            "deposit": {
+                "from": 0.0,
+                "to": 0.0,
+                "step": 0.0
+            },
+            "depositPercent": {
+                "from": 0.0,
+                "to": 0.0,
+                "step": 0.0
+            },
+            "instalmentCount": {
+                "from": 1,
+                "to": 1,
+                "step": 1
+            },
+            "loanAmount": {
+                "from": 10.0,
+                "to": 350.0
+            },
+            "productType": {
+                "code": "GOODS_DEFERRED_PAYMENT",
+                "name": "Kúp teraz, zaplať neskôr"
+            }
+        },
+        "goods": [
+            {
+                "name": "Incredible Steel Towels",
+                "price": 24.31,
+                "totalPrice": 24.31,
+                "id": "5",
+                "count": 1,
+                "displayValue": "Incredible Steel Towels"
+            }
+        ],
+        "instalment": {
+            "amount": 147.76,
+            "amountWithInsurance": 147.76,
+            "insuranceAmount": 0
+        },
+        "goodsDeliveryCosts": 123.45,
+        "goodsDeliveryAddress": {
+            "name": "Home",
+            "city": "Bratislava",
+            "referenceNumber": "123/45",
+            "registerNumber": "1",
+            "street": "Bottova",
+            "zipCode": "81109",
+            "country": {
+                "code": "SK",
+                "name": "Slovenská republika"
+            }
+        },
+        "goodsDeliveryTypeText": "local_pickup"
+    },
+    "state": "DRAFT",
+    "customer": {
+        "firstName": "Test",
+        "lastName": "Customer",
+        "contactInfo": {
+            "email": "example@example.com",
+            "mobile": "421912345678"
+        },
+        "permanentAddress": {
+            "city": "Bratislava",
+            "referenceNumber": "123/45",
+            "registerNumber": "1",
+            "street": "Bottova",
+            "zipCode": "81109",
+            "country": {
+                "code": "SK",
+                "name": "Slovenská republika"
+            }
+        }
+    }
+}
 ```
 
 
