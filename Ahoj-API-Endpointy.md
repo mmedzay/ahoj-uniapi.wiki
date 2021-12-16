@@ -142,7 +142,7 @@ API_KEY: example123apikey
 ### Calculation
 `[POST] /eshop/{businessPlace}/calculation`
 
-Metóda slúži na výpočet plnej sady finančných parametrov pôžičky na základe zvolených vstupných parametrov. Používa sa pre zobrazenie splátok metódy RT.
+Metóda slúži na výpočet plnej sady finančných parametrov úveru bez navýšenia na základe zvolených vstupných parametrov. Používa sa pre zobrazenie splátok metódy Ahoj platby „v 3 platbách bez navýšenia“.
 #### Vstupné parametre
 
 | Názov | Typ | Popis | Povinný |
