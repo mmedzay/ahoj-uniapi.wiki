@@ -3,7 +3,7 @@
 ____
 `Ahoj.renderProductBanner(selector, productBannerPayload)`
 
-Metóda na vygenerovanie produktového banneru.
+Metóda na vykreslenie produktového banneru.
 
 #### Použitie
 
