@@ -1,5 +1,5 @@
 ## Inštalácia a inicializácia Ahoj UNI API rozhrania
-Ahoj UNI API rozhranie je realizované pomocou serverovej HTTP komunikácie s **API Ahoj** (REST-ové API), a klientských volaní metód JavaScript knižnice **Ahoj.js**. 
+Ahoj UNI API rozhranie je realizované pomocou serverovej HTTP komunikácie s **API Ahoj** (REST-ové API v json formáte), a klientských volaní metód JavaScript knižnice **Ahoj.js**. 
 Ahoj UNI API rozhranie umožňuje napríklad:
 * [Zobrazenie produktového banneru](Zobrazenie-produktového-banneru)
 * [Zobrazenie platobných metód](Zobrazenie-platobných-metód)
