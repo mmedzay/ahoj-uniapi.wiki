@@ -183,7 +183,8 @@ API_KEY: example123apikey
   },
   "goods" : [ {
     "price" : 1000
-  } ]
+  } ],
+  "goodsDeliveryCosts" : 12345.0,
 }
 }
 ```
