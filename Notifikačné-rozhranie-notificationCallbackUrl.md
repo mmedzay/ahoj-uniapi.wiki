@@ -10,7 +10,7 @@ implementoval notifikačné rozhranie ako REST službu na uvedenom endpointe (no
 
 Zoznam notifikácií:
 
-| Názov  | Popis |  Ukončenie procesu | Akcia integrátora |
+| Hodnota `contractState`  | Popis |  Ukončenie procesu | Akcia integrátora |
 |:-------|:------|:------|:------|
 | REJECTED  | žiadosť zamietnutá na základe interných procesov Poskytovateľa. V prípade zamietnutia žiadosti bude zároveň integrujúcemu sa  partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj | áno | Ponuka iného spôsobu platby klientovi |
 | SIGNED  | žiadosť bola podpísaná klientom a zároveň bude integrujúcemu sa partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj. | áno | Expedovať tovar |
