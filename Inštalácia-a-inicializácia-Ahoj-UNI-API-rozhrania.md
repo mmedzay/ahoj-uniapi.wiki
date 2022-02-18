@@ -11,6 +11,7 @@ Pri používaní volaní na **Ahoj API** je potrebné:
 * API Ahoj volania sa skladajú z `BASE_URL` napr. `https://api.test.psws.xyz` a špecifického endpointu napr. `/eshop/{businessPlace}/calculation`
 * Pre testovacie prostredie sa nastaví na `BASE_URL = https://api.test.psws.xyz `
 * Pre produkčné prostredie sa nastaví na `BASE_URL = https://api.ahojsplatky.sk`
+* Implementácia na strane integrátora musí byť realizovaná primárne na testovacom prostredí (TEST)
 * Každé HTTP volanie na Ahoj API musí obsahovať HTTP hlavičku (header) `API_KEY` s hodnotou daného autorizačneho kľúča.
 
 ## Inštalácia a inicializácia Ahoj.js
