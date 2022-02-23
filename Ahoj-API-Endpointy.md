@@ -257,14 +257,15 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 
 | Názov | Popis | Typ | Povinný |
 |:-------|:---------|:---------|:---------|
-| orderNumber  | číslo objednávky E-shopu  | string  | áno | 
+| orderNumber  | Číslo objednávky E-shopu  | string  | áno | 
+| contractNumber  | Číslo zmluvy resp. žiadosti, v skoršej fáze spracovania.  | string  | nie |
 | completionUrl  | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade úspešného  poskytnutia služby Ahoj platby.  napr.: https://eshop.com/application/complete/  | string  | nie | 
 | terminationUrl  | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade neposkytnutia  služby Ahoj platby. napr.: https://eshop.com/application/terminated/ | string  | nie | 
-| product.promotion  | Zákazníkom zvolená Produktová akcia  | `Promotion`  | áno | 
-| eshopRegisteredCustomer  | informácia o tom, či je klient na E-shope registrovaný | (boolean - hodnota „true“ ak je klient registrovaný, inak „false“)  | áno | 
+| product.promotion  | Zákazníkom zvolená Produktová akcia  | `Promotion`  | áno |
 | customer  | komplexný dátový typ zahŕňajúci informácie o zákazníkovi (rozdelený do jednotlivých polí) | Customer  | áno | 
 | customer.firstName  | meno zákazníka | string  | áno | 
 | customer.lastName  | priezvisko zákazníka | string  | áno | 
+| customer.pin  | rodné číslo zákazníka | string  | nie | 
 | customer.contactInfo.email  | kontaktný e-mail zákazníka | string  | áno | 
 | customer.contactInfo.mobile  | kontaktné mobilné číslo zákazníka | string  | áno | 
 | customer.permanentAddress.street  | názov ulice z fakturačnej adresy. V prípade ak E- shop neparsuje čísla ulice, je možné ich uviesť v tomto parametri | string  | áno | 
@@ -295,11 +296,13 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | product.goods[].additionalServices[].name  | názov doplnkovej služby | string  | áno | 
 | product.goods[].additionalServices[].price  | cena doplnkovej služby v EUR s DPH, v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových  kupónov na danú položku | string  | áno | 
 | product.goods[].additionalServices[].typeText  | zrozumiteľný kód, názov, prípadne identifikátor typu doplnkovej služby – poistenie, predĺžená záruka, montáž a pod. | string  | nie |
+| product.cashBackAmount  | Vypočítaná hodnota cashbacku v eurách |  number  | nie |
 | product.goodsDeliveryCosts  | cena nákladov na dopravu tovaru v EUR s DPH, v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane  zľavových kupónov | decimal number  | áno |
 | state  | "DRAFT" - defaultný stav | string  | áno | 
 | salesChannel  | "ESHOP" - defaultný stav | string  | áno | 
 | eshopRegisteredCustomer  | Príznak registrovaného klienta e-shopu, nastavený na hodnotu „true“ ak eshop objednávku vypĺňal prihlásený registrovaný zákazník. | boolean  | áno | 
 | notificationCallbackUrl  | URL adresa notifikačného endpointu na strane partnera/predajne určená na notifikáciu pri zmene stavov žiadosti. | string  | áno | 
+| allowedProducts  | Zoznam povolených produktov, ktoré môžu byť v súvislosti s danou žiadosťou ponúkané. | array of Promotion  | nie | 
 
 
 #### Návratová hodnota
