@@ -33,11 +33,19 @@ Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prost
     * [application/{applicationInfo.contractNumber}/application-url](Ahoj-API-Endpointy#Application-url)
 1. Ahoj.js metódy
     * [renderProductBanner](renderProductBanner)
-    * [renderPromotionTitle](renderPromotionTitle)
-    * [renderPromotionDescription](renderPromotionDescription)
-    * [getAvailablePromotions](getAvailablePromotions)
-    * [getPromotionAvailability](getPromotionAvailability)
+    * [renderPaymentMethodTitle](renderPaymentMethodTitle)
+    * [renderPaymentMethodDescription](renderPaymentMethodDescription)
+    * [getAvailablePaymentMethods](getAvailablePaymentMethods)
+    * [getPaymentMethodAvailability](getPaymentMethodAvailability)
     * [openApplicationIframe](openApplicationIframe)
+1. Dátové typy
+    * [ProductBannerPayload](Type_ProductBannerPayload)
+    * [CalculatedProduct](Type_CalculatedProduct)
+    * [Instalment](Type_Instalment)
+
+
+
+
 
 
 
