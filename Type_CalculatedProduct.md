@@ -1,26 +1,24 @@
 # Dátový typ: CalculatedProduct
 ____
 
-**CalculatedProduct** predstavuje výsledok kalkulácie produktu.
+**CalculatedProduct** Vypočítaný finančný produkt (CalculatedProduct)
 
-Vypočítaný finančný produkt (CalculatedProduct). Príslušná trieda obsahuje
-
-nasledujúce vypočítané parametre finančného produktu:
-• Celková cena položiek objednávky (goodsPrice) – vypočítaná celková suma
+Objekt obsahuje nasledujúce vypočítané parametre finančného produktu:
+- Celková cena položiek objednávky (goodsPrice) – vypočítaná celková suma
 tovarových položiek, so započítanými prepravnými nákladmi
 (goodsDeliveryCosts)
-• Výška úveru (amount)
-• Výška splátky (instalment.amount)
-• Výška poslednej splátky (lastInstalment.amount)
-• Celková suma úveru aj nákladmi (totalAmount)
-• Celkové náklady úveru (totalCosts)
-• Dátum prvej splátky (firstInstalmentDate)
-• Dátum poslednej splátky (finalMaturity)
-• Úroková sadzba (interest)
-• Priemerná hodnota RPMN (averageRpmn)
-• RPMN (rpmn)
-• Maximálna výška odplaty (maxReward)
-• Výška odplaty (reward)
+- Výška úveru (amount)
+- Výška splátky (instalment.amount)
+- Výška poslednej splátky (lastInstalment.amount)
+- Celková suma úveru aj nákladmi (totalAmount)
+- Celkové náklady úveru (totalCosts)
+- Dátum prvej splátky (firstInstalmentDate)
+- Dátum poslednej splátky (finalMaturity)
+- Úroková sadzba (interest)
+- Priemerná hodnota RPMN (averageRpmn)
+- RPMN (rpmn)
+- Maximálna výška odplaty (maxReward)
+- Výška odplaty (reward)
 
 
 #### Príklad
@@ -41,4 +39,4 @@ tovarových položiek, so započítanými prepravnými nákladmi
 | Názov           |          Dátový typ           | Popis           |
 |-----------------|:-----------------------------:|:----------------|
 | instalmentCount |           `number`            | Počet splátok.  |
-| instalment      | [`Instalment`](Type_Instalment) | Objekt splátky. |
+| instalment      | [`Instalment`](Instalment.md) | Objekt splátky. |
