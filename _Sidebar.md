@@ -16,7 +16,8 @@
     * [getAvailablePromotions](getAvailablePromotions)
     * [getPromotionAvailability](getPromotionAvailability)
     * [openApplicationIframe](openApplicationIframe)
-
+1. Dátové typy
+    * [ProductBannerPayload](Type_ProductBannerPayload)
 
 
 
