@@ -17,10 +17,10 @@ Metóda na vykreslenie názvu metódy platby.
 
 #### Vstupné argumenty
 
-| Poradie |                                                                    Dátový typ                                                                    |                         Popis                         |
-|:-------:|:------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------:|
+| Poradie |    Dátový typ            |          Popis       | Povinné |
+|:-------:|:-------------------------:|:-------------------:|:-----------------:|
 |    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | Selektor, do ktorého sa vloží nadpis platobnej metódy |
-|    3    |                                                                     `string`                                                                     |                 Kód produktovej akcie                 |
+|    3    |  Áno |                                                                    `string`                                                                     |                 Kód produktovej akcie                 | Áno |
 
 #### Výstupné argumenty
 `boolean`: `true` ak bol nadpis úspešne vygenerovaný, inak `false`
