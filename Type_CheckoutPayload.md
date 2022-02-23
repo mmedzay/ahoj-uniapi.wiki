@@ -18,4 +18,4 @@ ____
 | Názov                   | Dátový typ                                  | Popis                         |
 |-------------------------|---------------------------------------------|-------------------------------|
 | `goodsAndServicesPrice` | `number`                                    | Konečná cena produktu.        |
-| `calculatedProduct`     | [`CalculatedProduct`](CalculatedProduct.md) | Výsledok kalkulácie produktu. |
+| `calculatedProduct`     | [CalculatedProduct](Type_CalculatedProduct) | Výsledok kalkulácie produktu. |
