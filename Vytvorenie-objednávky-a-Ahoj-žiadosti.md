@@ -5,7 +5,7 @@ prostredníctvom služby Ahoj platby je nutné vykonať nasledovné kroky:
 * Integrátor zavolá API Ahoj metódu [/application](Ahoj-API-Endpointy#Application) so vstupmi z objednávky doplnené o konfiguračné údaje potrebné pre spracovanie požiadavky na strane API Ahoj. 
 * Integrátor zavolá API Ahoj metódu [/application/{applicationInfo.contractNumber}/application-url](Ahoj-API-Endpointy#Application-url). Kde na vstupe vloží výsledok predošlého volania - `ApplicationInfo.contractNumber` (pridelené číslo žiadosti/budúcej zmluvy)  Súčasťou výstupných parametrov volania [/application/{applicationInfo.contractNumber}/application-url](Ahoj-API-Endpointy#Application-url) je `applicationUrl` - URL odkaz, prostredníctvom ktorého sa zobrazuje iframe s obrazovkou obsahujúcou formulár s predvyplnenými fakturačnými údajmi Zákazníka z objednávky uskutočnenej na strane integrátora.
 * Realizovať volanie metódy [Ahoj.openApplicationIframe](openApplicationIframe), ktorá ako vstup použije parameter `applicationUrl` z predošlého volania. Metóda vykreslí iframe s obrazovkou obsahujúcou formulár. Zákazník v závislosti od toho ako skončí proces poskytnutia služby Ahoj platby, buď pokračuje ďalej v kontexte stránky integrátora, alebo bude presmerovaný na príslušnú stránku integrátora
-definovanú vo vstupných parametroch metódy [/application](Ahoj-API-Endpointy#Application) (completionUrl alebo terminationUrl).
+definovanú vo vstupných parametroch metódy [/application-url](Ahoj-API-Endpointy#Application) (completionUrl alebo terminationUrl).
 
 
 #### Sekvenčný diagram zobrazenia platobných metód, vytvorenia objednávky a Ahoj žiadosti:
