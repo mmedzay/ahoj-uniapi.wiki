@@ -9,4 +9,4 @@ definovanú vo vstupných parametroch metódy [/application-url](Ahoj-API-Endpoi
 
 
 #### Sekvenčný diagram zobrazenia platobných metód, vytvorenia objednávky a Ahoj žiadosti:
-![](/blob/main/checkout-sequence-diagram.png)
+![](https://github.com/mmedzay/ahoj-uniapi/blob/main/checkout-sequence-diagram.png)
