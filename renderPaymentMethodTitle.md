@@ -19,7 +19,7 @@ Metóda na vykreslenie názvu metódy platby.
 
 | Poradie |    Dátový typ            |          Popis       | Povinné |
 |:-------:|:-------------------------:|:-------------------:|:-----------------:|
-|    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | Selektor, do ktorého sa vloží nadpis platobnej metódy |
+|    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | Selektor, do ktorého sa vloží nadpis platobnej metódy | Áno |
 |    3    |                                                                     `string`                                                                     |                 Kód produktovej akcie                 | Áno |
 
 #### Výstupné argumenty
