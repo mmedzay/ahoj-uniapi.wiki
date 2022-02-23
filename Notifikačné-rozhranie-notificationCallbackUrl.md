@@ -8,6 +8,8 @@ implementoval notifikačné rozhranie ako REST službu na uvedenom endpointe (no
 | businessPlace  | identifikátor obchodného miesta v rámci služieb produktov Ahoj platby pridelený v priebehu integrácie (string) |  Áno |
 | state  | notifikovaný stav žiadosti |  Áno |
 
+
+#### Príklad tela volania zo strany Ahoj UNI API:
 ```json
 {
   "businessPlace" : "...",
