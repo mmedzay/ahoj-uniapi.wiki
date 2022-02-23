@@ -10,6 +10,7 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
 
 #### Príklad: Generovanie názvu a popisu produktovej akcie
 
+Príklad v šablónovacom jazyku [EJS](https://ejs.co/):
 ```html
 <div class="checkout">
     <!-- Vygenerujeme e-shop platobné metódy -->
@@ -60,7 +61,7 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
         ahoj.renderPaymentMethodDescription($currentPaymentMethodDescription, checkoutPayload, paymentMethod.code);
         
         // (nepovinné) Schováme popis platobnej metódy - ak ju chceme napríklad zobraziť iba pri jej vybraní
-        ahoj.setPaymentMethodVisibility($currentPaymentMethodDescription, false);
+        ahoj.setPaymentMethodDescriptionVisibility($currentPaymentMethodDescription, false);
 
         // Ak je platobná metóda neaktívna (napr. je vysoká cena), zakážeme jej výber deaktivovaním input-u typu radio
         disabled && ($currentPaymentMethod.querySelector("input").disabled = true);
@@ -79,15 +80,14 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
             // Schováme všetky popisy platobných metód (ak je popis k dispozícii)
             $allPaymentMethods.forEach($paymentMethod => {
                 const $paymentMethodDescription = $paymentMethod.querySelector('.payment-method-description');
-                $paymentMethodDescription && ahoj.setPaymentMethodVisibility($paymentMethodDescription, false);
+                $paymentMethodDescription && ahoj.setPaymentMethodDescriptionVisibility($paymentMethodDescription, false);
             });
 
             // Zobrazíme popis platobnej metódy, ktorá je vybraná
-            $currentPaymentMethodDescription && ahoj.setPaymentMethodVisibility($currentPaymentMethodDescription, true);
+            $currentPaymentMethodDescription && ahoj.setPaymentMethodDescriptionVisibility($currentPaymentMethodDescription, true);
         });
     });
 </script>
-
 ```
 
 
