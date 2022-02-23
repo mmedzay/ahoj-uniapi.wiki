@@ -5,7 +5,8 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
 * Volanie Ahoj.js metódy [Ahoj.getPaymentMethodAvailability](getPaymentMethodAvailability), ktorá vypočíta dostupnosť produktovej akcie pre celkovú sumu objednaných tovarov bez prepravných nákladov. Vstupnými parametrami metódy je: objekt `Promotion` z výstupu predošlej metódy a celková suma objednaných tovarov (vrátane doplnkových služieb bez ceny nákladov na prepravu tovaru v EUR s DPH zaokrúhlené na € centy).
 * Pre vykreslenie alebo prekreslenie obsahu popisu produktovej akcie Ahoj platby použijeme Ahoj.js metódu [Ahoj.renderPromotionDescription](renderPromotionDescription). 
 * Pre vykreslenie názvu platobnej metódy použijeme Ahoj.js metódu [Ahoj.renderPaymentMethodTitle](renderPaymentMethodTitle). 
-
+* TODO: Visibility - aktívny box/neaktívny
+* TODO 
 
 #### Príklad: Generovanie názvu a popisu produktovej akcie
 
