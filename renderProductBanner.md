@@ -3,7 +3,7 @@
 ____
 `Ahoj.renderProductBanner(selector, productBannerPayload)`
 
-Metóda na vykreslenie/prekreslenie produktového banneru.
+Metóda na vygenerovanie produktového banneru.
 
 #### Použitie
 
@@ -13,7 +13,7 @@ const calculatedProduct = {
     /** výsledok kalkulácie produktu **/
 };
 const productBannerPayload = {
-    fullPrice: 123.34,
+    goodsAndServicesPrice: 123.34,
     calculatedProduct: calculatedProduct
 }
 const productBannerRendered = ahoj.renderProductBanner(selector, productBannerPayload);
