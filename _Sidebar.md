@@ -12,7 +12,7 @@
 1. Ahoj.js metódy
     * [renderProductBanner](renderProductBanner)
     * [renderPromotionTitle](renderPromotionTitle)
-    * [renderPromotionDescription](renderPromotionDescription)
+    * [renderPaymentMethodDescription](renderPaymentMethodDescription)
     * [getAvailablePaymentMethods](getAvailablePaymentMethods)
     * [getPromotionAvailability](getPromotionAvailability)
     * [openApplicationIframe](openApplicationIframe)
