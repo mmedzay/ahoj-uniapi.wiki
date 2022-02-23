@@ -39,7 +39,7 @@ Pre inicializáciu Ahoj.js je potrebné
     <script>
         const configuration = {
             paymentMethods: [
-                /** sem je potrebné vložiť platobné metódy **/
+                /** Sem je potrebné vložiť pole objektov typu PaymentMethod z volania [GET] /eshop/{businessPlace}/product/payment-methods **/
             ]
         }
         const ahoj = new Ahoj(configuration);
