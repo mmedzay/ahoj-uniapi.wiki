@@ -152,10 +152,14 @@ Zoznam notifikácií:
 
 | Hodnota `contractState`  | Popis |  Ukončenie procesu | Akcia integrátora |
 |:-------|:------|:------|:------|
-| REJECTED  | žiadosť zamietnutá na základe interných procesov Poskytovateľa. V prípade zamietnutia žiadosti bude zároveň integrujúcemu sa  partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj | áno | Ponuka iného spôsobu platby klientovi |
-| SIGNED  | žiadosť bola podpísaná klientom a zároveň bude integrujúcemu sa partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj. | áno | Expedovať tovar |
-| CANCELLED  | žiadosť bola zrušená. V prípade zrušenia žiadosti bude zároveň integrujúcemu sa partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj. | áno | Ponuka iného spôsobu platby klientovi |
-| DELETED  | žiadosť zmazaná na základe interných procesov Poskytovateľa. Zároveň bude integrujúcemu sa  partnerovi zaslaná emailová notifikácia o tejto skutočnosti, ak má aktivované zasielanie notifikácií v Ahoj. | áno | Ponuka iného spôsobu platby klientovi |
+| DRAFT  | Rozpracovaná | áno | Ponuka iného spôsobu platby klientovi |
+| SENT  | Odoslaná | áno |  |
+| APPROVED  | Schválená | áno | Expedovať tovar |
+| REJECTED  | Zamietnutá | áno | Ponuka iného spôsobu platby klientovi |
+| DELETED  | Zmazaná | áno | Ponuka iného spôsobu platby klientovi |
+| CANCELLED  | Zrušená | áno | Ponuka iného spôsobu platby klientovi |
+| SIGNED  | Podpísaná | áno |  |
+
 
 
 
