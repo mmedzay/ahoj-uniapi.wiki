@@ -21,10 +21,10 @@ const productBannerRendered = ahoj.renderProductBanner(selector, productBannerPa
 
 #### Vstupné argumenty
 
-| Poradie | Dátový typ | Popis |
+| Poradie | Dátový typ | Popis | Povinné |
 |---- |:-------|:-------|
-| 1. | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | CSS selektor, do ktorého sa má vložiť banner; Alebo element, do ktorého sa má vložiť banner. |
-| 2. | [`ProductBannerPayload`](Type_ProductBannerPayload) | Objekt obsahujúci údaje, ktoré má banner vygenerovať. |
+| 1. | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | CSS selektor, do ktorého sa má vložiť banner; Alebo element, do ktorého sa má vložiť banner. | Áno |
+| 2. | [`ProductBannerPayload`](Type_ProductBannerPayload) | Objekt obsahujúci údaje, ktoré má banner vygenerovať. | Áno |
 
 #### Návratová hodnota
 
