@@ -6,7 +6,7 @@ implementoval notifikačné rozhranie ako REST službu na uvedenom endpointe (no
 | contractNumber  | pridelené číslo žiadosti/budúcej zmluvy (string) |  Áno |
 | orderNumber  | číslo objednávky z obchodného miesta (string) |  Áno |
 | businessPlace  | identifikátor obchodného miesta v rámci služieb produktov Ahoj platby pridelený v priebehu integrácie (string) |  Áno |
-| contractState  | notifikovaný stav žiadosti |  Áno |
+| state  | notifikovaný stav žiadosti |  Áno |
 
 Zoznam notifikácií:
 
