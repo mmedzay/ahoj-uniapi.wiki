@@ -40,7 +40,7 @@ Metóda na generovanie popisu platobnej metódy.
 #### Vstupné argumenty
 
 | Poradie |               Dátový typ          |              Popis          | Povinné |
-|:-------:|:------------------------------------------:|:------------------------:|
+|:-------:|:------------------------------------------:|:------------------------:|:------------------------:|
 |    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | Selektor, do ktorého sa vloží popis platobnej metódy  | Áno |
 |    2    |                                                 [`CheckoutPayload`](../types/CheckoutPayload.md)                                                 | Objekt obsahujúci údaje o generovaní platobnej metódy | Áno |
 |    3    |                                                                     `string`                                                                     |                 Kód produktovej akcie                 | Áno |
