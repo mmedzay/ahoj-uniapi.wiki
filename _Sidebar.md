@@ -8,7 +8,7 @@
     * [payment-methods](Ahoj-API-Endpointy#Payment-methods)
     * [calculation](Ahoj-API-Endpointy#Calculation)
     * [application](Ahoj-API-Endpointy#Application)
-    * [application/{applicationInfo.contractNumber}/application-url](Ahoj-API-Endpointy#Application-url)
+    * [application-url](Ahoj-API-Endpointy#Application-url)
 1. Ahoj.js metódy
     * [renderProductBanner](renderProductBanner)
     * [renderPaymentMethodTitle](renderPaymentMethodTitle)
