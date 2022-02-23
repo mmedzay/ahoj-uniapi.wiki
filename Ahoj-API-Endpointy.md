@@ -519,6 +519,9 @@ Metóda slúžiaca na získanie URL linky pre zobrazenie formulára editácie ž
 |:-------|:---------:|:------|:------|
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
 | contractNumber | path | Číslo zmluvy resp. žiadosti | Áno |
+| agentLogin | query |  | Nie |
+| completionUrl | query |  | Nie |
+| earlyTerminationUrl | query |  | Nie |
 
 
 #### Návratová hodnota
