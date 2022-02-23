@@ -21,4 +21,4 @@ ____
 | Názov           |          Dátový typ           | Popis           |
 |-----------------|:-----------------------------:|:----------------|
 | instalmentCount |           `number`            | Počet splátok.  |
-| instalment      | [`Instalment`](Instalment.md) | Objekt splátky. |
+| instalment      | [`Instalment`](Type_Instalment) | Objekt splátky. |
