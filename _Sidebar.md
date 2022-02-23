@@ -18,6 +18,8 @@
     * [openApplicationIframe](openApplicationIframe)
 1. Dátové typy
     * [ProductBannerPayload](Type_ProductBannerPayload)
+    * [CalculatedProduct](Type_CalculatedProduct)
+
 
 
 
