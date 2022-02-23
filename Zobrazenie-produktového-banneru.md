@@ -10,9 +10,8 @@ Pre zobrazenie a prekreslenie produktového mini baneru služby Ahoj platby na s
 
 <script>
     const productBannerPayload = {
-        goodsAndServicesPrice: /** suma jednotkovej ceny za tovar a všetkých doplnkových služieb
-zvolených Zákazníkom. Suma je uvádzaná v EUR s DPH.
-(decimal number) **/,
+        goodsAndServicesPrice: /** Suma jednotkovej ceny za tovar a všetkých doplnkových služieb
+zvolených Zákazníkom.  **/,
         calculatedProduct: {
             /** sem je potrebné vložiť výsledok kalkulácie produktu **/
         }
