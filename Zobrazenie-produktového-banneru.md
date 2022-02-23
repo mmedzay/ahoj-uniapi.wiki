@@ -10,7 +10,7 @@ Pre zobrazenie a prekreslenie produktového mini baneru služby Ahoj platby na s
 
 <script>
     const productBannerPayload = {
-        fullPrice: /** konečná suma produktu **/,
+        goodsAndServicesPrice: /** konečná suma produktu **/,
         calculatedProduct: {
             /** sem je potrebné vložiť výsledok kalkulácie produktu **/
         }
