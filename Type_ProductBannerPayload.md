@@ -24,7 +24,5 @@ ____
 
 | Názov                   | Dátový typ                                  | Popis                         |
 |-------------------------|---------------------------------------------|-------------------------------|
-| `goodsAndServicesPrice` | `number`                                    | suma jednotkovej ceny za tovar a všetkých doplnkových služieb
-zvolených Zákazníkom. Suma je uvádzaná v EUR s DPH.
-(decimal number)        |
+| `goodsAndServicesPrice` | `number`                                    | suma jednotkovej ceny za tovar a všetkých doplnkových služieb zvolených Zákazníkom. Suma je uvádzaná v EUR s DPH. (decimal number)        |
 | `calculatedProduct`     | [`CalculatedProduct`](Type_CalculatedProduct) | Výsledok kalkulácie produktu. |
