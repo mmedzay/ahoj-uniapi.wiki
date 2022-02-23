@@ -5,8 +5,7 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
 * Volanie Ahoj.js metódy [`Ahoj.getPaymentMethodAvailability`](getPaymentMethodAvailability), ktorá vypočíta dostupnosť platobnej metódy pre celkovú sumu objednaných tovarov bez prepravných nákladov. Vstupnými parametrami metódy je: objekt `PaymentMethod` z výstupu predošlej metódy a celková suma objednaných tovarov (vrátane doplnkových služieb bez ceny nákladov na prepravu tovaru v EUR s DPH zaokrúhlené na € centy).
 * Pre vykreslenie alebo prekreslenie obsahu popisu platobnej metódy použijeme Ahoj.js metódu [`Ahoj.renderPaymentMethodDescription`](renderPaymentMethodDescription).
 * Pre vykreslenie názvu platobnej metódy použijeme Ahoj.js metódu [`Ahoj.renderPaymentMethodTitle`](renderPaymentMethodTitle).
-* Ahoj.js ponúka metódu na kontrolovanie zobrazenia popisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj. setPaymentMethodDescriptionVisibility`](setPaymentMethodDescriptionVisibility), napríklad v prípade
-* V nižšie uvedenom príklade je ukázaný spôsob kontrolovania zobrazenia popisu platobnej metódy iba vtedy, keď je vybratá.
+* Ahoj.js ponúka metódu na kontrolovanie zobrazenia popisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj. setPaymentMethodDescriptionVisibility`](setPaymentMethodDescriptionVisibility). V nižšie uvedenom príklade je ukázaný spôsob kontrolovania zobrazenia popisu platobnej metódy iba vtedy, keď je vybratá.
 
 #### Príklad: Generovanie názvu a popisu produktovej akcie
 
