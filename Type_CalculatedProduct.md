@@ -1,7 +1,7 @@
 # Dátový typ: CalculatedProduct
 ____
 
-**CalculatedProduct** Vypočítaný finančný produkt (CalculatedProduct)
+**CalculatedProduct** Vypočítaný finančný produkt 
 
 Objekt obsahuje nasledujúce vypočítané parametre finančného produktu:
 - Celková cena položiek objednávky (goodsPrice) – vypočítaná celková suma
