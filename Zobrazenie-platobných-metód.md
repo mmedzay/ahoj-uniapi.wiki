@@ -12,54 +12,82 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
 
 ```html
 <div class="checkout">
-    <div class="form-control">
-        <input type="radio" name="paymentMethod" value="card" checked>
+    <!-- Vygenerujeme e-shop platobné metódy -->
+    <div class="payment-method" data-payment-method="CREDIT_CARD">
+        <label>
+            <input type="radio" name="payment-method" value="CREDIT_CARD" checked>
+            <span class="payment-method-title">Platobná karta</span>
+        </label>
     </div>
-    <div class="form-control" data-ahoj-payment-method="DP_DEFER_IT">
-        <span class="ahoj-title"></span>
-        <input type="radio" name="paymentMethod" value="DP_DEFER_IT">
-        <div class="ahoj-description"></div>
-    </div>
-    <div class="form-control" data-ahoj-payment-method="SP_SPLIT_IT">
-        <span class="ahoj-title"></span>
-        <input type="radio" name="paymentMethod" value="SP_SPLIT_IT">
-        <div class="ahoj-description"></div>
-    </div>
+
+    <!-- Vygenerujeme Ahoj platobné metódy -->
+    <% ahojPaymentMethods.forEach(ahojPaymentMethod => { %>
+        <div class="payment-method" data-payment-method="<%= ahojPaymentMethod.code %>">
+            <label>
+                <input type="radio" name="payment-method" value="<%= ahojPaymentMethod.code %>">
+                <span class="payment-method-title"><%= ahojPaymentMethod.title %></span>
+            </label>
+            <div class="payment-method-description"></div>
+        </div>
+    <% }) %>
 </div>
 
 <script>
-    const cart = {finalPrice: 123.45};
-
-    // objekt potrebný na vygenerovanie popisu platobnej metódy
+    // Objekt potrebný na vygenerovanie popisu platobnej metódy
     const checkoutPayload = {
-        fullPrice: cart.finalPrice,
+        goodsAndServicesPrice: 123.45,
         calculatedProduct: {
-            /** tu bude výsledok kalkulácie produktu **/
+            /** Tu bude výsledok kalkulácie produktu **/
         }
     };
 
-    // získame si pole dostupných platobných metód (bezohľadu na cenu)
-    const availablePromotions = ahoj.getAvailablePromotions();
+    // Získame si pole dostupných Ahoj platobných metód (bezohľadu na sumu košíka)
+    const availablePaymentMethods = ahoj.getAvailablePaymentMethods();
     
-    // pre každú dostupnú platobnú metódu (produktovú akciu) vygeneruj popis platobnej metódy
-    availablePromotions.forEach(promotion => {
-        const $formControl = $(`[data-ahoj-payment-method="${promotion.code}"]`);
+    // Pre každú dostupnú platobnú metódu vyrenderujeme nadpis a popis platobnej metódy
+    availablePaymentMethods.forEach(paymentMethod => {
+        const $currentPaymentMethod = document.querySelector(`[data-payment-method="${paymentMethod.code}"]`);
+        const $currentPaymentMethodTitle = $currentPaymentMethod.querySelector('.payment-method-title');
+        const $currentPaymentMethodDescription = $currentPaymentMethod.querySelector('.payment-method-description');
 
-        // ak platobná metóda nie je k dispozícii pre danú cenu, deaktivuj ju vo formulári
-        const {disabled} = ahoj.getPromotionAvailability(promotion, cart.finalPrice);
-        if (disabled) {
-            $formControl.querySelector("input[name='paymentMethod']").setAttribute("disabled", "disabled");
-        }
+        // Získame si dostupnosť platobnej metódy pre danú sumu košíka
+        const {disabled} = ahoj.getPaymentMethodAvailability(paymentMethod, checkoutPayload.goodsAndServicesPrice);
         
-        // vygeneruj nadpis platobnej metody vnutri .ahoj-title
-        const $promotionTitle = $formControl.querySelector('.ahoj-title');
-        ahoj.renderPromotionTitle($promotionTitle, promotion.code);
+        // Vyrenderujeme nadpis platobnej metódy
+        ahoj.renderPaymentMethodTitle($currentPaymentMethodTitle, paymentMethod.code);
         
-        // vygeneruj popis platobnej metódy vnútri .ahoj-description
-        const $description = $formControl.querySelector(".ahoj-description");
-        ahoj.renderPromotionDescription($description, checkoutPayload, promotion.code);
+        // Vyrenderujeme popis platobnej metódy
+        ahoj.renderPaymentMethodDescription($currentPaymentMethodDescription, checkoutPayload, paymentMethod.code);
+        
+        // (nepovinné) Schováme popis platobnej metódy - ak ju chceme napríklad zobraziť iba pri jej vybraní
+        ahoj.setPaymentMethodVisibility($currentPaymentMethodDescription, false);
+
+        // Ak je platobná metóda neaktívna (napr. je vysoká cena), zakážeme jej výber deaktivovaním input-u typu radio
+        disabled && ($currentPaymentMethod.querySelector("input").disabled = true);
+    });
+
+    // (nepovinné) Nasledujúcu logiku použijeme ak chceme zobraziť popis platobnej metódy len pri jej vybraní:
+    // Keď použivateľ vyberie platobnú metódu, zobrazíme jej popis (ak je k dispozícii)
+    const $allPaymentMethods = document.querySelectorAll('.payment-method');
+    $allPaymentMethods.forEach($paymentMethod => { // iterujeme cez všetky platobné metódy
+        const $paymentMethodInput = $paymentMethod.querySelector("input");
+        const $currentPaymentMethodDescription = $paymentMethod.querySelector('.payment-method-description');
+
+        // Budeme počúvať na zmenu výberu platobnej metódy
+        $paymentMethodInput.addEventListener('change', () => {
+
+            // Schováme všetky popisy platobných metód (ak je popis k dispozícii)
+            $allPaymentMethods.forEach($paymentMethod => {
+                const $paymentMethodDescription = $paymentMethod.querySelector('.payment-method-description');
+                $paymentMethodDescription && ahoj.setPaymentMethodVisibility($paymentMethodDescription, false);
+            });
+
+            // Zobrazíme popis platobnej metódy, ktorá je vybraná
+            $currentPaymentMethodDescription && ahoj.setPaymentMethodVisibility($currentPaymentMethodDescription, true);
+        });
     });
 </script>
+
 ```
 
 
