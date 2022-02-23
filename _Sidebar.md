@@ -13,7 +13,7 @@
     * [renderProductBanner](renderProductBanner)
     * [renderPromotionTitle](renderPromotionTitle)
     * [renderPromotionDescription](renderPromotionDescription)
-    * [getAvailablePromotions](getAvailablePromotions)
+    * [getAvailablePaymentMethods](getAvailablePaymentMethods)
     * [getPromotionAvailability](getPromotionAvailability)
     * [openApplicationIframe](openApplicationIframe)
 1. Dátové typy
