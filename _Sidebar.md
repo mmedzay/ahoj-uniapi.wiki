@@ -14,7 +14,7 @@
     * [renderPromotionTitle](renderPromotionTitle)
     * [renderPaymentMethodDescription](renderPaymentMethodDescription)
     * [getAvailablePaymentMethods](getAvailablePaymentMethods)
-    * [getPromotionAvailability](getPromotionAvailability)
+    * [getPaymentMethodAvailability](getPaymentMethodAvailability)
     * [openApplicationIframe](openApplicationIframe)
 1. Dátové typy
     * [ProductBannerPayload](Type_ProductBannerPayload)
