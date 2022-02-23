@@ -19,8 +19,7 @@
 1. Dátové typy
     * [ProductBannerPayload](Type_ProductBannerPayload)
     * [CalculatedProduct](Type_CalculatedProduct)
-
-
+    * [Instalment](Type_Instalment)
 
 
 
