@@ -4,7 +4,7 @@
 1. [Zobrazenie platobných metód](Zobrazenie-platobných-metód)
 1. [Vytvorenie objednávky a Ahoj žiadosti](Vytvorenie-objednávky-a-Ahoj-žiadosti)
 1. [Notifikačné rozhranie notificationCallbackUrl](Notifikačné-rozhranie-notificationCallbackUrl)
-1. [Získanie stavu žiadosi](Získanie-stavu-žiadosti)
+1. [Získanie informácií o stave žiadosti](Získanie-informácií-o-stave-žiadosti)
 1. [Ahoj API Endpointy](Ahoj-API-Endpointy)
     * [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)
     * [calculation (POST)](Ahoj-API-Endpointy#Calculation)
