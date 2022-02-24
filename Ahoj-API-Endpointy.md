@@ -546,6 +546,174 @@ API_KEY: example123apikey
 https://eshop.test.psws.xyz/dp/ziadost/2112000108?cn=2112000108&cislooz=TEST_ESHOP&sign=B4143920DF57347D&earlyTerminationUrl=%2F&completionUrl=%2F
 ```
 
+### Application-info
+`[GET] /eshop/application/{contractNumber}`
+
+Metóda slúžiaca na získanie základných informácií o žiadosti a jej stave spracovania.
+
+#### Vstupné parametre
+
+| Názov | Typ | Popis | Povinný |
+|:-------|:---------:|:------|:------|
+| API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
+| contractNumber | path | Číslo zmluvy resp. žiadosti | Áno |
+
+#### Návratová hodnota
+ Objekt `ApplicationInfo `: Skrátené vybrané informácie o žiadosti.
+
+
+#### Príklad volania:
+
+```
+GET /eshop/application/1234354433
+Content-Type: */*
+Accept: application/json
+API_KEY: example123apikey
+```
+
+#### Príklad návratovej hodnoty:
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+                
+{
+  "businessPlace" : "...",
+  "contractNumber" : "...",
+  "orderNumber" : "...",
+  "product" : {
+    "amount" : 12345.0,
+    "depositAmount" : 12345.0,
+    "depositPercent" : 12345.0,
+    "instalmentCount" : 12345,
+    "promotion" : {
+      "code" : "...",
+      "name" : "...",
+      "description" : "...",
+      "instalmentIntervalDays" : 12345,
+      "minGoodsPrice" : 12345.0,
+      "minGoodsItemPrice" : 12345.0,
+      "maxGoodsPrice" : 12345.0,
+      "maxGoodsPriceProspect" : 12345.0,
+      "deposit" : { },
+      "depositPercent" : { },
+      "instalmentAmount" : { },
+      "instalmentCount" : { },
+      "loanAmount" : { },
+      "allowedPaymentDeferments" : [ { }, { } ],
+      "allowedInsuranceProducts" : [ { }, { } ],
+      "allowedBonuses" : [ { }, { } ],
+      "allowedCashBacks" : [ { }, { } ],
+      "mandatoryPaymentDeferment" : { },
+      "mandatoryCashBack" : { },
+      "productType" : { }
+    },
+    "bonusType" : {
+      "code" : "...",
+      "name" : "..."
+    },
+    "insuranceType" : {
+      "code" : "...",
+      "name" : "..."
+    },
+    "paymentDeferment" : {
+      "code" : "...",
+      "name" : "...",
+      "months" : 12345
+    },
+    "cashBack" : {
+      "code" : "...",
+      "name" : "...",
+      "amountPercent" : 12345.0,
+      "amountFixed" : 12345.0,
+      "base" : "GOODS_PRICE"
+    },
+    "cashBackAmount" : 12345.0,
+    "goods" : [ {
+      "id" : "...",
+      "count" : 12345,
+      "name" : "...",
+      "price" : 12345.0,
+      "additionalServices" : [ { }, { } ],
+      "typeText" : "...",
+      "nonMaterial" : true,
+      "commodityText" : "...",
+      "codeText" : "..."
+    }, {
+      "id" : "...",
+      "count" : 12345,
+      "name" : "...",
+      "price" : 12345.0,
+      "additionalServices" : [ { }, { } ],
+      "typeText" : "...",
+      "nonMaterial" : true,
+      "commodityText" : "...",
+      "codeText" : "..."
+    } ],
+    "instalment" : {
+      "amount" : 12345.0,
+      "amountWithInsurance" : 12345.0,
+      "insuranceAmount" : 12345.0
+    },
+    "goodsDeliveryCosts" : 12345.0,
+    "goodsDeliveryAddress" : {
+      "name" : "...",
+      "city" : "...",
+      "referenceNumber" : "...",
+      "registerNumber" : "...",
+      "street" : "...",
+      "zipCode" : "...",
+      "country" : { }
+    },
+    "goodsDeliveryTypeText" : "..."
+  },
+  "state" : "AWAITING_DATA_VERIFICATION",
+  "drawdownPaymentInfo" : {
+    "messageForPaymentRecipient" : "...",
+    "specificSymbol" : "...",
+    "variableSymbol" : "..."
+  },
+  "rentalContracts" : [ "...", "..." ],
+  "customer" : {
+    "firstName" : "...",
+    "lastName" : "...",
+    "contactInfo" : {
+      "email" : "...",
+      "mobile" : "..."
+    },
+    "permanentAddress" : {
+      "city" : "...",
+      "referenceNumber" : "...",
+      "registerNumber" : "...",
+      "street" : "...",
+      "zipCode" : "...",
+      "country" : { }
+    },
+    "titles" : [ {
+      "code" : "...",
+      "name" : "..."
+    }, {
+      "code" : "...",
+      "name" : "..."
+    } ],
+    "pin" : "...",
+    "citizenship" : {
+      "code" : "...",
+      "name" : "..."
+    },
+    "personalCard" : {
+      "number" : "...",
+      "cardType" : { }
+    },
+    "incomeSource" : {
+      "code" : "...",
+      "name" : "..."
+    }
+  }
+}
+```
+
 
 
 #### Chybové odpovede
