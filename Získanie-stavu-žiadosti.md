@@ -1,0 +1,1 @@
+Pre získanie informácií o stave existujúcej žiadosti je potrebné realizovať volanie API metódy [application-info](Ahoj-API-Endpointy#Application-info) . 
