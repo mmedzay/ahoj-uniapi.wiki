@@ -562,7 +562,7 @@ Metóda slúžiaca na získanie základných informácií o žiadosti a jej stav
 Objekt `ApplicationInfo`: Skrátené vybrané informácie o žiadosti, ktorých súčasťou je atribút
 `ApplicationInfo.state` - stav žiadosti/zmluvy (číselník ContractState)
 
-| Hodnota `ApplicationInfo.state`  | 
+| Hodnota `ApplicationInfo.state`  | Popis |
 |:-------|:------|
 | DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba |
 | SENT  | Odoslaná - Spracováva sa Ahoj platba |
