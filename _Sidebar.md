@@ -5,7 +5,7 @@
 1. [Vytvorenie objednávky a Ahoj žiadosti](Vytvorenie-objednávky-a-Ahoj-žiadosti)
 1. [Notifikačné rozhranie notificationCallbackUrl](Notifikačné-rozhranie-notificationCallbackUrl)
 1. [Ahoj API Endpointy](Ahoj-API-Endpointy)
-    * [GET payment-methods](Ahoj-API-Endpointy#Payment-methods)
+    * [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)
     * [POST calculation](Ahoj-API-Endpointy#Calculation)
     * [POST application](Ahoj-API-Endpointy#Application)
     * [GET application-url](Ahoj-API-Endpointy#Application-url)
