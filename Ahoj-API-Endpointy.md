@@ -559,7 +559,8 @@ Metóda slúžiaca na získanie základných informácií o žiadosti a jej stav
 | contractNumber | path | Číslo zmluvy resp. žiadosti | Áno |
 
 #### Návratová hodnota
- Objekt `ApplicationInfo `: Skrátené vybrané informácie o žiadosti.
+Objekt `ApplicationInfo`: Skrátené vybrané informácie o žiadosti, ktorých súčasťou je atribút
+`ApplicationInfo.state` - stav žiadosti/zmluvy (číselník ContractState)
 
 
 #### Príklad volania:
