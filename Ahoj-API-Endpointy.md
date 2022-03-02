@@ -35,7 +35,7 @@ Array of [`PaymentMethod`]: Objekt reprezentuje platobnú metódu dostupnú pre 
 | name  | string | Názov platobnej metódy   |  
 | title  | string | Nadpis platobnej metódy zobrazovaný v eshop košíku   |  
 | promotions  | array of `Promotion` | Zoznam všetkých produktov/akcií platobnej metódy   |  
-
+| descriptionHtml  | string | Formátovaný - HTML popis platobnej metódy    |  
 
 
 
