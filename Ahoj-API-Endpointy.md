@@ -264,7 +264,6 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | customer  | komplexný dátový typ zahŕňajúci informácie o zákazníkovi (rozdelený do jednotlivých polí) | Customer  | áno | 
 | customer.firstName  | meno zákazníka | string  | áno | 
 | customer.lastName  | priezvisko zákazníka | string  | áno | 
-| customer.pin  | rodné číslo zákazníka | string  | nie | 
 | customer.contactInfo.email  | kontaktný e-mail zákazníka | string  | áno | 
 | customer.contactInfo.mobile  | kontaktné mobilné číslo zákazníka | string (regex: ^[1-9][0-9]{10,14}$)  | áno | 
 | customer.permanentAddress.street  | názov ulice z fakturačnej adresy. V prípade ak E- shop neparsuje čísla ulice, je možné ich uviesť v tomto parametri | string  | áno | 
@@ -275,32 +274,31 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | product.goodsDeliveryTypeText  | kód, prípadne názov e-shop spôsobu doručenia objednávky | string  | áno | 
 | product.goodsDeliveryAddress  | komplexný dátový typ zahŕňajúci informácie o doručovacej adrese (rozdelený do jednotlivých polí). V prípade, že nie je tento parameter vyplnený použije  sa fakturačná adresa | string  | nie | 
 | product.promotion  | Zákazníkom zvolená Produktová akcia  | `Promotion`  | áno |
-| product.goodsDeliveryAddress.name  | pomenovanie miesta doručenia | string  | áno | 
+| product.goodsDeliveryAddress.name  | pomenovanie miesta doručenia | string  | nie | 
 | product.goodsDeliveryAddress.street  | názov ulice z doručovacej adresy. V prípade ak E-shop neparsuje čísla ulice, je možné ich uviesť v tomto parametri | string  | nie | 
 | product.goodsDeliveryAddress.registerNumber  | súpisné číslo domu doručovacej adresy | string  | nie | 
 | product.goodsDeliveryAddress.referenceNumber  | orientačné číslo domu doručovacej adresy | string  | nie | 
 | product.goodsDeliveryAddress.city  | názov obce doručovacej adresy | string  | nie | 
 | product.goodsDeliveryAddress.zipCode  | poštové smerovacie číslo doručovacej adresy | string  | nie | 
-| product.goodsDeliveryAddress.country  | kód krajiny doručovacej adresy | string  | nie | 
+| product.goodsDeliveryAddress.country  | ISO 3166-1 Alpha-2 kód krajiny doručovacej adresy | string  | nie | 
 | product.goods[]  | komplexný dátový typ zahŕňajúci informácie o tovare rozdelený do jednotlivých polí) | Product  | áno | 
 | product.goods[].name  | názov tovaru | string  | áno | 
-| product.goods[].price  | jednotková cena tovaru v EUR s DPH, v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových  kupónov na danú položku | decimal number  | áno | 
-| product.goods[].id  | jednoznačný identifikátor tovaru na E-shope | string  | áno | 
+| product.goods[].price  | jednotková cena tovaru v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov na danú položku | decimal number  | áno | 
+| product.goods[].id  | jednoznačný identifikátor tovaru na E-shope | string  | nie | 
 | product.goods[].codeText[]  | kód alebo viaceré kódy tovaru - EAN, ISBN, ISSN | string []  | nie | 
 | product.goods[].typeText  | zrozumiteľný kód, názov, prípadne identifikátor typu tovarovej položky - tovar, služba, prepravné náklady,  darčeková poukážka, zľavový kupón, objemová zľava,  nešpecifikovaná položka a pod. | string  | nie | 
 | product.goods[].commodityText[]  | kategórie tovaru | string []  | nie | 
 | product.goods[].nonMaterial  | informácia o tom či je produkt nehmotný/virtuálny napr. nákupná poukážka, SW licencia a iné | (boolean - hodnota „true“ ak je produkt nehmotný/virtuálny, inak „false“)  | nie | 
-| product.goods[].count  | počet objednaných kusov toho istého typu tovaru | integer number  | áno | 
+| product.goods[].count  | počet objednaných kusov toho istého typu tovaru | integer number (nezáporné celé číslo)  | áno | 
 | product.goods[].additionalServices[]  | komplexný dátový typ zahŕňajúci informácie o doplnkových službách k tovaru (rozdelený do jednotlivých polí) |   | nie | 
-| product.goods[].additionalServices[].id  | jednoznačný identifikátor doplnkovej služby | string  | áno | 
+| product.goods[].additionalServices[].id  | jednoznačný identifikátor doplnkovej služby | string  | nie | 
 | product.goods[].additionalServices[].name  | názov doplnkovej služby | string  | áno | 
-| product.goods[].additionalServices[].price  | cena doplnkovej služby v EUR s DPH, v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových  kupónov na danú položku | string  | áno | 
+| product.goods[].additionalServices[].price  | cena doplnkovej služby v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov na danú položku | string  | áno | 
 | product.goods[].additionalServices[].typeText  | zrozumiteľný kód, názov, prípadne identifikátor typu doplnkovej služby – poistenie, predĺžená záruka, montáž a pod. | string  | nie |
-| product.cashBackAmount  | Vypočítaná hodnota cashbacku v eurách |  number  | nie |
-| product.goodsDeliveryCosts  | cena nákladov na dopravu tovaru v EUR s DPH, v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane  zľavových kupónov | decimal number  | áno |
-| state  | "DRAFT" - defaultný stav | string  | áno | 
+| product.goodsDeliveryCosts  | cena nákladov na dopravu tovaru v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov | decimal number  | áno |
 | salesChannel  | "ESHOP" - defaultný stav | string  | áno | 
-| eshopRegisteredCustomer  | Príznak registrovaného klienta e-shopu, nastavený na hodnotu „true“ ak eshop objednávku vypĺňal prihlásený registrovaný zákazník. | boolean  | áno | 
+| eshopWeb  | informácia o doménovom mene webového sídla eshopu | string  | áno | 
+| eshopRegisteredCustomer  | Príznak registrovaného klienta e-shopu, nastavený na hodnotu „true“ ak eshop objednávku vypĺňal prihlásený registrovaný zákazník. | boolean  | nie | 
 | notificationCallbackUrl  | URL adresa notifikačného endpointu na strane partnera/predajne určená na notifikáciu pri zmene stavov žiadosti. | string  | áno | 
 | allowedProducts  | Zoznam povolených produktov, ktoré môžu byť v súvislosti s danou žiadosťou ponúkané. | array of Promotion  | nie | 
 
