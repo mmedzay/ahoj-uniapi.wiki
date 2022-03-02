@@ -272,7 +272,7 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | customer.permanentAddress.registerNumber  | súpisné číslo domu z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.referenceNumber  | orientačné číslo domu z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.city  | názov obce z fakturačnej adresy | string  | áno | 
-| customer.permanentAddress.zipCode  | poštové smerovacie číslo z fakturačnej adresy | string  | áno | 
+| customer.permanentAddress.zipCode  | poštové smerovacie číslo z fakturačnej adresy (country ISO 3166-1 Alpha-2) | string  | áno | 
 | product.goodsDeliveryTypeText  | kód, prípadne názov e-shop spôsobu doručenia objednávky | string  | áno | 
 | product.goodsDeliveryAddress  | komplexný dátový typ zahŕňajúci informácie o doručovacej adrese (rozdelený do jednotlivých polí). V prípade, že nie je tento parameter vyplnený použije  sa fakturačná adresa | string  | nie | 
 | product.goodsDeliveryAddress.name  | pomenovanie miesta doručenia | string  | áno | 
