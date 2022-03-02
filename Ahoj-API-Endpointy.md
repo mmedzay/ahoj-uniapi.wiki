@@ -150,14 +150,17 @@ Metóda slúži na výpočet plnej sady finančných parametrov úveru bez navý
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
 | businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
 
-#### Telo volania
+#### Telo volania (Vstupné parametre pre výpočet parametrov pôžičky)
+Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov produktu.
 
-| Typ | Objekt | Popis |  
-|:-------:|:---------:|:------|
-| application/json  | `Product` | Vstupné parametre pre výpočet parametrov pôžičky  | 
+| Názov | Typ | Popis | Povinný |
+|:-------:|:---------:|:------|:------|
+| depositAmount  | number | Výška akontácie v €   |  Áno |
+| instalmentCount  | number | Počet mesačných splátok. povinné v pripade že sa nejedna o pevnú splátku   |  Áno |
+| promotion.code  | string | Kód akcie   |  Áno |
+| goods.price  | number | Konečná maloobchodná cena tovaru. V prípade že je cena záporná (a zároveň count je null, alebo count == 1) je položka považovaná za zľavu, ktorá bude proporcionálne rozpočítaná medzi ostatné tovary/sluźby. Daná položka následne už nebude na žiadosti figurovať.  |  Áno |
+| goodsDeliveryCosts  | number | Výška režijných nákladov za doručenie tovaru klientovi.   |  Nie |
 
-
-Trieda `Product` reprezentuje základné údaje finančného produktu. Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov produktu.
 
 #### Návratová hodnota
 [`CalculatedProduct`](https://github.com/mmedzay/ahoj-uniapi/wiki/Type_CalculatedProduct): Objekt reprezentuje finančné parametre pre zvolený produkt Ahoj platby. Ide o rozšírenie triedy Produktu o parametre, ktoré sú výstupom kalkulácie.
