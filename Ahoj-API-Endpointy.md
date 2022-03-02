@@ -299,8 +299,7 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | salesChannel  | "ESHOP" - defaultný stav | string  | áno | 
 | eshopWeb  | informácia o doménovom mene webového sídla eshopu | string  | áno | 
 | eshopRegisteredCustomer  | Príznak registrovaného klienta e-shopu, nastavený na hodnotu „true“ ak eshop objednávku vypĺňal prihlásený registrovaný zákazník. | boolean  | nie | 
-| notificationCallbackUrl  | URL adresa notifikačného endpointu na strane partnera/predajne určená na notifikáciu pri zmene stavov žiadosti. | string  | áno | 
-| allowedProducts  | Zoznam povolených produktov, ktoré môžu byť v súvislosti s danou žiadosťou ponúkané. | array of Promotion  | nie | 
+| notificationCallbackUrl  | URL adresa notifikačného endpointu na strane partnera/predajne určená na notifikáciu pri zmene stavov žiadosti. | string  | nie | 
 
 
 #### Návratová hodnota
