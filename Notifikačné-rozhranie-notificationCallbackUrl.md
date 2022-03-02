@@ -154,11 +154,11 @@ Zoznam notifikácií:
 |:-------|:------|:------|:------|
 | DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba | nie |  |
 | SENT  | Odoslaná - Spracováva sa Ahoj platba | nie |  |
-| APPROVED  | Schválená | nie | Expedovať tovar |
+| APPROVED  | Schválená | nie |  |
 | REJECTED  | Zamietnutá  | áno | Ponuka iného spôsobu platby klientovi |
 | DELETED  | Zmazaná | áno | Ponuka iného spôsobu platby klientovi |
 | CANCELLED  | Zrušená | áno | Ponuka iného spôsobu platby klientovi |
-| SIGNED  | Podpísaná - Schválená Ahoj platba | áno |  |
+| SIGNED  | Podpísaná - Schválená Ahoj platba | áno | Expedovať tovar |
 
 
 
