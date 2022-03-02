@@ -258,8 +258,6 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | Názov | Popis | Typ | Povinný |
 |:-------|:---------|:---------|:---------|
 | orderNumber  | Číslo objednávky E-shopu  | string  | áno | 
-| completionUrl  | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade úspešného  poskytnutia služby Ahoj platby.  napr.: https://eshop.com/application/complete/  | string  | nie | 
-| terminationUrl  | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade neposkytnutia  služby Ahoj platby. napr.: https://eshop.com/application/terminated/ | string  | nie | 
 | product.promotion  | Zákazníkom zvolená Produktová akcia  | `Promotion`  | áno |
 | customer  | komplexný dátový typ zahŕňajúci informácie o zákazníkovi (rozdelený do jednotlivých polí) | Customer  | áno | 
 | customer.firstName  | meno zákazníka | string  | áno | 
