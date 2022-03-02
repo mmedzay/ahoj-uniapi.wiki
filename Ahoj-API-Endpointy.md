@@ -303,7 +303,7 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 
 
 #### Návratová hodnota
-`[ApplicationInfo]`(Type_ ApplicationInfo): Objekt reprezentuje skrátené vybrané informácie o žiadosti.
+[ApplicationInfo](Type_ ApplicationInfo): Objekt reprezentuje skrátené vybrané informácie o žiadosti.
 
 
 
@@ -556,7 +556,7 @@ Metóda slúžiaca na získanie základných informácií o žiadosti a jej stav
 | contractNumber | path | Číslo zmluvy resp. žiadosti | Áno |
 
 #### Návratová hodnota
-Objekt `[ApplicationInfo]`(Type_ ApplicationInfo): Skrátené vybrané informácie o žiadosti, ktorých súčasťou je atribút
+Objekt [ApplicationInfo](Type_ ApplicationInfo): Skrátené vybrané informácie o žiadosti, ktorých súčasťou je atribút
 `ApplicationInfo.state` - stav žiadosti/zmluvy (číselník ContractState)
 
 | Hodnota `ApplicationInfo.state`  | Popis |
