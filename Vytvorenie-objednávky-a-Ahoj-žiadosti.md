@@ -10,3 +10,7 @@ definovanú vo vstupných parametroch metódy [/application-url](Ahoj-API-Endpoi
 
 #### Sekvenčný diagram zobrazenia platobných metód, vytvorenia objednávky a Ahoj žiadosti:
 ![](https://github.com/mmedzay/ahoj-uniapi/blob/main/checkout-sequence-diagram.png)
+
+
+#### Ukážka shoppingového formulára žiadosti o úver - zobrazí sa po volaní openApplicationIframe:
+![](https://github.com/mmedzay/ahoj-uniapi/blob/main/ahoj.shopping-form.png)
