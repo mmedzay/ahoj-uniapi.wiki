@@ -184,7 +184,7 @@ API_KEY: example123apikey
   "goods" : [ {
     "price" : 1000
   } ],
-  "goodsDeliveryCosts" : 12345.0,
+  "goodsDeliveryCosts" : 1000,
 }
 }
 ```
@@ -194,7 +194,7 @@ API_KEY: example123apikey
 ```json
 [
   {
-    "amount": 70.89,
+    "amount": 0,
     "depositAmount": 0,
     "depositPercent": 0,
     "instalmentCount": 3,
@@ -215,13 +215,13 @@ API_KEY: example123apikey
     },
     "goods": [
       {
-        "price": 70.89,
-        "totalPrice": 70.89
+        "price": 1000.00,
+        "totalPrice": 1000.00
       }
     ],
     "instalment": {
-      "amount": 23.63,
-      "amountWithInsurance": 23.63,
+      "amount": 333.30,
+      "amountWithInsurance": 333.30,
       "insuranceAmount": 0
     },
     "averageRpmn": 0,
@@ -229,8 +229,8 @@ API_KEY: example123apikey
     "maxReward": 0,
     "reward": 0,
     "rpmn": 0,
-    "totalAmount": 70.89,
-    "totalAmountWithInsurance": 70.89,
+    "totalAmount": 1063.00,
+    "totalAmountWithInsurance": 1063.00,
     "totalCosts": 0
   }
 ]
