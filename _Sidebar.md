@@ -24,6 +24,7 @@
     * [CalculatedProduct](Type_CalculatedProduct)
     * [Instalment](Type_Instalment)
     * [CheckoutPayload](Type_CheckoutPayload)
+    * [PaymentMethod](Type_PaymentMethod)        
 
 
 
