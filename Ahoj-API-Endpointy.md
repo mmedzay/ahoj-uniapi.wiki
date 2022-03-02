@@ -157,7 +157,7 @@ Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov pr
 |:-------:|:---------:|:------|:------|
 | depositAmount  | number | Výška akontácie v €   |  Áno |
 | instalmentCount  | number | Počet mesačných splátok. povinné v pripade že sa nejedna o pevnú splátku   |  Áno |
-| promotion.code  | string | Kód akcie   |  Áno |
+| promotion.code  | string | Kód akcie z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)  |  Áno |
 | goods.price  | number | Konečná maloobchodná cena tovaru. V prípade že je cena záporná (a zároveň count je null, alebo count == 1) je položka považovaná za zľavu, ktorá bude proporcionálne rozpočítaná medzi ostatné tovary/sluźby. Daná položka následne už nebude na žiadosti figurovať.  |  Áno |
 | goodsDeliveryCosts  | number | Výška režijných nákladov za doručenie tovaru klientovi.   |  Nie |
 
