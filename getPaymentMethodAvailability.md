@@ -25,7 +25,7 @@ availablePaymentMethods.forEach(availablePaymentMethod => {
 
 | Poradie |                                             Dátový typ                                              | Popis                |
 |:-------:|:---------------------------------------------------------------------------------------------------:|:---------------------|
-|   1.    |                            [`PaymentMethod`](../types/PaymentMethod.md)                             | Platobná metóda      |
+|   1.    |                            [PaymentMethod](Type_PaymentMethod)                          | Platobná metóda      |
 |   2.    | [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Končná cena produktu |
 
 
