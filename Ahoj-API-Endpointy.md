@@ -398,8 +398,6 @@ API_KEY: example123apikey
     }
   },
   "businessPlace": "TEST_ESHOP",
-  "completionUrl": "/",
-  "terminationUrl": "/",
   "eshopRegisteredCustomer": false,
   "orderNumber": "e5873cef-fbc7-4d47-a0ca-9dd86b875a6e",
   "notificationCallbackUrl": "/",
