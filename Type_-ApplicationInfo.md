@@ -1,5 +1,6 @@
 # Dátový typ: ApplicationInfo
 
+Skrátené vybrané informácie o žiadosti.
 ____
 
 #### Príklad
