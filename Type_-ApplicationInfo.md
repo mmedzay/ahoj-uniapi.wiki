@@ -1,4 +1,4 @@
-# Dátový typ: Instalment
+# Dátový typ: ApplicationInfo
 
 ____
 
