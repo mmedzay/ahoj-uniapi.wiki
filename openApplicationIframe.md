@@ -2,7 +2,7 @@
 ____
 `Ahoj.openApplicationIframe(applicationUrl)`
 
-Metóda na otvorenie Ahoj aplikácie pre dokončenie žiadosti.
+Metóda na otvorenie Ahoj formulára žiadosti o úver.
 
 #### Použitie
 ```javascript
