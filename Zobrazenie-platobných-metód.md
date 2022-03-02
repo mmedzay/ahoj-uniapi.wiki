@@ -7,7 +7,7 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
 * Pre vykreslenie názvu platobnej metódy použijeme Ahoj.js metódu [`Ahoj.renderPaymentMethodTitle`](renderPaymentMethodTitle).
 * Ahoj.js ponúka metódu na kontrolovanie zobrazenia popisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj. setPaymentMethodDescriptionVisibility`](setPaymentMethodDescriptionVisibility). V nižšie uvedenom príklade je ukázaný spôsob kontrolovania zobrazenia popisu platobnej metódy iba vtedy, keď je vybratá.
 
-#### Príklad: Generovanie názvu a popisu produktovej akcie
+#### Príklad: Generovanie názvu a popisu platobnej metódy.
 
 Príklad v šablónovacom jazyku [EJS](https://ejs.co/):
 ```html
