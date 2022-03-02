@@ -9,13 +9,15 @@ ____
   "goodsAndServicesPrice": 123.45,
   "calculatedProduct": {
     ...
-  }
+  },
+  "disabled": true
 }
 ```
 
 #### Parametre
 
-| Názov                   | Dátový typ                                  | Popis                         |
-|-------------------------|---------------------------------------------|-------------------------------|
-| `goodsAndServicesPrice` | `number`                                    | Konečná cena produktu.        |
-| `calculatedProduct`     | [CalculatedProduct](Type_CalculatedProduct) | Výsledok kalkulácie produktu. |
+| Názov                   | Dátový typ                                  | Popis                                               | Povinný |
+| ----------------------- | ------------------------------------------- | --------------------------------------------------- |  ------ |
+| `goodsAndServicesPrice` | `number`                                    | Konečná cena produktu.                              | áno     |
+| `calculatedProduct`     | [CalculatedProduct](Type_CalculatedProduct) | Výsledok kalkulácie produktu.                       | nie     |
+| `disabled`              | `boolean`                                   | Je platobná metóda deaktivovaná?                    | nie     |
