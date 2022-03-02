@@ -152,9 +152,9 @@ Zoznam notifikácií:
 
 | Hodnota `contractState`  | Popis |  Ukončenie procesu | Akcia integrátora |
 |:-------|:------|:------|:------|
-| DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba | áno |  |
-| SENT  | Odoslaná - Spracováva sa Ahoj platba | áno |  |
-| APPROVED  | Schválená | áno | Expedovať tovar |
+| DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba | nie |  |
+| SENT  | Odoslaná - Spracováva sa Ahoj platba | nie |  |
+| APPROVED  | Schválená | nie | Expedovať tovar |
 | REJECTED  | Zamietnutá  | áno | Ponuka iného spôsobu platby klientovi |
 | DELETED  | Zmazaná | áno | Ponuka iného spôsobu platby klientovi |
 | CANCELLED  | Zrušená | áno | Ponuka iného spôsobu platby klientovi |
