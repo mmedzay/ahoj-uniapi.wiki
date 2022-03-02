@@ -164,4 +164,4 @@ Zoznam notifikácií:
 
 
 Výstupné parametre metódy: N/A
-Metóda neposkytuje žiadne výstupné parametre. Potvrdenie prijatia notifikácie je technicky realizované odoslaním HTTP kódu 200.
+Metóda neposkytuje žiadne výstupné parametre. Potvrdenie prijatia notifikácie je technicky realizované odoslaním HTTP kódu 200.Predmetné volanie sa realizuje iba raz - neopakuje sa. 
