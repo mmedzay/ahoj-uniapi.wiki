@@ -2,7 +2,7 @@ Pre zobrazenie a prekreslenie produktového mini baneru služby Ahoj platby na s
 * [Inicializovať JavaScript objekt Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
 * Realizovať HTTP volanie typu POST na prístupový bod [/calculation](Ahoj-API-Endpointy#Calculation) API Ahoj, ktorého odpoveďou je sada finančných parametrov bezúčelového úveru (`CalculatedProduct`) pre sumu jednotkovej ceny za tovar a všetkých zvolených doplnkových služieb produktu (Suma je uvádzaná v EUR s DPH, mala by byť mapovaná v zaplatiteľnej forme - tzn. zaokrúhlená na € centy - maximálne na 2 desatinné miesta). Poznámka: Ak eshop nemá k dispozícii produkt Ahoj platby „v 3 platbách bez navýšenia“, toto volanie nie je potrebné. 
 * Pre vykreslenie alebo prekreslenie (pri aktualizácii ceny, aktualizácii počtu kusov, alebo pridaní doplnkových služieb) produktového mini banneru integrátor použije metódu [Ahoj.renderProductBanner](renderProductBanner), kde na vstupe vloží výsledok kalkulácie produktu z predošlého volania - objekt `CalculatedProduct`, sumu jednotkovej ceny za tovar a všetkých doplnkových služieb
-zvolených Zákazníkom `goodsAndServicesPrice` a selector pozície v HTML stránke integrátora pre zobrazenie obsahu produktového mini baneru.
+zvolených Zákazníkom `goodsAndServicesPrice` a selector pozície v HTML stránke integrátora pre zobrazenie obsahu produktového mini baneru.  V prípade ak sa parametre CalculatedProduct nepodarí vypočítať, napr. kvôli nesplneniu limitov, metóda nenaplní selector.  
 
 ##### Príklad: Generovanie banneru produktu
 
