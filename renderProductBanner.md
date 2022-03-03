@@ -10,7 +10,8 @@ Metóda na vygenerovanie produktového banneru.
 ```javascript
 const selector = '.product-banner';
 const calculatedProduct = {
-    /** výsledok kalkulácie produktu **/
+    /**   tu bude výsledok kalkulácie produktu pre rozložto získaný prostredníctvom volania API metódy [POST] /eshop/{businessPlace}/calculation 
+        } **/
 };
 const productBannerPayload = {
     goodsAndServicesPrice: 123.34,
