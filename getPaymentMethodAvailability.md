@@ -30,4 +30,4 @@ availablePaymentMethods.forEach(availablePaymentMethod => {
 
 
 #### Návratová hodnota
-[`PaymentMethodAvailability`](../types/PaymentMethodAvailability.md): Objekt dostupnosti platobnej metódy pre danú sumu.
+[`PaymentMethodAvailability`](Type_PaymentMethodAvailability): Objekt dostupnosti platobnej metódy pre danú sumu.
