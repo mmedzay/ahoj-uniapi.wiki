@@ -15,10 +15,10 @@
     * [renderProductBanner](renderProductBanner)
     * [renderPaymentMethodTitle](renderPaymentMethodTitle)
     * [renderPaymentMethodDescription](renderPaymentMethodDescription)
+    * [setPaymentMethodDescriptionVisibility](setPaymentMethodDescriptionVisibility)
     * [getAvailablePaymentMethods](getAvailablePaymentMethods)
     * [getPaymentMethodAvailability](getPaymentMethodAvailability)
     * [openApplicationIframe](openApplicationIframe)
-    * [setPaymentMethodDescriptionVisibility](setPaymentMethodDescriptionVisibility)
 1. Dátové typy
     * [ProductBannerPayload](Type_ProductBannerPayload)
     * [CalculatedProduct](Type_CalculatedProduct)
