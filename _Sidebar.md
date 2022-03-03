@@ -26,6 +26,8 @@
     * [CheckoutPayload](Type_CheckoutPayload)
     * [PaymentMethod](Type_PaymentMethod)     
     * [ApplicationInfo](Type_-ApplicationInfo) 
+    * [PaymentMethodAvailability](Type_PaymentMethodAvailability) 
+
 
 
 
