@@ -254,12 +254,13 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | Názov | Typ | Popis | Povinný |
 |:-------:|:---------:|:------|:------|
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
-| businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
+
 
 #### Telo volania
 
 | Názov | Popis | Typ | Povinný |
 |:-------|:---------|:---------|:---------|
+| businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
 | orderNumber  | Číslo objednávky E-shopu  | string  | áno | 
 | customer  | komplexný dátový typ zahŕňajúci informácie o zákazníkovi (rozdelený do jednotlivých polí) | Customer  | áno | 
 | customer.firstName  | meno zákazníka | string  | áno | 
@@ -517,7 +518,6 @@ Metóda slúžiaca na získanie URL linky pre zobrazenie formulára editácie ž
 |:-------|:---------:|:------|:------|
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
 | contractNumber | path | Číslo zmluvy resp. žiadosti | Áno |
-| agentLogin | query |  | Nie |
 | completionUrl | query | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade úspešného poskytnutia služby | Nie |
 | earlyTerminationUrl | query | URL odkaz definovaný E-shopom, na ktorý má byť Zákazník presmerovaný v prípade neposkytnutia služby | Nie |
 
@@ -533,6 +533,8 @@ GET /eshop/application/1234354433}/application-url
 Content-Type: */*
 Accept: application/json
 API_KEY: example123apikey
+completionUrl : "https://eshop.com/application/complete/"
+earlyTerminationUrl : "https://eshop.com/application/terminadted/"
 ```
 
 #### Príklad návratovej hodnoty:
@@ -555,10 +557,11 @@ Metóda slúžiaca na získanie základných informácií o žiadosti a jej stav
 
 #### Návratová hodnota
 Objekt [ApplicationInfo](Type_-ApplicationInfo) : Skrátené vybrané informácie o žiadosti, ktorých súčasťou je atribút
-`ApplicationInfo.state` - stav žiadosti/zmluvy (číselník ContractState)
+`ApplicationInfo.state` - stav žiadosti/zmluvy (číselník ContractState), 
 
 | Hodnota `ApplicationInfo.state`  | Popis |
 |:-------|:------|
+| CREATED  | Rozpracovaná - Spracováva sa Ahoj platba |
 | DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba |
 | SENT  | Odoslaná - Spracováva sa Ahoj platba |
 | APPROVED  | Schválená | 
