@@ -4,7 +4,7 @@ ____
 
 Metóda na vykreslenie názvu metódy platby.
 
-Objekt `Ahoj` - je dostupný po [inicializácii](https://github.com/mmedzay/ahoj-uniapi/wiki/In%C5%A1tal%C3%A1cia-a-inicializ%C3%A1cia-Ahoj-UNI-API-rozhrania) 
+Objekt `Ahoj` obsahuje statické premenné:  - `Ahoj.PAYMENT_METHOD_CODE.ODLOZ_TO` a `Ahoj.PAYMENT_METHOD_CODE.ROZLOZ_TO`
 
 #### Použitie
 ```html
