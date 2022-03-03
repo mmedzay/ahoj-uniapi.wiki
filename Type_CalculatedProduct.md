@@ -4,22 +4,22 @@ ____
 **CalculatedProduct** Vypočítaný finančný produkt 
 
 Objekt obsahuje nasledujúce vypočítané parametre finančného produktu:
-- Celková cena položiek objednávky (goodsPrice) – vypočítaná celková suma
-tovarových položiek, so započítanými prepravnými nákladmi
-(goodsDeliveryCosts)
-- Výška úveru (amount)
-- Výška splátky (instalment.amount)
-- Výška poslednej splátky (lastInstalment.amount)
-- Celková suma úveru aj nákladmi (totalAmount)
-- Celkové náklady úveru (totalCosts)
-- Dátum prvej splátky (firstInstalmentDate)
-- Dátum poslednej splátky (finalMaturity)
-- Úroková sadzba (interest)
-- Priemerná hodnota RPMN (averageRpmn)
-- RPMN (rpmn)
-- Maximálna výška odplaty (maxReward)
-- Výška odplaty (reward)
+#### Parametre
 
+| Názov           |          Dátový typ           | Popis           |
+|-----------------|:-----------------------------:|:----------------|
+| amount |           `number`            | Vypočítaná výška úveru (v prípade že sa nejedná o splátkový produkt tak požadovaná výška úveru) |
+| totalAmount |           `number`            | 	Celkové náklady úveru v €   |
+| totalCosts |           `number`            | Celkové náklady v €   |
+| depositAmount |           `number`            | Výška akontácie v €. povinné je jedno z depositAmount, depositPercent, v prípade že sú vyplnené oba, pre výpočet sa použije depositAmount   |
+| instalmentCount |           `number`            | Počet mesačných splátok. povinné v pripade že sa nejedna o pevnú splátku   |
+| instalment.Amount |           `number`            | Výška mesačnej splátky v €   |
+| lastInstalment.amount |           `number`            | Výška mesačnej splátky v €   |
+| interest |           `number`            | 	Vypočítaný úrok v %   |
+| rpmn |           `number`            | RPMN v %   |
+| promotion |           Objekt `Promotion`            | Zvolená akcia, povinné vždy. pri posielaní stačí vyplnit code   |
+| firstInstalmentDate |           `string`            | dátum prvej splátky   |
+| finalMaturityDate |           `string`            | dátum splatenia úveru   |
 
 #### Príklad
 
@@ -323,9 +323,6 @@ tovarových položiek, so započítanými prepravnými nákladmi
 }
 ```
 
-#### Parametre
 
-| Názov           |          Dátový typ           | Popis           |
-|-----------------|:-----------------------------:|:----------------|
-| instalmentCount |           `number`            | Počet splátok.  |
-| instalment      | [`Instalment`](Type_Instalment) | Objekt splátky. |
+
+
