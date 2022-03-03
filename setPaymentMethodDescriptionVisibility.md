@@ -22,7 +22,7 @@ Metóda na nastavenie viditeľnosti popisu platobnej metódy, ktorý je vyrender
 | Poradie |                                                                    Dátový typ                                                                    | Popis                                                                                |
 |:-------:|:------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------|
 |    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | Element, ktorý obsahuje popis platobnej metódy, ktorému chceme nastaviť viditeľnosť. |
-|    2    |                      [`boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)                       | Má sa popis platobnej metódy zobraziť?                                               |
+|    2    |                      [`boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)                       | Má sa popis platobnej metódy zobraziť? (True = áno, zobraziť)                                              |
 
 #### Návratová hodnota
 `void`: Metóda nevracia žiadnu hodnotu.
