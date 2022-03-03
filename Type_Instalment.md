@@ -16,6 +16,6 @@ ____
 
 | Názov               | Dátový typ | Popis             |
 |---------------------|:----------:|:------------------|
-| amount              |  `number`  | Suma.             |
-| amountWithInsurance |  `number`  | Suma s poistením. |
-| insuranceAmount     |  `number`  | Poistená suma.    |
+| amount              |  `number`  | Výška mesačnej splátky            |
+| amountWithInsurance |  `number`  | Výška mesačnej splátky  s poistením. |
+| insuranceAmount     |  `number`  | Výška mesačného poistenia  |
