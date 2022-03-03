@@ -14,6 +14,7 @@ ____
 | `minGoodsPrice ` | `number`        | Minimálna cena financovaného tovaru.       |
 | `minGoodsItemPrice ` | `number`        | Minimálna cena tovarovej položky       |
 | `maxGoodsPrice ` | `number`        | Maximálna cena tovaru pre existujúceho klienta       |
+| `maxGoodsPriceProspect ` | `number`        | Maximálna cena tovaru pre nového klienta      |
 | `instalmentCount ` | `Integer`        | Rozsah hodnot pre počet splátok       |
 | `instalmentAmount ` | `Decimal`        | Rozsah hodnot pre výšku úveru       |
 | `productType ` | Objekt `Type`- code, name        | Typ produktu       |
