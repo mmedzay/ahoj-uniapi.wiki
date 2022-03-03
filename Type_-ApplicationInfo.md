@@ -152,12 +152,14 @@ ____
 | product              |  `Product`  | Trieda reprezentuje základné údaje finančného produktu. Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov produktu.             |
 | state              |  `ContractState `  | Vymenovaný zoznam stavov žiadostí.          |
 
-| Hodnota pre objekt typu`ContractState`  | Popis |
-|:-------|:------|
-| DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba |
-| SENT  | Odoslaná - Spracováva sa Ahoj platba |
-| APPROVED  | Schválená | 
-| REJECTED  | Zamietnutá  | 
-| DELETED  | Zmazaná | 
-| CANCELLED  | Zrušená | 
-| SIGNED  | Podpísaná - Schválená Ahoj platba | 
+| Hodnota `contractState`  | Popis |  Ukončenie procesu | Akcia integrátora |
+|:-------|:------|:------|:------|
+| DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba | nie |  |
+| SENT  | Odoslaná - Spracováva sa Ahoj platba | nie |  |
+| APPROVED  | Schválená | nie |  |
+| REJECTED  | Zamietnutá  | áno | Ponuka iného spôsobu platby klientovi |
+| DELETED  | Zmazaná | áno | Ponuka iného spôsobu platby klientovi |
+| CANCELLED  | Zrušená | áno | Ponuka iného spôsobu platby klientovi |
+| SIGNED  | Podpísaná - Schválená Ahoj platba | áno | Expedovať tovar |
+
+
