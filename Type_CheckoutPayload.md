@@ -18,6 +18,6 @@ ____
 
 | Názov                   | Dátový typ                                  | Popis                                               | Povinný |
 | ----------------------- | ------------------------------------------- | --------------------------------------------------- |  ------ |
-| `goodsAndServicesPrice` | `number`                                    | Konečná cena produktu.                              | áno     |
+| `goodsAndServicesPrice` | `number`                                    | Celková cena objednávky vrátane dopravy s DPH na centy zaokrúhlená.                              | áno     |
 | `calculatedProduct`     | [CalculatedProduct](Type_CalculatedProduct) | Výsledok kalkulácie produktu.                       | nie (Pre Rozlož.to povinný)    |
 
