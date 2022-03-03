@@ -19,5 +19,5 @@ ____
 | Názov                   | Dátový typ                                  | Popis                                               | Povinný |
 | ----------------------- | ------------------------------------------- | --------------------------------------------------- |  ------ |
 | `goodsAndServicesPrice` | `number`                                    | Konečná cena produktu.                              | áno     |
-| `calculatedProduct`     | [CalculatedProduct](Type_CalculatedProduct) | Výsledok kalkulácie produktu.                       | nie     |
-| `disabled`              | `boolean`                                   | Je platobná metóda deaktivovaná?                    | nie     |
+| `calculatedProduct`     | [CalculatedProduct](Type_CalculatedProduct) | Výsledok kalkulácie produktu.                       | nie (Pre Rozlož.to povinný)    |
+
