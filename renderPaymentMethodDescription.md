@@ -21,7 +21,7 @@ Metóda na generovanie popisu platobnej metódy.
 
     // Objekt obsahujúci údaje o generovaní platobnej metódy
     const rozlozToCheckoutPayload = {
-        goodsAndServicesPrice: 123.45,
+        goodsAndServicesPrice: 123.45, /** cena tovarov a služieb vrátane doručovacích nákladov  **/
         calculatedProduct: {
             /** tu bude výsledok kalkulácie produktu pre rozložto získaný prostredníctvom volania API metódy [POST] /eshop/{businessPlace}/calculation  **/
         }
