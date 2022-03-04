@@ -37,15 +37,25 @@ Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prost
     * [renderProductBanner](renderProductBanner)
     * [renderPaymentMethodTitle](renderPaymentMethodTitle)
     * [renderPaymentMethodDescription](renderPaymentMethodDescription)
+    * [setPaymentMethodDescriptionVisibility](setPaymentMethodDescriptionVisibility)
     * [getAvailablePaymentMethods](getAvailablePaymentMethods)
     * [getPaymentMethodAvailability](getPaymentMethodAvailability)
     * [openApplicationIframe](openApplicationIframe)
-    * [setPaymentMethodDescriptionVisibility](setPaymentMethodDescriptionVisibility)
 1. Dátové typy
     * [ProductBannerPayload](Type_ProductBannerPayload)
     * [CalculatedProduct](Type_CalculatedProduct)
     * [Instalment](Type_Instalment)
     * [CheckoutPayload](Type_CheckoutPayload)
+    * [PaymentMethod](Type_PaymentMethod)     
+    * [ApplicationInfo](Type_-ApplicationInfo) 
+    * [PaymentMethodAvailability](Type_PaymentMethodAvailability) 
+    * [Promotion](Type_Promotion) 
+
+
+
+
+
+
 
 
 
