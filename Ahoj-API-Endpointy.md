@@ -356,52 +356,109 @@ API_KEY: example123apikey
     },
     "goods": [
       {
-        "id": "5",
-        "name": "Incredible Steel Towels",
+        "id": "2",
+        "name": "Fantastic Soft Tuna",
         "count": "1",
-        "price": "24.31",
-        "additionalServices": []
+        "price": "10.33",
+        "additionalServices": [
+          {
+            "id": "1",
+            "name": "Insurrance",
+            "price": "9.99"
+          },
+          {
+            "id": "2",
+            "name": "Quick repair",
+            "price": "19.99"
+          },
+          {
+            "id": "3",
+            "name": "Extended warranty",
+            "price": "29.99"
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "name": "Fantastic Concrete Chips",
+        "count": "2",
+        "price": "5.19"
       }
     ],
     "goodsDeliveryAddress": {
-      "city": "Bratislava",
+      "city": "Senica",
       "country": {
         "code": "SK",
         "name": "Slovakia"
       },
       "name": "Home",
-      "referenceNumber": "123/45",
-      "registerNumber": "1",
-      "street": "Bottova",
-      "zipCode": "81109"
+      "referenceNumber": "56",
+      "registerNumber": "1234",
+      "street": "Hviezdoslavova",
+      "zipCode": "90501"
     },
-    "goodsDeliveryCosts": 123.45,
+    "goodsDeliveryCosts": 0,
     "goodsDeliveryTypeText": "local_pickup"
   },
   "customer": {
     "contactInfo": {
-      "email": "example@example.com",
-      "mobile": "421912345678"
+      "email": "dev1638366509@ahoj.shopping",
+      "mobile": "+421 123 456 789"
     },
-    "firstName": "Test",
-    "lastName": "Customer",
+    "firstName": "John",
+    "lastName": "Doe",
     "permanentAddress": {
       "city": "Bratislava",
       "country": {
         "code": "SK",
         "name": "Slovakia"
       },
-      "name": "Home",
-      "referenceNumber": "123/45",
-      "registerNumber": "1",
-      "street": "Bottova",
-      "zipCode": "81109"
+      "name": "My address",
+      "referenceNumber": "56",
+      "registerNumber": "12345",
+      "street": "Hviezdoslavova",
+      "zipCode": "81103"
     }
   },
   "businessPlace": "TEST_ESHOP",
+  "allowedProducts": [
+    {
+      "code": "DP_DEFER_IT",
+      "name": "Zaplať o 30 dní",
+      "description": "Nakúp teraz, splať o 30 dní",
+      "instalmentIntervalDays": 30,
+      "minGoodsPrice": 10,
+      "minGoodsItemPrice": 2,
+      "maxGoodsPrice": 300,
+      "maxGoodsPriceProspect": 300,
+      "deposit": {
+        "from": 0,
+        "to": 0,
+        "step": 0
+      },
+      "depositPercent": {
+        "from": 0,
+        "to": 0,
+        "step": 0
+      },
+      "instalmentCount": {
+        "from": 1,
+        "to": 1,
+        "step": 1
+      },
+      "loanAmount": {
+        "from": 10,
+        "to": 350
+      },
+      "productType": {
+        "code": "GOODS_DEFERRED_PAYMENT",
+        "name": "Kúp teraz, zaplať neskôr"
+      }
+    }
+  ],
   "eshopRegisteredCustomer": false,
-  "orderNumber": "e5873cef-fbc7-4d47-a0ca-9dd86b875a6e",
-  "notificationCallbackUrl": "/",
+  "orderNumber": "ade52117-3d33-4eb0-bf4a-4c9d8087920b",
+  "notificationCallbackUrl": "http://localhost:3000/notification",
   "salesChannel": "ESHOP",
   "state": "DRAFT",
   "eshopWeb": "TEST_ESHOP"
