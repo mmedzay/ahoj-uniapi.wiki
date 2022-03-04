@@ -7,138 +7,97 @@ ____
 
 ```json
 {
-  "businessPlace" : "...",
-  "contractNumber" : "...",
-  "orderNumber" : "...",
-  "product" : {
-    "amount" : 12345.0,
-    "depositAmount" : 12345.0,
-    "depositPercent" : 12345.0,
-    "instalmentCount" : 12345,
-    "promotion" : {
-      "code" : "...",
-      "name" : "...",
-      "description" : "...",
-      "instalmentIntervalDays" : 12345,
-      "minGoodsPrice" : 12345.0,
-      "minGoodsItemPrice" : 12345.0,
-      "maxGoodsPrice" : 12345.0,
-      "maxGoodsPriceProspect" : 12345.0,
-      "deposit" : { },
-      "depositPercent" : { },
-      "instalmentAmount" : { },
-      "instalmentCount" : { },
-      "loanAmount" : { },
-      "allowedPaymentDeferments" : [ { }, { } ],
-      "allowedInsuranceProducts" : [ { }, { } ],
-      "allowedBonuses" : [ { }, { } ],
-      "allowedCashBacks" : [ { }, { } ],
-      "mandatoryPaymentDeferment" : { },
-      "mandatoryCashBack" : { },
-      "productType" : { }
+    "businessPlace": "TEST_ESHOP",
+    "contractNumber": "2203000028",
+    "orderNumber": "6691703e-74b2-4b5e-9619-38d81931d7af",
+    "product": {
+        "amount": 42.0,
+        "depositAmount": 0,
+        "depositPercent": 0.0000,
+        "instalmentCount": 1,
+        "promotion": {
+            "code": "DP_DEFER_IT",
+            "name": "Zaplať o 30 dní",
+            "description": "Nakúp teraz, splať o 30 dní",
+            "instalmentIntervalDays": 30,
+            "minGoodsPrice": 10.0,
+            "minGoodsItemPrice": 2.0,
+            "maxGoodsPrice": 300.0,
+            "maxGoodsPriceProspect": 300.0,
+            "deposit": {
+                "from": 0.0,
+                "to": 0.0,
+                "step": 0.0
+            },
+            "depositPercent": {
+                "from": 0.0,
+                "to": 0.0,
+                "step": 0.0
+            },
+            "instalmentCount": {
+                "from": 1,
+                "to": 1,
+                "step": 1
+            },
+            "loanAmount": {
+                "from": 10.0,
+                "to": 350.0
+            },
+            "productType": {
+                "code": "GOODS_DEFERRED_PAYMENT",
+                "name": "Kúp teraz, zaplať neskôr"
+            }
+        },
+        "goods": [
+            {
+                "name": "Rustic Steel Car",
+                "price": 10.5,
+                "totalPrice": 42.0,
+                "id": "2",
+                "count": 4,
+                "displayValue": "Rustic Steel Car"
+            }
+        ],
+        "instalment": {
+            "amount": 42.00,
+            "amountWithInsurance": 42.00,
+            "insuranceAmount": 0
+        },
+        "goodsDeliveryCosts": 0,
+        "goodsDeliveryAddress": {
+            "name": "Home",
+            "city": "Senica",
+            "referenceNumber": "56",
+            "registerNumber": "1234",
+            "street": "Hviezdoslavova",
+            "zipCode": "90501",
+            "country": {
+                "code": "SK",
+                "name": "Slovenská republika"
+            }
+        },
+        "goodsDeliveryTypeText": "local_pickup"
     },
-    "bonusType" : {
-      "code" : "...",
-      "name" : "..."
-    },
-    "insuranceType" : {
-      "code" : "...",
-      "name" : "..."
-    },
-    "paymentDeferment" : {
-      "code" : "...",
-      "name" : "...",
-      "months" : 12345
-    },
-    "cashBack" : {
-      "code" : "...",
-      "name" : "...",
-      "amountPercent" : 12345.0,
-      "amountFixed" : 12345.0,
-      "base" : "LOAN_AMOUNT"
-    },
-    "cashBackAmount" : 12345.0,
-    "goods" : [ {
-      "id" : "...",
-      "count" : 12345,
-      "name" : "...",
-      "price" : 12345.0,
-      "additionalServices" : [ { }, { } ],
-      "typeText" : "...",
-      "nonMaterial" : true,
-      "commodityText" : "...",
-      "codeText" : "..."
-    }, {
-      "id" : "...",
-      "count" : 12345,
-      "name" : "...",
-      "price" : 12345.0,
-      "additionalServices" : [ { }, { } ],
-      "typeText" : "...",
-      "nonMaterial" : true,
-      "commodityText" : "...",
-      "codeText" : "..."
-    } ],
-    "instalment" : {
-      "amount" : 12345.0,
-      "amountWithInsurance" : 12345.0,
-      "insuranceAmount" : 12345.0
-    },
-    "goodsDeliveryCosts" : 12345.0,
-    "goodsDeliveryAddress" : {
-      "name" : "...",
-      "city" : "...",
-      "referenceNumber" : "...",
-      "registerNumber" : "...",
-      "street" : "...",
-      "zipCode" : "...",
-      "country" : { }
-    },
-    "goodsDeliveryTypeText" : "..."
-  },
-  "state" : "SENT_ZE",
-  "drawdownPaymentInfo" : {
-    "messageForPaymentRecipient" : "...",
-    "specificSymbol" : "...",
-    "variableSymbol" : "..."
-  },
-  "rentalContracts" : [ "...", "..." ],
-  "customer" : {
-    "firstName" : "...",
-    "lastName" : "...",
-    "contactInfo" : {
-      "email" : "...",
-      "mobile" : "..."
-    },
-    "permanentAddress" : {
-      "city" : "...",
-      "referenceNumber" : "...",
-      "registerNumber" : "...",
-      "street" : "...",
-      "zipCode" : "...",
-      "country" : { }
-    },
-    "titles" : [ {
-      "code" : "...",
-      "name" : "..."
-    }, {
-      "code" : "...",
-      "name" : "..."
-    } ],
-    "pin" : "...",
-    "citizenship" : {
-      "code" : "...",
-      "name" : "..."
-    },
-    "personalCard" : {
-      "number" : "...",
-      "cardType" : { }
-    },
-    "incomeSource" : {
-      "code" : "...",
-      "name" : "..."
+    "state": "DRAFT",
+    "customer": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "contactInfo": {
+            "email": "dev1638366509@ahoj.shopping",
+            "mobile": "421 123 456 789"
+        },
+        "permanentAddress": {
+            "city": "Bratislava",
+            "referenceNumber": "56",
+            "registerNumber": "12345",
+            "street": "Hviezdoslavova",
+            "zipCode": "81103",
+            "country": {
+                "code": "SK",
+                "name": "Slovenská republika"
+            }
+        }
     }
-  }
 }
 ```
 
