@@ -51,7 +51,7 @@ Príklad v šablónovacom jazyku [EJS](https://ejs.co/):
         const $currentPaymentMethodDescription = $currentPaymentMethod.querySelector('.payment-method-description');
 
         // Získame si dostupnosť platobnej metódy pre danú sumu košíka
-        const {disabled} = ahoj.getPaymentMethodAvailability(paymentMethod, checkoutPayload.goodsAndServicesPrice);
+        const {disabled} = ahoj.getPaymentMethodAvailability(paymentMethod.code, checkoutPayload.goodsAndServicesPrice);
         
         // Vyrenderujeme nadpis platobnej metódy
         ahoj.renderPaymentMethodTitle($currentPaymentMethodTitle, paymentMethod.code);
