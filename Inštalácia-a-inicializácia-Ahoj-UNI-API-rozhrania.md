@@ -22,6 +22,7 @@ Pri používaní volaní na **Ahoj API** je potrebné:
     * **Produkčné prostredie (Prod)** - `BASE_URL = https://api.ahojsplatky.sk`
 
 * Každé HTTP volanie na Ahoj API musí obsahovať HTTP hlavičku (header) `API_KEY` s hodnotou daného autorizačneho kľúča.
+_Zoznam všetkých dostupných [Ahoj API Endpointov](Ahoj-API-Endpointy)._
 
 ## Inštalácia a inicializácia Ahoj.js
 
