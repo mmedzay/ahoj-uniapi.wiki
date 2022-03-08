@@ -1,6 +1,6 @@
 Na odoslanie žiadosti zo strany integrátora pre zaplatenie tovaru z objednávky
 prostredníctvom služby Ahoj platby je nutné vykonať nasledujúci postup krokov:
-* [Inicializovať JavaScript objekt Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
+* [Inicializáciu JavaScript objektu Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
 * Po vytvorení objednávky Zákazníkom integrátor validuje vstupy neskôr použité pre volanie metódy [/application](Ahoj-API-Endpointy#Application). Určenie momentu volania nasledovných metód je ponechané na zvážení integrátora (napr. stlačenie tlačidla - Dokončiť nákup s povinnosťou platby).
 * Integrátor zavolá API Ahoj metódu [/application](Ahoj-API-Endpointy#Application) so vstupmi z objednávky doplnené o konfiguračné údaje potrebné pre spracovanie požiadavky na strane API Ahoj. 
 * Integrátor zavolá API Ahoj metódu [/application/{applicationInfo.contractNumber}/application-url](Ahoj-API-Endpointy#Application-url). Kde na vstupe vloží výsledok predošlého volania - `ApplicationInfo.contractNumber` (pridelené číslo žiadosti/budúcej zmluvy)  Súčasťou výstupných parametrov volania [/application/{applicationInfo.contractNumber}/application-url](Ahoj-API-Endpointy#Application-url) je `applicationUrl` - URL odkaz, prostredníctvom ktorého sa zobrazuje iframe s obrazovkou obsahujúcou formulár žiadosti o úver s predvyplnenými fakturačnými údajmi Zákazníka z objednávky uskutočnenej na strane integrátora.
