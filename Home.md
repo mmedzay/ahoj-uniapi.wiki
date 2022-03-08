@@ -11,7 +11,7 @@ Tento dokument slúži ako podklad pre platformovo nezávislú integráciu regis
 | API Ahoj  | Application Programming Interface – aplikačné programové REST rozhranie back-endových služieb Ahoj|
 | Integrátor  | Prevádzkovateľ obchodného miesta ktorý realizuje integráciu s Ahoj UNI API rozhraním |
 | Klient  | Osoba, ktorá využíva Ahoj platby. Má aktívny účet Ahoj zóny |
-| Zákazník  | Osoba, ktorá využíva služby Obchodníka. |
+| Zákazník  | Osoba, ktorá využíva služby Obchodníka / Obchodného miesta. |
 | Obchodné miesto | Elektronická služba spostredkujúca Ahoj platby |
 | Ahoj.js  | Ahoj JavaScript-ová knižnica |
 
