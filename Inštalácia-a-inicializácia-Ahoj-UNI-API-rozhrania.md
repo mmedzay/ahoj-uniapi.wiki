@@ -7,7 +7,7 @@ Ahoj UNI API rozhranie umožňuje napríklad:
 
 ## Používanie Ahoj API
 Pri používaní volaní na **Ahoj API** je potrebné:
-* Prístup k autorizačnému kľúču (`API_KEY`) predajného miesta (`business_place`). *Zodpovednosť nad týmto kľúčom je na strane integrátora*.
+* Prístup k autorizačnému kľúču (`API_KEY`), ktoré má pridelený unikátny kód predajného miesta (`business_place`). *Zodpovednosť nad týmto kľúčom je na strane integrátora*.
 * API Ahoj volania sa skladajú z `BASE_URL` napr. `https://api.test.psws.xyz` a špecifického endpointu napr. `/eshop/{businessPlace}/calculation`
 * Pre testovacie prostredie sa nastaví na `BASE_URL = https://api.test.psws.xyz `
 * Pre produkčné prostredie sa nastaví na `BASE_URL = https://api.ahojsplatky.sk`
