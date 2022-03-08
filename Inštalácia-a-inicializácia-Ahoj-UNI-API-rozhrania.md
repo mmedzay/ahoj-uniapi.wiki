@@ -27,9 +27,9 @@ Pri používaní volaní na **Ahoj API** je potrebné:
 
 ### Inštalácia **Ahoj.js**
 Pre nainštalovanie Ahoj.js je potrebné:
-* Vloženie zdrojových súborov Ahoj.js:
-  * JavaScript skriptu ahoj.min.js do kódu hlavičky stránky. Tento súbor obsahuje JavaScript knižnicu, ktorá je potrebná na používanie Ahoj.js.
-  * CSS súboru ahoj.min.css do kódu hlavičky stránky. Tento súbor obsahuje štýly potrebné na vykreslenie komponentov Ahoj.js, ako je napríklad produktový banner.
+* Vloženie zdrojových súborov Ahoj.js :
+  * JavaScript skriptu ahoj.min.js (//TBD: Dostupného na https://eshop.ahojsplatky.sk/merchant/uniplugin/ahoj.min.js) do kódu hlavičky stránky. Tento súbor obsahuje JavaScript knižnicu, ktorá je potrebná na používanie Ahoj.js.
+  * CSS súboru ahoj.min.css (//TBD: Dostupného na https://eshop.ahojsplatky.sk/merchant/uniplugin/ahoj.min.css) do kódu hlavičky stránky. Tento súbor obsahuje štýly potrebné na vykreslenie komponentov Ahoj.js, ako je napríklad produktový banner.
   * Zdrojové súbory odporúčame vložiť na koniec hlavičky HTML dokumentu (`<HEAD>`), pred inicializáciou
 
 ### Inicializácia Ahoj.js
