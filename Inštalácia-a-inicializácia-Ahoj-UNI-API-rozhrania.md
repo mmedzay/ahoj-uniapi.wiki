@@ -10,12 +10,17 @@ Pri používaní volaní na **Ahoj API** je potrebné:
 * Prístup k autorizačnému kľúču (`API_KEY`), ktoré má pridelený unikátny kód predajného miesta (`business_place`). *Zodpovednosť nad týmto kľúčom je na strane integrátora*.
 * API Ahoj volania sa skladajú z `BASE_URL` napr. `https://api.test.psws.xyz` a špecifického endpointu napr. `/eshop/{businessPlace}/calculation`
 * API Ahoj využíva nasledovné vývojárske režimy: 
-* Dev prostredie - `BASE_URL = https://api.dev.psws.xyz`
-* Testovacie prostredie - `BASE_URL = https://api.test.psws.xyz `
-* Produkčné prostredie - `BASE_URL = https://api.ahojsplatky.sk`
-* Implementácia na strane integrátora musí byť realizovaná primárne na testovacom prostredí (TEST)
-* Pre účely developmentu a testovania prosím použite nasledujúce hodnoty pre parametre `businessPlace` => `TEST_ESHOP`,
-`eshopKey` => `1111111111aaaaaaaaaa2222`
+    * **Developerské prostredie (Dev)** - `BASE_URL = https://api.test.psws.xyz `
+    * **Testovacie prostredie (Pilot)** - `BASE_URL = https://api.pilot.ahojsplatky.sk `
+    * **Produkčné prostredie (Prod)** - `BASE_URL = https://api.ahojsplatky.sk`
+* Implementácia na strane integrátora musí byť realizovaná primárne na testovacom prostredí (Prod)
+* Pre účely developmentu a testovania prosím použite nasledujúce hodnoty pre parametre
+    * Pre **Developerské prostredie (Dev)**  
+      *  `businessPlace` => `TEST_ESHOP`
+      *  `eshopKey` => `1111111111aaaaaaaaaa2222`
+    * **Testovacie prostredie (Pilot)** - `BASE_URL = https://api.pilot.ahojsplatky.sk `
+    * **Produkčné prostredie (Prod)** - `BASE_URL = https://api.ahojsplatky.sk`
+
 * Každé HTTP volanie na Ahoj API musí obsahovať HTTP hlavičku (header) `API_KEY` s hodnotou daného autorizačneho kľúča.
 
 ## Inštalácia a inicializácia Ahoj.js
