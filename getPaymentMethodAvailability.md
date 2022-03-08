@@ -1,6 +1,6 @@
 # Metóda: getPaymentMethodAvailability
 ____
-`Ahoj.getPaymentMethodAvailability(paymentMethodCode, finalPrice)`
+`Ahoj.getPaymentMethodAvailability(paymentMethodCode, goodsAndServicesPrice)`
 
 Metóda pre získanie dostupnosti konkrétnej platobnej metódy.
 
