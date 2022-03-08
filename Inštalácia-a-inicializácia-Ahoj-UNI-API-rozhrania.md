@@ -25,7 +25,7 @@ Pri používaní volaní na **Ahoj API** je potrebné:
 
 _Zoznam všetkých dostupných [Ahoj API Endpointov](Ahoj-API-Endpointy)._
 
-## Inštalácia a inicializácia Ahoj.js (Client-side)
+## Inštalácia a inicializácia Ahoj.js 
 
 ### Inštalácia **Ahoj.js**
 Pre nainštalovanie Ahoj.js je potrebné:
