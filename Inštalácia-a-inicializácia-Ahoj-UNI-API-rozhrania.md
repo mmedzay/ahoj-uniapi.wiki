@@ -39,6 +39,9 @@ Pre inicializáciu Ahoj.js je potrebné
 * Realizovať HTTP volanie typu GET na prístupový bod [/payment-methods](Ahoj-API-Endpointy#Payment-methods) backendových služieb API Ahoj, ktorého odpoveďou je zoznam dostupných platobných metód ako aj ich parametrov. Je dôležité aby si integrátor implementoval cache-ovanie tohto volania (Odporúčame aspoň každú hodinu). 
 * Inicializovať JavaScript objekt Ahoj pomocou konfigurácie, ktorá zároveň obsahuje zoznam dostupných platobných metód z predošlého volania API Ahoj.
 
+#### Diagram znázorňujúci inicializáciu Ahoj UNI API rozhrania
+![](https://github.com/mmedzay/ahoj-uniapi/blob/main/inicialisation.png)
+
 #### Príklad inicializácie Ahoj.js
 ```html
 <head>
