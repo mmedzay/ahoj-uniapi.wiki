@@ -10,12 +10,12 @@ const goodsAndServicesPrice = 123.45;
 const availablePaymentMethods = ahoj.getAvailablePaymentMethods();
 
 availablePaymentMethods.forEach(availablePaymentMethod => {
-    const {disabled} = ahoj.getPaymentMethodAvailability(availablePaymentMethod.code, goodsAndServicesPrice);
+    const availablePaymentMethodCode = availablePaymentMethod.code;
+    const {disabled} = ahoj.getPaymentMethodAvailability(availablePaymentMethodCode, goodsAndServicesPrice);
     
     // Ak platobná metóda nie je k dispozícii pre danú sumu, deaktivujeme input typu radio
     if (disabled) {
-        const paymentMethodCode = availablePaymentMethod.code;
-        const $paymentMethodRadioInput = document.querySelector(`input[value="${paymentMethodCode}"]`);
+        const $paymentMethodRadioInput = document.querySelector(`input[value="${availablePaymentMethodCode}"]`);
         $paymentMethodRadioInput.disabled = true;
     }
 });
