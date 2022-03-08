@@ -1,11 +1,15 @@
 Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nutné realizovať nasledovné kroky:
 
-* [Inicializácia JavaScript objekt Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
-* Realizácia HTTP volania typu POST na prístupový bod [/calculation](Ahoj-API-Endpointy#Calculation) API Ahoj, ktorého odpoveďou je sada finančných parametrov bezúčelového úveru (`CalculatedProduct`) pre celkovú sumu objednávky vrátane doručovacích nákladov (Suma je uvádzaná v EUR s DPH). Tento objekt neskôr používame pri vykreslení opisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj.renderPaymentMethodDescription`](renderPaymentMethodDescription)
-* Volanie Ahoj.js metódy [`Ahoj.getPaymentMethodAvailability`](getPaymentMethodAvailability), ktorá vypočíta dostupnosť platobnej metódy pre celkovú sumu objednaných tovarov bez doručovacích nákladov. Vstupnými parametrami metódy je: objekt `PaymentMethod` z výstupu predošlej metódy a celková suma objednaných tovarov (vrátane doplnkových služieb bez ceny nákladov na doručenie tovaru v EUR s DPH zaokrúhlené na € centy).
-* Pre vykreslenie alebo prekreslenie obsahu popisu platobnej metódy použijeme Ahoj.js metódu [`Ahoj.renderPaymentMethodDescription`](renderPaymentMethodDescription).
-* Pre vykreslenie názvu platobnej metódy použijeme Ahoj.js metódu [`Ahoj.renderPaymentMethodTitle`](renderPaymentMethodTitle).
-* Ahoj.js ponúka metódu na riadenie zobrazenia popisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj. setPaymentMethodDescriptionVisibility`](setPaymentMethodDescriptionVisibility). V nižšie uvedenom príklade je ukázaný spôsob kontrolovania zobrazenia popisu platobnej metódy iba vtedy, keď je vybratá.
+
+#### Na strane servera (server-side):
+1. Ak obchodné miesto má k dispozícii produkt Ahoj platby „v 3 platbách bez navýšenia“, realizáciu HTTP volania typu POST na prístupový bod /calculation API Ahoj, ktorého odpoveďou je sada finančných parametrov bezúčelového úveru (CalculatedProduct) pre sumu jednotkovej ceny za tovar a všetkých zvolených doplnkových služieb produktu vrátane doručovacích nákladov (Suma je uvádzaná v EUR s DPH, mala by byť mapovaná v zaplatiteľnej forme - tzn. zaokrúhlená na € centy - maximálne na 2 desatinné miesta). Tento objekt neskôr používame na client-side pri vykreslení opisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj.renderPaymentMethodDescription`](renderPaymentMethodDescription)
+
+#### Na strane klienta (client-side):
+2. [Inicializácia JavaScript objekt Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
+3. Volanie Ahoj.js metódy [`Ahoj.getPaymentMethodAvailability`](getPaymentMethodAvailability), ktorá vypočíta dostupnosť platobnej metódy pre celkovú sumu objednaných tovarov bez doručovacích nákladov. Vstupnými parametrami metódy je: objekt [PaymentMethod](Type_PaymentMethod) z výstupu predošlej metódy a celková suma objednaných tovarov (vrátane doplnkových služieb bez ceny nákladov na doručenie tovaru v EUR s DPH zaokrúhlené na € centy).
+4. Pre vykreslenie alebo prekreslenie obsahu popisu platobnej metódy použijeme Ahoj.js metódu [`Ahoj.renderPaymentMethodDescription`](renderPaymentMethodDescription), kde vstupmi sú: selektor do ktorého sa vloží popis platobnej metódy, Objekt [`CheckoutPayload`](Type_CheckoutPayload) obsahujúci údaje o generovaní platobnej metódy a kód platobnej metódy.
+5. Pre vykreslenie názvu platobnej metódy použijeme Ahoj.js metódu [`Ahoj.renderPaymentMethodTitle`](renderPaymentMethodTitle), kde vstupmi sú selektor do ktorého sa vloží nadpis platobnej metódy a kód platobnej metódy. 
+6. Ahoj.js ponúka metódu na riadenie zobrazenia popisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj. setPaymentMethodDescriptionVisibility`](setPaymentMethodDescriptionVisibility). V nižšie uvedenom príklade je ukázaný spôsob kontrolovania zobrazenia popisu platobnej metódy iba vtedy, keď je vybratá.
 
 #### Príklad: Generovanie názvu a popisu platobnej metódy.
 
