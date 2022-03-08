@@ -40,7 +40,7 @@ Pre inicializáciu Ahoj.js je potrebné
 * Inicializovať JavaScript objekt Ahoj pomocou konfigurácie, ktorá zároveň obsahuje zoznam dostupných platobných metód z predošlého volania API Ahoj.
 
 #### Diagram znázorňujúci inicializáciu Ahoj UNI API rozhrania
-![](https://github.com/mmedzay/ahoj-uniapi/blob/main/inicialisation.png)
+![](https://github.com/mmedzay/ahoj-uniapi/blob/main/initialization.png)
 
 #### Príklad inicializácie Ahoj.js
 ```html
