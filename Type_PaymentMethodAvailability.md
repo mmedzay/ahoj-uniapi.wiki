@@ -22,7 +22,7 @@ ____
 
 #### Parametre
 
-| Názov         |    Dátový typ     | Popis                                                                                        |
-| ------------- | :---------------: | :------------------------------------------------------------------------------------------- |
-| **available** |     `boolean`     | Dostupnosť platobnej metódy pre daný e-shop.                                                 |
-| **disabled**  | `boolean`, `null` | Dostupnosť platobnej metódy pre danú sumu; alebo `null`, ak platobná metóda nie je dostupná |
+| Názov         |    Dátový typ     | Popis                                                                            |
+| ------------- | :---------------: | :------------------------------------------------------------------------------- |
+| **available** |     `boolean`     | Dostupnosť platobnej metódy pre daný e-shop.                                     |
+| **disabled**  | `boolean`, `null` | Dostupnosť platobnej metódy pre danú sumu; alebo `null`, ak nie je možné zistiť. |
