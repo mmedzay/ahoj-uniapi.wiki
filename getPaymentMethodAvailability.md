@@ -1,6 +1,6 @@
 # Metóda: getPaymentMethodAvailability
 ____
-`Ahoj.getPaymentMethodAvailability(paymentMethodCode, finalPrice?)`
+`Ahoj.getPaymentMethodAvailability(paymentMethodCode, finalPrice)`
 
 Metóda pre získanie dostupnosti konkrétnej platobnej metódy.
 
@@ -23,11 +23,11 @@ availablePaymentMethods.forEach(availablePaymentMethod => {
 
 #### Vstupné parametre
 
-| Poradie |                                             Dátový typ                                              | Popis                |
-|:-------:|:---------------------------------------------------------------------------------------------------:|:---------------------|
-|   1.    |                            [PaymentMethod](Type_PaymentMethod)                          | Platobná metóda      |
-|   2.    | [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Končná cena objednávky bez dopravy |
+| Poradie |                                             Dátový typ                                              | Popis                              | Povinný |
+| :-----: | :-------------------------------------------------------------------------------------------------: | :--------------------------------- | ------- |
+|   1.    | [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Kód platobnej metódy               | áno     |
+|   2.    | [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Končná cena objednávky bez dopravy | nie     |
 
 
 #### Návratová hodnota
-[`PaymentMethodAvailability`](Type_PaymentMethodAvailability): Objekt dostupnosti platobnej metódy pre danú sumu.
+[`PaymentMethodAvailability`](Type_PaymentMethodAvailability): Objekt dostupnosti platobnej metódy.
