@@ -9,7 +9,9 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
 3. Volanie Ahoj.js metódy [`Ahoj.getPaymentMethodAvailability`](getPaymentMethodAvailability), ktorá vypočíta dostupnosť platobnej metódy pre celkovú sumu objednaných tovarov bez doručovacích nákladov. Vstupnými parametrami metódy je: objekt [PaymentMethod](Type_PaymentMethod) z výstupu predošlej metódy a celková suma objednaných tovarov (vrátane doplnkových služieb bez ceny nákladov na doručenie tovaru v EUR s DPH zaokrúhlené na € centy).
 4. Pre vykreslenie alebo prekreslenie obsahu popisu platobnej metódy integrátor použije Ahoj.js metódu [`Ahoj.renderPaymentMethodDescription`](renderPaymentMethodDescription), kde vstupmi sú: selektor do ktorého sa vloží popis platobnej metódy, Objekt [`CheckoutPayload`](Type_CheckoutPayload) obsahujúci údaje o generovaní platobnej metódy a kód platobnej metódy.
 5. Pre vykreslenie názvu platobnej metódy integrátor použije Ahoj.js metódu [`Ahoj.renderPaymentMethodTitle`](renderPaymentMethodTitle), kde vstupmi sú selektor do ktorého sa vloží nadpis platobnej metódy a kód platobnej metódy. 
-6. Pre riadenie zobrazenia popisu platobnej metódy Ahoj.js poskytuje metódu [`Ahoj. setPaymentMethodDescriptionVisibility`](setPaymentMethodDescriptionVisibility). Vstupmi sú: DOM Element, ktorý obsahuje popis platobnej metódy, ktorému chceme nastaviť viditeľnosť a  boolean parameter, ktorý určuje či sa popis platobnej metódy má zobraziť? (True = áno, zobraziť). _V nižšie uvedenom príklade je ukázaný spôsob kontrolovania zobrazenia popisu platobnej metódy iba vtedy, keď je vybratá._
+6. Pre riadenie zobrazenia popisu platobnej metódy Ahoj.js poskytuje metódu [`Ahoj. setPaymentMethodDescriptionVisibility`](setPaymentMethodDescriptionVisibility). Vstupmi sú: DOM Element, ktorý obsahuje popis platobnej metódy, ktorému chceme nastaviť viditeľnosť a  boolean parameter, ktorý určuje či sa popis platobnej metódy má zobraziť? (True = áno, zobraziť). 
+
+_V nižšie uvedenom príklade je ukázaný spôsob kontrolovania zobrazenia popisu platobnej metódy iba vtedy, keď je vybratá._
 
 #### Príklad: Generovanie názvu a popisu platobnej metódy.
 
