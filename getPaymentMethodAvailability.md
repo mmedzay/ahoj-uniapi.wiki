@@ -1,8 +1,8 @@
 # Metóda: getPaymentMethodAvailability
 ____
-`Ahoj.getPaymentMethodAvailability(paymentMethod, finalPrice)`
+`Ahoj.getPaymentMethodAvailability(paymentMethodCode, finalPrice?)`
 
-Metóda pre získanie dostupnosti konkrétnej produktovej akcie pre konečnú sumu.
+Metóda pre získanie dostupnosti konkrétnej platobnej metódy.
 
 #### Použitie
 ```javascript
@@ -10,7 +10,7 @@ const goodsAndServicesPrice = 123.45;
 const availablePaymentMethods = ahoj.getAvailablePaymentMethods();
 
 availablePaymentMethods.forEach(availablePaymentMethod => {
-    const {disabled} = ahoj.getPaymentMethodAvailability(paymentMethod, goodsAndServicesPrice);
+    const {disabled} = ahoj.getPaymentMethodAvailability(paymentMethod.code, goodsAndServicesPrice);
     
     // Ak platobná metóda nie je k dispozícii pre danú sumu, deaktivujeme input typu radio
     if (disabled) {
