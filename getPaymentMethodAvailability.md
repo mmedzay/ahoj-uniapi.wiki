@@ -2,7 +2,7 @@
 ____
 `Ahoj.getPaymentMethodAvailability(paymentMethodCode, goodsAndServicesPrice)`
 
-Metóda pre získanie dostupnosti konkrétnej platobnej metódy.
+Metóda pre získanie dostupnosti konkrétnej platobnej metódy pre kúpnu cenu objednávky s DPH bez doručovacích nákladov. 
 
 #### Použitie
 ```javascript
