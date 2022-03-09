@@ -186,9 +186,9 @@ API_KEY: example123apikey
     "code" : "SP_SPLIT_IT"
   },
   "goods" : [ {
-    "price" : 1000
+    "price" : 200
   } ],
-  "goodsDeliveryCosts" : 1000,
+  "goodsDeliveryCosts" : 10,
 }
 }
 ```
@@ -198,45 +198,46 @@ API_KEY: example123apikey
 ```json
 [
   {
-    "amount": 0,
+    "amount": 210,
     "depositAmount": 0,
-    "depositPercent": 0,
+    "depositPercent": 0.0000,
     "instalmentCount": 3,
     "promotion": {
-      "code": "SP_SPLIT_IT",
-      "name": "rozlož to",
-      "description": "3 bezúročné platby",
-      "instalmentIntervalDays": 1,
-      "minGoodsPrice": 50,
-      "minGoodsItemPrice": 20,
-      "maxGoodsPrice": 300,
-      "maxGoodsPriceProspect": 300,
-      "productType": {
-        "code": "GOODS_SPLIT_PAYMENT",
-        "name": "Rozlož to",
-        "instalmentDayOfMonth": 20
-      }
+        "code": "SP_SPLIT_IT",
+        "name": "Kúp teraz, zaplať v 3 platbách",
+        "description": "Nakúp teraz, zaplať v 3 bezúročných platbách",
+        "instalmentIntervalDays": 15,
+        "minGoodsPrice": 50.0,
+        "minGoodsItemPrice": 20.0,
+        "maxGoodsPrice": 300.0,
+        "maxGoodsPriceProspect": 300.0,
+        "productType": {
+            "code": "GOODS_SPLIT_PAYMENT",
+            "name": "Rozlož to",
+            "instalmentDayOfMonth": 20
+        }
     },
     "goods": [
-      {
-        "price": 1000.00,
-        "totalPrice": 1000.00
-      }
+        {
+            "price": 200,
+            "totalPrice": 200
+        }
     ],
     "instalment": {
-      "amount": 333.30,
-      "amountWithInsurance": 333.30,
-      "insuranceAmount": 0
+        "amount": 70.00,
+        "amountWithInsurance": 70.00,
+        "insuranceAmount": 0
     },
+    "goodsDeliveryCosts": 10,
     "averageRpmn": 0,
-    "interest": 0,
+    "interest": 0.0000,
     "maxReward": 0,
-    "reward": 0,
-    "rpmn": 0,
-    "totalAmount": 1063.00,
-    "totalAmountWithInsurance": 1063.00,
-    "totalCosts": 0
-  }
+    "reward": 0.0000,
+    "rpmn": 0.0000,
+    "totalAmount": 210.00,
+    "totalAmountWithInsurance": 210.00,
+    "totalCosts": 0.00
+}
 ]
 ```
 
