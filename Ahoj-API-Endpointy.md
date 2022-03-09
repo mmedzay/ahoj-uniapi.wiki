@@ -617,16 +617,15 @@ Metóda slúžiaca na získanie základných informácií o žiadosti a jej stav
 Objekt [ApplicationInfo](Type_-ApplicationInfo) : Skrátené vybrané informácie o žiadosti, ktorých súčasťou je atribút
 `ApplicationInfo.state` - stav žiadosti/zmluvy (číselník ContractState), 
 
-| Hodnota `ApplicationInfo.state`  | Popis |
-|:-------|:------|
-| CREATED  | Rozpracovaná - Spracováva sa Ahoj platba |
-| DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba |
-| SENT  | Odoslaná - Spracováva sa Ahoj platba |
-| APPROVED  | Schválená | 
-| REJECTED  | Zamietnutá  | 
-| DELETED  | Zmazaná | 
-| CANCELLED  | Zrušená | 
-| SIGNED  | Podpísaná - Schválená Ahoj platba | 
+| Hodnota `contractState`  | Popis |  Ukončenie procesu | Akcia integrátora |
+|:-------|:------|:------|:------|
+| DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba | nie | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi |
+| SENT  | Odoslaná - Spracováva sa Ahoj platba | nie | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi |
+| APPROVED  | Schválená žiadosť - Spracováva sa Ahoj platba (klientom ešte nepodpísaná zmluva o úvere) | nie |  Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi (tovar nie je možné ešte expedovať) |
+| REJECTED  | Zamietnutá - Ahoj platba  | áno | Ponuka iného spôsobu platby klientovi |
+| DELETED  | Zmazaná - Ahoj platba | áno | Ponuka iného spôsobu platby klientovi |
+| CANCELLED  | Zrušená - Ahoj platba | áno | Ponuka iného spôsobu platby klientovi |
+| SIGNED  | Podpísaná - Potvrdená Ahoj platba | áno | Expedovať tovar |
 
 
 
