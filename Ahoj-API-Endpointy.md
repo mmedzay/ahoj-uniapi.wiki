@@ -273,8 +273,10 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | customer.permanentAddress.referenceNumber  | orientačné číslo domu z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.city  | názov obce z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.zipCode  | poštové smerovacie číslo z fakturačnej adresy (country ISO 3166-1 Alpha-2) | string  | áno | 
+| customer.permanentAddress.country.code  | 	Kód krajiny v ISO formáte (2 znaky) | string  | áno | 
+| customer.permanentAddress.country. name  | 		Názov krajiny  | string  | áno | 
 | product.promotion  | Zákazníkom zvolená Produktová akcia  | [Promotion](Type_Promotion)   | áno |
-| product.goodsDeliveryTypeText  | kód, prípadne názov e-shop spôsobu doručenia objednávky | string  | áno | 
+| product.goodsDeliveryTypeText  | kód, prípadne názov e-shop spôsobu doručenia objednávky | string  | nie | 
 | product.goodsDeliveryAddress  | komplexný dátový typ zahŕňajúci informácie o doručovacej adrese (rozdelený do jednotlivých polí). V prípade, že nie je tento parameter vyplnený použije  sa fakturačná adresa | string  | nie | 
 | product.goodsDeliveryAddress.name  | pomenovanie miesta doručenia | string  | nie | 
 | product.goodsDeliveryAddress.street  | názov ulice z doručovacej adresy. V prípade ak E-shop neparsuje čísla ulice, je možné ich uviesť v tomto parametri | string  | nie | 
@@ -461,7 +463,6 @@ API_KEY: example123apikey
   "orderNumber": "ade52117-3d33-4eb0-bf4a-4c9d8087920b",
   "notificationCallbackUrl": "http://localhost:3000/notification",
   "salesChannel": "ESHOP",
-  "state": "DRAFT",
   "eshopWeb": "TEST_ESHOP"
 }
 ```
