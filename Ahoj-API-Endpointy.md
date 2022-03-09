@@ -273,9 +273,9 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | customer.permanentAddress.referenceNumber  | orientačné číslo domu z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.city  | názov obce z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.zipCode  | poštové smerovacie číslo z fakturačnej adresy (country ISO 3166-1 Alpha-2) | string  | áno | 
+| product.promotion  | Zákazníkom zvolená Produktová akcia  | [Promotion](Type_Promotion)   | áno |
 | product.goodsDeliveryTypeText  | kód, prípadne názov e-shop spôsobu doručenia objednávky | string  | áno | 
 | product.goodsDeliveryAddress  | komplexný dátový typ zahŕňajúci informácie o doručovacej adrese (rozdelený do jednotlivých polí). V prípade, že nie je tento parameter vyplnený použije  sa fakturačná adresa | string  | nie | 
-| product.promotion  | Zákazníkom zvolená Produktová akcia  | `Promotion`  | áno |
 | product.goodsDeliveryAddress.name  | pomenovanie miesta doručenia | string  | nie | 
 | product.goodsDeliveryAddress.street  | názov ulice z doručovacej adresy. V prípade ak E-shop neparsuje čísla ulice, je možné ich uviesť v tomto parametri | string  | nie | 
 | product.goodsDeliveryAddress.registerNumber  | súpisné číslo domu doručovacej adresy | string  | nie | 
