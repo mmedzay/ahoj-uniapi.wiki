@@ -641,11 +641,7 @@ API_KEY: example123apikey
 
 #### Príklad návratovej hodnoty:
 
-```json
-HTTP/1.1 200 OK
-Content-Type: application/json
-
-                
+```json                
 {
     "businessPlace": "TEST_ESHOP",
     "contractNumber": "2203000028",
