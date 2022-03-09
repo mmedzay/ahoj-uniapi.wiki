@@ -43,7 +43,7 @@ Metóda na generovanie popisu platobnej metódy.
 |:-------:|:------------------------------------------:|:------------------------:|:------------------------:|
 |    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | Selektor, do ktorého sa vloží popis platobnej metódy  | Áno |
 |    2    |                                                 [`CheckoutPayload`](Type_CheckoutPayload)                                                 | Objekt obsahujúci údaje o generovaní platobnej metódy | Áno |
-|    3    |                                                                     `string`                                                                     |                 Kód platobnej metódy                 | Áno |
+|    3    |                                                                     `string`                                                                     |                 Kód platobnej metódy dostupný ako statická premenná: - Ahoj.PAYMENT_METHOD_CODE.ODLOZ_TO / Ahoj.PAYMENT_METHOD_CODE.ROZLOZ_TO               | Áno |
 
 #### Výstupné argumenty
 `boolean`: `true` ak bol popis úspešne vygenerovaný, inak `false`
