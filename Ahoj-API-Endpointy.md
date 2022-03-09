@@ -261,7 +261,7 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 
 | Názov | Popis | Typ | Povinný |
 |:-------|:---------|:---------|:---------|
-| businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
+| businessPlace | Identifikátor pre predajné miesto služby Ahoj platby | String | áno |
 | orderNumber  | Číslo objednávky E-shopu  | string  | áno | 
 | customer  | komplexný dátový typ zahŕňajúci informácie o zákazníkovi (rozdelený do jednotlivých polí) | Customer  | áno | 
 | customer.firstName  | meno zákazníka | string  | áno | 
