@@ -16,4 +16,4 @@ availablePaymentMethods.forEach(availablePaymentMethod => {
 #### Návratová hodnota
 [`PaymentMethod[]`](../types/PaymentMethod.md): zoznam dostupných platobných metód
 
-_Pozn.: Metóda vracia všetky dostupné platobné metódy dostupné pre e-shop, bezohľadu na to, či sú k dispozozícii pre určitú konečnú sumu produktu._
+_Pozn.: Metóda vracia všetky dostupné platobné metódy dostupné pre e-shop, bezohľadu na to, či sú k dispozozícii pre určitú konečnú sumu produktu, resp. objednávky._
