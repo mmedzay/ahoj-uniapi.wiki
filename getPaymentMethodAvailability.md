@@ -26,7 +26,7 @@ availablePaymentMethods.forEach(availablePaymentMethod => {
 | Poradie |                                             Dátový typ                                              | Popis                              | Povinný |
 | :-----: | :-------------------------------------------------------------------------------------------------: | :--------------------------------- | ------- |
 |   1.    | [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Kód platobnej metódy               | áno     |
-|   2.    | [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Končná cena objednávky bez dopravy | nie     |
+|   2.    | [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Kúpna cena objednávky s DPH bez doručovacích nákladov zaokrúhlená na € centy | nie     |
 
 
 #### Návratová hodnota
