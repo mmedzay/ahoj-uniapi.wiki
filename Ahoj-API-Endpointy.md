@@ -34,7 +34,8 @@ Array of [PaymentMethod](Type_PaymentMethod) : Objekt reprezentuje platobnú met
 | code  | string | Kód platobnej metódy   |  
 | name  | string | Názov platobnej metódy   |  
 | title  | string | Nadpis platobnej metódy zobrazovaný v eshop košíku   |  
-| promotions  | array of `Promotion` | Zoznam všetkých produktov/akcií platobnej metódy   |  
+| promotions  | array of [Promotion](Type_Promotion)  | Zoznam všetkých produktov/akcií platobnej metódy   |  
+| description  | string | Jednoduchý textový popis platobnej metódy    |  
 | descriptionHtml  | string | Formátovaný - HTML popis platobnej metódy    |  
 
 
@@ -150,16 +151,16 @@ Metóda slúži na výpočet plnej sady finančných parametrov úveru bez navý
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
 | businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
 
-#### Telo volania (Vstupné parametre pre výpočet parametrov bezúčelového úveru)
+#### Telo volania (Vstupné parametre pre výpočet bezúčelového úveru)
 Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov produktu.
 
 | Názov | Typ | Popis | Povinný |
 |:-------:|:---------:|:------|:------|
-| depositAmount  | number | Výška akontácie v €   |  Áno |
-| instalmentCount  | number | Počet mesačných splátok z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)   |  povinné v pripade že sa nejedna o pevnú splátku  |
+| depositAmount  | number | Výška akontácie v € (Default hodnota 0.00 € )  |  Áno |
+| instalmentCount  | number | Počet mesačných splátok z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)   |  Áno  |
 | promotion.code  | string | Kód akcie z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)  |  Áno |
-| goods.price  | number | Konečná maloobchodná cena tovaru. V prípade že je cena záporná (a zároveň count je null, alebo count == 1) je položka považovaná za zľavu, ktorá bude proporcionálne rozpočítaná medzi ostatné tovary/sluźby. Daná položka následne už nebude na žiadosti figurovať.  |  Áno |
-| goodsDeliveryCosts  | number | Výška režijných nákladov za doručenie tovaru klientovi.   |  Nie |
+| goods.price  | number | Konečná kúpna cena (tovaru / služieb / objednávky bez dopravy ak je táto mapovaná v goodsDeliveryCosts) s DPH zaokrúhlená na € centy  |  Áno |
+| goodsDeliveryCosts  | number | Konečná kúpna cena doručovacích nákladov objednávky s DPH zaokrúhlená na € centy   |  Áno |
 
 
 #### Návratová hodnota
