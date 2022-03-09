@@ -23,13 +23,13 @@ Metóda na generovanie popisu platobnej metódy.
     const rozlozToCheckoutPayload = {
         goodsAndServicesPrice: 123.45, /** cena tovarov a služieb vrátane doručovacích nákladov  **/
         calculatedProduct: {
-            /** tu bude výsledok kalkulácie produktu pre rozložto získaný prostredníctvom volania API metódy [POST] /eshop/{businessPlace}/calculation  **/
+            /** tu bude výsledok kalkulácie produktu Ahoj platby „v 3 platbách bez navýšenia“, získaný prostredníctvom volania API metódy [POST] /eshop/{businessPlace}/calculation  **/
         }
     }
 
     const odlozToCheckoutPayload = {
-        goodsAndServicesPrice: 123.45,
-        calculatedProduct: null // Odlož.to výsledok kalkulácie produktu nemá
+        goodsAndServicesPrice: 123.45,  /** cena tovarov a služieb vrátane doručovacích nákladov  **/
+        calculatedProduct: null // produkt Ahoj platby „o 30 dní bez navýšenia výsledok kalkulácie nepoužíva,
     }
 
     ahoj.renderPaymentMethodDescription($rozlozToSelector, rozlozToCheckoutPayload, rozlozToPaymentMethodCode);
