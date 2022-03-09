@@ -25,7 +25,7 @@ Metóda sa volá pri inicializácii Ahoj.js JavaScript knižnice. Volanie metód
 
 
 #### Návratová hodnota
-Array of [`PaymentMethod`]: Objekt reprezentuje platobnú metódu dostupnú pre integrátora v rámci Ahoj platby.
+Array of [PaymentMethod](Type_PaymentMethod) : Objekt reprezentuje platobnú metódu dostupnú pre integrátora v rámci Ahoj platby.
 
 
 #### Objekt `PaymentMethod` 
