@@ -15,7 +15,7 @@ const calculatedProduct = {
 };
 const productBannerPayload = {
     goodsAndServicesPrice: 123.34,
-    calculatedProduct: calculatedProduct /** Pre O.t. nepovinné **/
+    calculatedProduct: calculatedProduct /** Pre Ahoj platby “Kúp teraz, zaplať neskôr” nepovinné **/
 }
 const productBannerRendered = ahoj.renderProductBanner(selector, productBannerPayload);
 ```
