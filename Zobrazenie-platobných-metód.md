@@ -96,5 +96,5 @@ Príklad v šablónovacom jazyku [EJS](https://ejs.co/):
 ```
 
 
-#### Príklad zobrazenia platobných metód na stránke košíka/podkladne
+#### Príklad zobrazenia platobných metód na stránke košíka/pokladne
 ![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/payment-methods-boxes.png)
