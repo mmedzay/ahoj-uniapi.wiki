@@ -22,7 +22,7 @@ Objekt `Ahoj` obsahuje statické premenné:  - `Ahoj.PAYMENT_METHOD_CODE.ODLOZ_T
 | Poradie |    Dátový typ            |          Popis       | Povinné |
 |:-------:|:-------------------------:|:-------------------:|:-----------------:|
 |    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | Selektor, do ktorého sa vloží nadpis platobnej metódy | Áno |
-|    3    |                                                                     `string`                                                                     |                 Kód platobnej metódy dostupný ako statická premenná:  - `Ahoj.PAYMENT_METHOD_CODE.ODLOZ_TO` / `Ahoj.PAYMENT_METHOD_CODE.ROZLOZ_TO`            | Áno |
+|    2    |                                                                     `string`                                                                     |                 Kód platobnej metódy dostupný ako statická premenná:  - `Ahoj.PAYMENT_METHOD_CODE.ODLOZ_TO` / `Ahoj.PAYMENT_METHOD_CODE.ROZLOZ_TO`            | Áno |
 
 #### Výstupné argumenty
 `boolean`: `true` ak bol nadpis úspešne vygenerovaný, inak `false`
