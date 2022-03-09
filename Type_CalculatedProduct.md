@@ -8,16 +8,16 @@ Objekt obsahuje nasledujúce vypočítané parametre finančného produktu:
 
 | Názov           |          Dátový typ           | Popis           |
 |-----------------|:-----------------------------:|:----------------|
-| amount |           `number`            | Vypočítaná výška úveru (v prípade že sa nejedná o splátkový produkt tak požadovaná výška úveru) |
-| totalAmount |           `number`            | 	Celkové náklady úveru v €   |
+| amount |           `number`            | Výška úveru v € |
+| totalAmount |           `number`            | 	Celková čiastka v €   |
 | totalCosts |           `number`            | Celkové náklady v €   |
-| depositAmount |           `number`            | Výška akontácie v €. povinné je jedno z depositAmount, depositPercent, v prípade že sú vyplnené oba, pre výpočet sa použije depositAmount   |
-| instalmentCount |           `number`            | Počet mesačných splátok. povinné v pripade že sa nejedna o pevnú splátku   |
-| instalment.Amount |           `number`            | Výška mesačnej splátky v €   |
-| lastInstalment.amount |           `number`            | Výška mesačnej splátky v €   |
-| interest |           `number`            | 	Vypočítaný úrok v %   |
-| rpmn |           `number`            | RPMN v %   |
-| promotion |           Objekt `Promotion`            | Zvolená akcia, povinné vždy. pri posielaní stačí vyplnit code   |
+| depositAmount |           `number`            | Výška akontácie v €  |
+| instalmentCount |           `number`            | Počet mesačných splátok  |
+| instalment.amount |           `number`            | Výška mesačnej splátky v €   |
+| lastInstalment.amount |           `number`            | Výška poslednej mesačnej splátky v €   |
+| interest |           `number`            | 	Ročná úroková sadzba v % (v desatinnom vyjadrení 0.1 = 10%)     |
+| rpmn |           `number`            | RPMN v % (v desatinnom vyjadrení 0.1 = 10%)     |
+| promotion |           Objekt [Promotion](Type_Promotion)             | Údaje produktovej akcie (objekt)   |
 | firstInstalmentDate |           `string`            | dátum prvej splátky   |
 | finalMaturityDate |           `string`            | dátum splatenia úveru   |
 
