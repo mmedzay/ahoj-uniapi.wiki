@@ -568,7 +568,7 @@ API_KEY: example123apikey
 ### Application-url
 `[GET] /eshop/application/{contractNumber}/application-url`
 
-Metóda slúžiaca na získanie URL linky pre zobrazenie formulára editácie žiadosti, resp. súvisiacich akcií nad žiadosťou podľa jej stavu.
+Metóda slúžiaca na získanie URL linky pre zobrazenie formulára žiadosti o úver.
 
 #### Vstupné parametre
 
@@ -587,7 +587,7 @@ Metóda slúžiaca na získanie URL linky pre zobrazenie formulára editácie ž
 #### Príklad volania:
 
 ```
-GET /eshop/application/1234354433}/application-url
+GET /eshop/application/1234354433/application-url
 Content-Type: */*
 Accept: application/json
 API_KEY: example123apikey
