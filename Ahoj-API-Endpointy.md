@@ -298,7 +298,7 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | product.goods[].additionalServices[].price  | cena doplnkovej služby v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov na danú položku | string  | áno | 
 | product.goods[].additionalServices[].typeText  | zrozumiteľný kód, názov, prípadne identifikátor typu doplnkovej služby – poistenie, predĺžená záruka, montáž a pod. | string  | nie |
 | product.goodsDeliveryCosts  | cena nákladov na dopravu tovaru v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov | decimal number  | áno |
-| salesChannel  | "ESHOP" - defaultný stav | string  | áno | 
+| salesChannel  | "ESHOP" - defaultná hodnota | string  | áno | 
 | eshopWeb  | informácia o doménovom mene webového sídla eshopu | string  | áno | 
 | eshopRegisteredCustomer  | Príznak registrovaného klienta e-shopu, nastavený na hodnotu „true“ ak eshop objednávku vypĺňal prihlásený registrovaný zákazník. | boolean  | nie | 
 | notificationCallbackUrl  | URL adresa notifikačného endpointu na strane partnera/predajne určená na notifikáciu pri zmene stavov žiadosti. | string  | nie | 
