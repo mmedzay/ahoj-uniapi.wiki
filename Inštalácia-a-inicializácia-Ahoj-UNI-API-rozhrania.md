@@ -49,7 +49,7 @@ Pre inicializáciu Ahoj.js je potrebné
     <script src="./ahoj.min.js"></script>
     <link rel="stylesheet" href="ahoj.min.css">
 
-    <!--- Inicializácia Ahoj rozrania -->
+    <!--- Inicializácia Ahoj rozhrania -->
     <script>
         const configuration = {
             paymentMethods: [
