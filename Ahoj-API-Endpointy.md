@@ -284,7 +284,7 @@ Objekt [Application](Type_Application)
 | product.goodsDeliveryAddress.name  | pomenovanie miesta doručenia | string  | nie | 
 | product.goodsDeliveryAddress.street  | názov ulice z doručovacej adresy. V prípade ak E-shop neparsuje čísla ulice, je možné ich uviesť v tomto parametri | string  | nie | 
 | product.goodsDeliveryAddress.registerNumber  | súpisné číslo domu doručovacej adresy | string  | nie | 
-| product.goodsDeliveryAddress.referenceNumber  | orientačné číslo domu doručovacej adresy | string  | nie | 
+| product.goodsDeliveryAddress.referenceNumber  | orientačné číslo domu doručovacej adresy | string  | nie (ak bolo uvedené pri goodsDeliveryAddress.street)| 
 | product.goodsDeliveryAddress.city  | názov obce doručovacej adresy | string  | nie | 
 | product.goodsDeliveryAddress.zipCode  | poštové smerovacie číslo doručovacej adresy | string  | nie | 
 | product.goodsDeliveryAddress.country  | ISO 3166-1 Alpha-2 kód krajiny doručovacej adresy | string  | nie | 
@@ -740,7 +740,22 @@ API_KEY: example123apikey
 }
 ```
 
+### Application-info podľa eshopOrderNumber
+`[GET] /eshop/{businessPlace}/order/{eshopOrderNumber}`
 
+Metóda slúžiaca na získanie základných informácií o žiadosti a jej stave spracovania podľa čísla objednávky. 
+
+#### Vstupné parametre
+
+| Názov | Typ | Popis | Povinný |
+|:-------|:---------:|:------|:------|
+| API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
+| eshopOrderNumber | path | Číslo objednávky z eshopu. | Áno |
+
+#### Návratová hodnota
+#### Návratová hodnota
+Objekt [ApplicationInfo](Type_-ApplicationInfo) : Skrátené vybrané informácie o žiadosti, ktorých súčasťou je atribút
+`ApplicationInfo.state` - stav žiadosti/zmluvy (číselník ContractState), 
 
 #### Chybové odpovede
 
