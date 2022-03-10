@@ -58,5 +58,5 @@ ____
 | `name`     | `string`    | Názov platobnej metódy |
 | `title`     | `string`    | Nadpis platobnej metódy zobrazovaný v eshop košíku |
 | `promotions`     | Array of [Promotion](Type_Promotion)  | Zoznam všetkých produktov/akcií platobnej metódy |
-| `description`     | `string`  | F popis platobnej metódy |
+| `description`     | `string`  | Jednoduchý textový popis platobnej metódy |
 | `descriptionHtml`     | `string`  | Formátovaný - HTML popis platobnej metódy |
