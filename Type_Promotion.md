@@ -10,14 +10,15 @@ ____
 | `code` | `string`        | Kód akcie.       |
 | `name` | `string`        | 	Názov akcie.       |
 | `description` | `string`        | Popis akcie.       |
-| `instalmentIntervalDays ` | `number`        | Interval medzi plánovanými splátkami definované v dňoch. Ak nie je uvedené, interval je definovaný stanoveným dňom splatnosti v mesiaci, dvoch po sebe nasledujúcich mesiacov (20. deň v mesiaci).       |
-| `minGoodsPrice ` | `number`        | Minimálna cena financovaného tovaru.       |
+| `instalmentIntervalDays ` | `number`        | Doba predpisu prvej splátky úveru od momentu prevzatia objednávky klientom v dňoch.     |
+| `minGoodsPrice ` | `number`        | Minimálna cena financovania objednávky bez doručovacích nákladov v €       |
 | `minGoodsItemPrice ` | `number`        | Minimálna cena tovarovej položky       |
-| `maxGoodsPrice ` | `number`        | Maximálna cena tovaru pre existujúceho klienta       |
-| `maxGoodsPriceProspect ` | `number`        | Maximálna cena tovaru pre nového klienta      |
-| `instalmentCount ` | `Integer`        | Rozsah hodnot pre počet splátok       |
-| `instalmentAmount ` | `Decimal`        | Rozsah hodnot pre výšku úveru       |
-| `productType ` | Objekt `Type`- code, name        | Typ produktu       |
+| `maxGoodsPrice ` | `number`        | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre existujúceho klienta       |
+| `maxGoodsPriceProspect ` | `number`        | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre nového klienta      |
+| `instalmentCount ` | `Integer`        | Rozsah hodnot pre počet splátok  (od, do, krok)    |
+| `deposit ` | `Decimal`        | Rozsah hodnôt pre výšku akontácie v € (od, do, krok)      |
+| `depositPercent ` | `Decimal`        | Rozsah hodnôt pre výšku akontácie v % (od, do, krok)      |
+| `productType ` | Objekt typu  `ProductType`     | (code - kód, name - názov, instalmentDayOfMonth - deň mesiaca predpisu druhej a ďalšej splátky úveru)     |
 
 #### Príklad
 ```json
