@@ -753,9 +753,11 @@ Metóda slúžiaca na získanie základných informácií o žiadosti a jej stav
 | eshopOrderNumber | path | Číslo objednávky z eshopu. | Áno |
 
 #### Návratová hodnota
-#### Návratová hodnota
 Objekt [ApplicationInfo](Type_-ApplicationInfo) : Skrátené vybrané informácie o žiadosti, ktorých súčasťou je atribút
 `ApplicationInfo.state` - stav žiadosti/zmluvy (číselník ContractState), 
+
+#### Príklad návratovej hodnoty: 
+rovnaký ako pri [application-info (GET)](Ahoj-API-Endpointy#Application-info)
 
 #### Chybové odpovede
 
