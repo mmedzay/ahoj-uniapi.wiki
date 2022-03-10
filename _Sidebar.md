@@ -11,6 +11,7 @@
     * [application (POST)](Ahoj-API-Endpointy#Application)
     * [application-url (GET)](Ahoj-API-Endpointy#Application-url)
     * [application-info (GET)](Ahoj-API-Endpointy#Application-info)
+    * [application-info eshopOrderNumber (GET)](Ahoj-API-Endpointy#Application-info-podľa-eshopOrderNumber)
 1. Ahoj.js metódy
     * [renderProductBanner](renderProductBanner)
     * [renderPaymentMethodTitle](renderPaymentMethodTitle)
