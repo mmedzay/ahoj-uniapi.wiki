@@ -19,7 +19,6 @@ Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prost
 
 
 ## Obsah:
-
 1. [Úvod](home)
 1. [Inštalácia a inicializácia](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania)
 1. [Zobrazenie produktového banneru](Zobrazenie-produktového-banneru)
@@ -33,6 +32,7 @@ Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prost
     * [application (POST)](Ahoj-API-Endpointy#Application)
     * [application-url (GET)](Ahoj-API-Endpointy#Application-url)
     * [application-info (GET)](Ahoj-API-Endpointy#Application-info)
+    * [application-info eshopOrderNumber (GET)](Ahoj-API-Endpointy#Application-info-podľa-eshopOrderNumber)
 1. Ahoj.js metódy
     * [renderProductBanner](renderProductBanner)
     * [renderPaymentMethodTitle](renderPaymentMethodTitle)
@@ -47,15 +47,10 @@ Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prost
     * [Instalment](Type_Instalment)
     * [CheckoutPayload](Type_CheckoutPayload)
     * [PaymentMethod](Type_PaymentMethod)     
-    * [ApplicationInfo](Type_-ApplicationInfo) 
+    * [ApplicationInfo](Type_-ApplicationInfo)
+    * [Application](Type_Application)  
     * [PaymentMethodAvailability](Type_PaymentMethodAvailability) 
     * [Promotion](Type_Promotion) 
-
-
-
-
-
-
 
 
 
