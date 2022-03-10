@@ -45,9 +45,11 @@ mcrypt_generic_deinit($cm);
 
 $sign = StrToUpper(bin2hex($binary_sign)) 
 
- 
+```
 
-Príklad programového zápisu algoritmu v jazyku Java: 
+#### Príklad programového zápisu algoritmu v jazyku Java: 
+
+```java
 
 // metóda na generovanie bezpečnostného podpisu
 
