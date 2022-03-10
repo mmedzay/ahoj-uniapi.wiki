@@ -748,6 +748,7 @@ Metóda slúžiaca na získanie základných informácií o žiadosti a jej stav
 | Názov | Typ | Popis | Povinný |
 |:-------|:---------:|:------|:------|
 | API_KEY  | header | Autorizačný kľúč predajného miesta   |  Áno |
+| businessPlace | path | Identifikátor pre predajné miesto služby Ahoj platby | Áno |
 | eshopOrderNumber | path | Číslo objednávky z eshopu. | Áno |
 
 #### Návratová hodnota
