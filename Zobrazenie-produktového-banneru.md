@@ -27,9 +27,9 @@ zvolených Zákazníkom.  **/,
 ```
 
 #### Ukážka produktového mini banneru:
-![](https://github.com/TomasJendek/ahoj-uniapi/blob/main/broduct-banner.png)
+[[/broduct-banner.png]]
 
 
 #### Sekvenčný diagram zobrazenia produktového banneru:
-![](https://github.com/mmedzay/ahoj-uniapi/blob/main/product-banner-sequence-diagram-2.png)
+[[/product-banner-sequence-diagram-2.png]]
 
