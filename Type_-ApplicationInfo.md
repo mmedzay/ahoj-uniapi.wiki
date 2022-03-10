@@ -109,7 +109,7 @@ ____
 | contractNumber |  `string `  | Číslo zmluvy resp. žiadosti, v skoršej fáze spracovania. |
 | orderNumber     |  `string `  | Číslo eshop objednávky.    |
 | product              |  `Product`  | Trieda reprezentuje základné údaje finančného produktu. Ide primárne o vstupné údaje stavov zmluvy resp. žiadosti, v skoršej fáze spracovania potrebné pre výpočet ďalších parametrov produktu. Obsahuje aj vypočítané údaje úveru (výška splátky, počet splátok..), predmet financovania (tovary, služby, doprava) a vybrané údaje klienta.            |
-| state              |  `ContractState `  | Vymenovaný zoznam stavov žiadostí.          |
+| state              |  `ContractState `  | Vymenovaný zoznam stavovzmluvy resp. žiadosti, v skoršej fáze spracovania žiadostí .          |
 
 | Hodnota `contractState`  | Popis |  Ukončenie procesu | Akcia integrátora |
 |:-------|:------|:------|:------|
