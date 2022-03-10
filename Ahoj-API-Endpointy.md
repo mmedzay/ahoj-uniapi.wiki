@@ -260,8 +260,6 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 
 #### Telo volania
 
-Objekt [Application](Type_Application) 
-
 | Názov | Popis | Typ | Povinný |
 |:-------|:---------|:---------|:---------|
 | businessPlace | Identifikátor pre predajné miesto služby Ahoj platby | String | áno |
