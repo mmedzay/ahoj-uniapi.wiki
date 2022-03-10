@@ -23,74 +23,45 @@ ____
 #### Príklad
 ```json
 {
-  "code" : "...",
-  "name" : "...",
-  "description" : "...",
-  "instalmentIntervalDays" : 12345,
-  "minGoodsPrice" : 12345.0,
-  "minGoodsItemPrice" : 12345.0,
-  "maxGoodsPrice" : 12345.0,
-  "maxGoodsPriceProspect" : 12345.0,
-  "deposit" : {
-    "to" : 12345.0,
-    "from" : 12345.0,
-    "step" : 12345.0,
-    "values" : [ 12345.0, 12345.0 ]
-  },
-  "depositPercent" : {
-    "to" : 12345.0,
-    "from" : 12345.0,
-    "step" : 12345.0,
-    "values" : [ 12345.0, 12345.0 ]
-  },
-  "instalmentAmount" : {
-    "to" : 12345.0,
-    "from" : 12345.0,
-    "step" : 12345.0,
-    "values" : [ 12345.0, 12345.0 ]
-  },
-  "instalmentCount" : {
-    "to" : 12345.0,
-    "from" : 12345.0,
-    "values" : [ 12345.0, 12345.0 ],
-    "step" : 12345.0
-  },
-  "loanAmount" : {
-    "to" : 12345.0,
-    "from" : 12345.0,
-    "step" : 12345.0,
-    "values" : [ 12345.0, 12345.0 ]
-  },
-  "allowedPaymentDeferments" : [ {
-    "code" : "...",
-    "name" : "...",
-    "months" : 12345
-  }, {
-    "code" : "...",
-    "name" : "...",
-    "months" : 12345
-  } ],
-  "allowedInsuranceProducts" : [ {
-    "code" : "...",
-    "name" : "..."
-  }, {
-    "code" : "...",
-    "name" : "..."
-  } ],
-  "allowedBonuses" : [ {
-    "code" : "...",
-    "name" : "..."
-  }, {
-    "code" : "...",
-    "name" : "..."
-  } ],
-  "allowedCashBacks" : [ {
-    "code" : "...",
-    "name" : "...",
-    "amountPercent" : 12345.0,
-    "amountFixed" : 12345.0,
-    "base" : "LOAN_AMOUNT"
-  }, {
+    "code": "DEFERRED_PAYMENT",
+    "name": "Odlož.to",
+    "title": "Ahoj - platba o 30 dní bez navýšenia",
+    "promotions": [
+      {
+        "code": "DP_DEFER_IT",
+        "name": "Zaplať o 30 dní",
+        "description": "Nakúp teraz, splať o 30 dní",
+        "instalmentIntervalDays": 30,
+        "minGoodsPrice": 10.0,
+        "minGoodsItemPrice": 2.0,
+        "maxGoodsPrice": 300.0,
+        "maxGoodsPriceProspect": 300.0,
+        "deposit": {
+          "from": 0.0,
+          "to": 0.0,
+          "step": 0.0
+        },
+        "depositPercent": {
+          "from": 0.0,
+          "to": 0.0,
+          "step": 0.0
+        },
+        "instalmentCount": {
+          "from": 1,
+          "to": 1,
+          "step": 1
+        },
+        "loanAmount": {
+          "from": 10.0,
+          "to": 350.0
+        },
+        "productType": {
+          "code": "GOODS_DEFERRED_PAYMENT",
+          "name": "Kúp teraz, zaplať neskôr"
+        }
+      }
+    ]
+  }
 ```
 
 
