@@ -10,7 +10,11 @@ prostredníctvom služby Ahoj platby je nutné vykonať nasledujúci postup krok
 4. [Inicializáciu JavaScript objektu Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
 5. Realizovanie volania metódy [Ahoj.openApplicationIframe](openApplicationIframe), ktorej vstupom je parameter `applicationUrl` z predošlého volania. Metóda vykreslí iframe s obrazovkou obsahujúcou formulár. Zákazník v závislosti od toho ako skončí proces poskytnutia služby Ahoj platby, buď pokračuje ďalej v kontexte stránky obchodného miesta, alebo bude presmerovaný na príslušnú stránku obchodného miesta
 definovanú vo vstupných parametroch metódy [/application-url](Ahoj-API-Endpointy#Application-url) (completionUrl alebo terminationUrl).
+6. V prípade nepoužitia metódy [Ahoj.openApplicationIframe](openApplicationIframe) a otvorení Ahoj platby formulára / sprievodcu žiadosti o úver priamo v okne / záložke webového prehliadača je potrebné použiť dodatočné maskovanie jeho URL adresy pomocou nasledujúceho mechanizmu: 
 
+  - 6.1. URL adresu Ahoj platby formulára / sprievodcu žiadosti o úver (applicationUrl) získanú prostredníctvom volania metódy [/application-url](Ahoj-API-Endpointy#Application-url) je potrebné zakódovať pomocou štandardnej URLEncode() operácie (=> encodedApplicationUrl), 
+  - 6.2. Zakódovaná URL adresa je vložená ako query parameter target do maskovanej URL adresy: https://eshop.ahoj.shopping/ahoj-nakup?target=<encodedApplicationUrl> (=> redirectUrl) 
+  - 6.3. Používateľský webový prehliadač je presmerovaný na maskovanú URL adresu (redirectUrl). 
 
 #### Sekvenčný diagram zobrazenia platobných metód, vytvorenia objednávky a Ahoj žiadosti:
 [[/checkout-sequence-diagram.png]]
