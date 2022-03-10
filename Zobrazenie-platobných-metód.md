@@ -96,7 +96,8 @@ Príklad v šablónovacom jazyku [EJS](https://ejs.co/):
 ```
 
 #### Sekvenčný diagmam pre zobrazenie platobných metód na stránke košíka/pokladne
-![](../../blob/main/show-payment-methods.png)
+
+
 
 
 #### Príklad zobrazenia platobných metód na stránke košíka/pokladne
