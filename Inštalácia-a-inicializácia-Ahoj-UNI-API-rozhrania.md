@@ -15,7 +15,7 @@ Pri používaní volaní na **Ahoj API** je potrebné:
     * **Produkčné prostredie** - `BASE_URL = https://api.ahojsplatky.sk`
 * Implementácia na strane integrátora musí byť realizovaná primárne na testovacom prostredí 
 * Pre účely developmentu a testovania prosím použite nasledujúce hodnoty pre parametre
-    * Pre **Developerské prostredie**  
+    * **Developerské prostredie** - `BASE_URL = https://api.test.psws.xyz ` 
       *  `businessPlace` => `TEST_ESHOP`
       *  `eshopKey` => `1111111111aaaaaaaaaa2222`
     * **Testovacie prostredie** - `BASE_URL = https://api.pilot.ahojsplatky.sk `
