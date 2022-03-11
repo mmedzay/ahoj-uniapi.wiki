@@ -268,7 +268,7 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | customer.firstName  | meno zákazníka | string  | áno | 
 | customer.lastName  | priezvisko zákazníka | string  | áno | 
 | customer.contactInfo.email  | kontaktný e-mail zákazníka | string  | áno | 
-| customer.contactInfo.mobile  | kontaktné mobilné číslo zákazníka | string (regex: ^[1-9][0-9]{10,14}$)  | áno | 
+| customer.contactInfo.mobile  | kontaktné mobilné číslo zákazníka | string (Validačné pravidlo: [Mobilné telefónne číslo klienta](Validation_mobile))  | áno | 
 | customer.permanentAddress.street  | názov ulice z fakturačnej adresy. V prípade ak E- shop neparsuje čísla ulice, je možné ich uviesť v tomto parametri | string  | áno | 
 | customer.permanentAddress.registerNumber  | súpisné číslo domu z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.referenceNumber  | orientačné číslo domu z fakturačnej adresy | string  | áno | 
