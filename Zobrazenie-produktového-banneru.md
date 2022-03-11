@@ -7,7 +7,7 @@ Pre zobrazenie a prekreslenie produktového mini baneru služby Ahoj platby na s
 2. [Inicializáciu JavaScript objektu Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
 3. Pre vykreslenie alebo prekreslenie (pri aktualizácii ceny, aktualizácii počtu kusov, alebo pridaní doplnkových služieb) produktového mini banneru použiť metódu [Ahoj.renderProductBanner](renderProductBanner) kde v prípade ak má obchodné miesto k dispozícii produkt:
    * **Ahoj platby „o 30 dní bez navýšenia“** : je vstupom metódy suma jednotkovej ceny za tovar a všetkých doplnkových služieb zvolených Zákazníkom `goodsAndServicesPrice` a selector pozície v HTML stránke integrátora pre zobrazenie obsahu produktového mini baneru.
-   * **Ahoj platby „v 3 platbách bez navýšenia“**: je vstupom metódy výsledok kalkulácie produktu z volania [/calculation](Ahoj-API-Endpointy#Calculation) - objekt [CalculatedProduct](Type_CalculatedProduct). V prípade ak sa parametre CalculatedProduct nepodarí vypočítať, napr. kvôli nesplneniu limitov, metóda nenaplní selector.  
+   * **Ahoj platby „v 3 platbách bez navýšenia“**: je vstupom metódy výsledok kalkulácie produktu z volania [/calculation](Ahoj-API-Endpointy#Calculation) - objekt [CalculatedProduct](Type_CalculatedProduct). V prípade ak sa parametre [CalculatedProduct](Type_CalculatedProduct) nepodarí vypočítať, napr. kvôli nesplneniu limitov, metóda nenaplní selector.  
 
 ##### Príklad: Generovanie banneru produktu
 
