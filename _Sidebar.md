@@ -26,8 +26,7 @@
     * [Instalment](Type_Instalment)
     * [CheckoutPayload](Type_CheckoutPayload)
     * [PaymentMethod](Type_PaymentMethod)     
-    * [ApplicationInfo](Type_-ApplicationInfo)
-    * [Application](Type_Application)  
+    * [ApplicationInfo](Type_-ApplicationInfo) 
     * [PaymentMethodAvailability](Type_PaymentMethodAvailability) 
     * [Promotion](Type_Promotion) 
 
