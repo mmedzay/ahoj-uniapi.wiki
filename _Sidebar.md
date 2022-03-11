@@ -31,6 +31,7 @@
     * [Promotion](Type_Promotion) 
 1. Validačné pravidlá
     * [Mobilné telefónne číslo klienta](Validation_mobile)
+    * [Email klienta](Validation_email)
 
 
 
