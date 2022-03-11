@@ -21,7 +21,6 @@ Pri používaní volaní na **Ahoj API** je potrebné:
     * **Testovacie prostredie** - `BASE_URL = https://api.pilot.ahojsplatky.sk `
       *  `businessPlace` => `TEST_ESHOP`
       *  `eshopKey` => `1111111111aaaaaaaaaa2222`
-    * **Produkčné prostredie** - `BASE_URL = https://api.ahojsplatky.sk`
 
 * Každé HTTP volanie na Ahoj API musí obsahovať HTTP hlavičku (header) `API_KEY` s hodnotou daného autorizačneho kľúča.
 
