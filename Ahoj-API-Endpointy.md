@@ -276,9 +276,9 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | customer.permanentAddress.zipCode  | poštové smerovacie číslo z fakturačnej adresy (country ISO 3166-1 Alpha-2) | string  | áno | 
 | customer.permanentAddress.country.code  | 	Kód krajiny v ISO formáte (2 znaky) | string  | áno | 
 | customer.permanentAddress.country. name  | 		Názov krajiny  | string  | áno | 
-| product.promotion.depositAmount  | number | Výška akontácie v € (Default hodnota 0.00 € )  |  Áno |
-| product.promotion.instalmentCount  | number | Počet mesačných splátok z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)   |  Áno  |
-| product.promotion.code  | string | Kód akcie z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)  |  Áno |
+| product.promotion.depositAmount  |  Výška akontácie v € (Default hodnota 0.00 € )  | number  | Áno |
+| product.promotion.instalmentCount  | Počet mesačných splátok z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)   |  number  |Áno  |
+| product.promotion.code  |  Kód akcie z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)  | string  | Áno |
 | product.goodsDeliveryTypeText  | kód, prípadne názov e-shop spôsobu doručenia objednávky | string  | nie | 
 | product.goodsDeliveryAddress  | komplexný dátový typ zahŕňajúci informácie o doručovacej adrese (rozdelený do jednotlivých polí). V prípade, že nie je tento parameter vyplnený použije  sa fakturačná adresa | string  | nie | 
 | product.goodsDeliveryAddress.name  | pomenovanie miesta doručenia | string  | nie | 
