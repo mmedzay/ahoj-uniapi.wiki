@@ -273,9 +273,8 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | customer.permanentAddress.registerNumber  | súpisné číslo domu z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.referenceNumber  | orientačné číslo domu z fakturačnej adresy | string  | áno | 
 | customer.permanentAddress.city  | názov obce z fakturačnej adresy | string  | áno | 
-| customer.permanentAddress.zipCode  | poštové smerovacie číslo z fakturačnej adresy (country ISO 3166-1 Alpha-2) | string  | áno | 
-| customer.permanentAddress.country.code  | 	Kód krajiny v ISO formáte (2 znaky) | string  | áno | 
-| customer.permanentAddress.country. name  | 		Názov krajiny  | string  | áno | 
+| customer.permanentAddress.zipCode  | poštové smerovacie číslo z fakturačnej adresy  | string  | áno | 
+| customer.permanentAddress.country.code  | 	Kód krajiny fakturačnej adresy v ISO 3166-1 Alpha-2 formáte (2 znaky - napr. SK) | string  | áno | 
 | product.promotion.depositAmount  |  Výška akontácie v € (Default hodnota 0.00 € )  | number  | Áno |
 | product.promotion.instalmentCount  | Počet mesačných splátok z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)   |  number  |Áno  |
 | product.promotion.code  |  Kód akcie z objektu [`PaymentMethod`](Type_PaymentMethod), ktorý je výsledkom volania [payment-methods (GET)](Ahoj-API-Endpointy#Payment-methods)  | string  | Áno |
