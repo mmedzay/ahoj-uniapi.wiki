@@ -572,7 +572,7 @@ API_KEY: example123apikey
 ### Application-url
 `[GET] /eshop/application/{contractNumber}/application-url`
 
-Metóda slúžiaca na získanie URL linky pre zobrazenie formulára žiadosti o úver/zmluve o úvere.
+Metóda slúžiaca na získanie URL linky pre zobrazenie formulára žiadosti o úver.
 
 #### Vstupné parametre
 
