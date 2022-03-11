@@ -96,7 +96,7 @@ String signature = generateSignature("1111111111aaaaaaaaaa2222", new String[] {u
 | contractNumber  | pridelené číslo žiadosti/budúcej zmluvy (string) |  Áno |
 | orderNumber  | číslo objednávky z obchodného miesta (string) |  Áno |
 | businessPlace  | identifikátor obchodného miesta v rámci služieb produktov Ahoj platby pridelený v priebehu integrácie (string) |  Áno |
-| state  | notifikovaný stav žiadosti |  Áno |
+| state  | notifikovaný stav žiadosti (string) |  Áno |
 
 
 #### Príklad tela volania zo strany Ahoj UNI API:
