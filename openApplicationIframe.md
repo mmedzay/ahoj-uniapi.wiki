@@ -13,7 +13,7 @@ ahoj.openApplicationIframe(applicationUrl);
 
 | Poradie | Dátový typ | Popis | Povinný |
 |---------|------------|-------|-------|
-| 1. | [`string`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | URL aplikácie | Áno |
+| 1. | [`string`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | URL formulára / sprievodcu poskytnutia Ahoj platby získané prostredníctvom volania application-url (GET) - odkaz | Áno |
 
 #### Návratová hodnota
 `void`: Metóda nevracia žiadnu hodnotu.
