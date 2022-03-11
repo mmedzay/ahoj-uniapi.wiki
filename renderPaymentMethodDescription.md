@@ -39,11 +39,11 @@ Metóda na generovanie popisu platobnej metódy.
 
 #### Vstupné argumenty
 
-| Poradie |               Dátový typ          |              Popis          | Povinné |
-|:-------:|:------------------------------------------:|:------------------------:|:------------------------:|
-|    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) | Selektor, do ktorého sa vloží popis platobnej metódy  | Áno |
-|    2    |                                                 [`CheckoutPayload`](Type_CheckoutPayload)                                                 | Objekt obsahujúci údaje o generovaní platobnej metódy | Áno |
-|    3    |                                                                     `string`                                                                     |                 Kód platobnej metódy dostupný ako statická premenná: - Ahoj.PAYMENT_METHOD_CODE.ODLOZ_TO / Ahoj.PAYMENT_METHOD_CODE.ROZLOZ_TO               | Áno |
+| Poradie |                                                                    Dátový typ                                                                    |                                                                              Popis                                                                              | Povinné |
+| :-----: | :----------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----: |
+|    1    | [`DOMString`](https://developer.mozilla.org/en-US/docs/Web/API/DOMString), [`Element`](https://developer.mozilla.org/en-US/docs/Web/API/Element) |                                                      Selektor, do ktorého sa vloží popis platobnej metódy                                                       |   Áno   |
+|    2    |                                                    [`CheckoutPayload`](Type_CheckoutPayload)                                                     |                                                      Objekt obsahujúci údaje o generovaní platobnej metódy                                                      |   Áno   |
+|    3    |                                                                     `string`                                                                     | Kód platobnej metódy, dostupný napríklad ako statická premenná (uvedené v príklade), alebo ako atribút `code` v štruktúre [`PaymentMethod`](Type_PaymentMethod) |   Áno   |
 
 #### Výstupné argumenty
 `boolean`: `true` ak bol popis úspešne vygenerovaný, inak `false`
