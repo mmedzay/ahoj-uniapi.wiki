@@ -15,7 +15,7 @@ ____
 | `minGoodsItemPrice ` | `number`        | Minimálna cena tovarovej položky       |
 | `maxGoodsPrice ` | `number`        | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre existujúceho klienta       |
 | `maxGoodsPriceProspect ` | `number`        | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre nového klienta      |
-| `instalmentCount ` | `Integer`        | Rozsah hodnot pre počet splátok  (od, do, krok)    |
+| `instalmentCount ` | `Integer`        | Rozsah hodnôt pre počet splátok  (od, do, krok)    |
 | `deposit ` | `Decimal`        | Rozsah hodnôt pre výšku akontácie v € (od, do, krok)      |
 | `depositPercent ` | `Decimal`        | Rozsah hodnôt pre výšku akontácie v % (od, do, krok)      |
 | `productType ` | Objekt typu  `ProductType`     | (code - kód, name - názov, instalmentDayOfMonth - deň mesiaca predpisu druhej a ďalšej splátky úveru)     |
