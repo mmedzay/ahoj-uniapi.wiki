@@ -39,7 +39,9 @@ Pre nainštalovanie Ahoj.js je potrebné:
 ### Inicializácia Ahoj.js
 Pre inicializáciu Ahoj.js je potrebné
 * Realizovať HTTP volanie typu GET na prístupový bod [/payment-methods](Ahoj-API-Endpointy#Payment-methods) backendových služieb API Ahoj, ktorého odpoveďou je zoznam dostupných platobných metód, ako aj ich parametrov. Je dôležité, aby si integrátor implementoval cache-ovanie tohto volania (Odporúčame aspoň každú hodinu). 
-* Inicializovať JavaScript objekt Ahoj pomocou konfigurácie, ktorá zároveň obsahuje zoznam dostupných platobných metód z predošlého volania API Ahoj.
+* Inicializovať JavaScript objekt Ahoj pomocou konfigurácie, ktorá obsahuje:
+  * zoznam dostupných platobných metód z predošlého volania API Ahoj.
+  * mód prostredia: môže byť lokálne (`mode: 'local'`), testovacie (`mode: 'test'`), alebo produkčné (`mode: 'production'`)
 
 #### Diagram znázorňujúci inicializáciu Ahoj UNI API rozhrania
 [[/initialization.png]]
@@ -54,6 +56,7 @@ Pre inicializáciu Ahoj.js je potrebné
     <!--- Inicializácia Ahoj rozhrania -->
     <script>
         const configuration = {
+            mode: "test", // môže byť: "local", "test", "production"
             paymentMethods: [
                 /** Sem je potrebné vložiť pole objektov typu PaymentMethod z volania [GET] /eshop/{businessPlace}/product/payment-methods **/
             ]
