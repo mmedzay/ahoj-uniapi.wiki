@@ -29,7 +29,8 @@
     * [ApplicationInfo](Type_-ApplicationInfo) 
     * [PaymentMethodAvailability](Type_PaymentMethodAvailability) 
     * [Promotion](Type_Promotion) 
-
+1. Validačné pravidlá
+    * [Mobilné telefónne číslo klienta](Validation_mobile)
 
 
 
