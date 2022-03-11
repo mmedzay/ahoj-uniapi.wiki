@@ -12,7 +12,7 @@ ____
 | `description` | `string`        | Popis akcie.       |
 | `instalmentIntervalDays ` | `number`        | Doba predpisu prvej splátky úveru od momentu prevzatia objednávky klientom v dňoch.     |
 | `minGoodsPrice ` | `number`        | Minimálna cena financovania objednávky bez doručovacích nákladov v €       |
-| `minGoodsItemPrice ` | `number`        | Minimálna cena tovarovej položky       |
+| `minGoodsItemPrice ` | `number`        | Minimálna cena tovarovej položky v €     |
 | `maxGoodsPrice ` | `number`        | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre existujúceho klienta       |
 | `maxGoodsPriceProspect ` | `number`        | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre nového klienta      |
 | `instalmentCount ` | `Integer`        | Rozsah hodnôt pre počet splátok  (od, do, krok)    |
