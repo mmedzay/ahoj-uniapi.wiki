@@ -2,7 +2,7 @@ Pre účel zobrazenia obsahu pre platobné metódy na strane integrátora je nut
 
 
 #### Na strane servera (server-side):
-1. Ak obchodné miesto má k dispozícii produkt Ahoj platby „v 3 platbách bez navýšenia“, realizáciu HTTP volania typu POST na prístupový bod /calculation API Ahoj, ktorého odpoveďou je sada finančných parametrov bezúčelového úveru (CalculatedProduct) pre sumu jednotkovej ceny za tovar a všetkých zvolených doplnkových služieb produktu vrátane doručovacích nákladov (Suma je uvádzaná v EUR s DPH, mala by byť mapovaná v zaplatiteľnej forme - tzn. zaokrúhlená na € centy - maximálne na 2 desatinné miesta). Tento objekt neskôr používame na client-side pri vykreslení opisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj.renderPaymentMethodDescription`](renderPaymentMethodDescription)
+1. Ak obchodné miesto má k dispozícii produkt Ahoj platby „v 3 platbách bez navýšenia“, realizáciu HTTP volania typu POST na prístupový bod [calculation (POST)](Ahoj-API-Endpointy#Calculation) API Ahoj, ktorého odpoveďou je sada finančných parametrov bezúčelového úveru (CalculatedProduct) pre sumu jednotkovej ceny za tovar a všetkých zvolených doplnkových služieb produktu vrátane doručovacích nákladov (Suma je uvádzaná v EUR s DPH, mala by byť mapovaná v zaplatiteľnej forme - tzn. zaokrúhlená na € centy - maximálne na 2 desatinné miesta). Tento objekt neskôr používame na client-side pri vykreslení opisu platobnej metódy pomocou Ahoj.js metódy [`Ahoj.renderPaymentMethodDescription`](renderPaymentMethodDescription)
 
 #### Na strane klienta (client-side):
 2. [Inicializáciu JavaScript objektu Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
