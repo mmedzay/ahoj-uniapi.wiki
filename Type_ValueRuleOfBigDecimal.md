@@ -1,7 +1,7 @@
 # Dátový typ: 	ValueRuleOfBigDecimal
 ____
 
-**	ValueRuleOfBigDecimal** Zapúzdrenie pravidla pre možné hodnoty definovaných parametrov akcie.
+**ValueRuleOfBigDecimal** Zapúzdrenie pravidla pre možné hodnoty definovaných parametrov akcie.
 
 
 
