@@ -8,7 +8,7 @@ prostredníctvom služby Ahoj platby je nutné vykonať nasledujúci postup krok
 
 #### Na strane klienta (client-side):
 4. [Inicializáciu JavaScript objektu Ahoj](Inštalácia-a-inicializácia-Ahoj-UNI-API-rozhrania#inštalácia-a-inicializácia-ahojjs)
-5. Realizovanie volania metódy [Ahoj.openApplicationIframe](openApplicationIframe), ktorej vstupom je parameter `applicationUrl` z predošlého volania. Metóda vykreslí iframe s obrazovkou obsahujúcou formulár. Zákazník v závislosti od toho ako skončí proces poskytnutia služby Ahoj platby, buď pokračuje ďalej v kontexte stránky obchodného miesta, alebo bude presmerovaný na príslušnú stránku obchodného miesta
+5. Realizovanie volania metódy [Ahoj.openApplicationIframe](openApplicationIframe), ktorej vstupom je parameter [`applicationUrl`](Ahoj-API-Endpointy#Application-url) z predošlého volania. Metóda vykreslí iframe s obrazovkou obsahujúcou formulár. Zákazník v závislosti od toho ako skončí proces poskytnutia služby Ahoj platby, buď pokračuje ďalej v kontexte stránky obchodného miesta, alebo bude presmerovaný na príslušnú stránku obchodného miesta
 definovanú vo vstupných parametroch metódy [/application-url](Ahoj-API-Endpointy#Application-url) (completionUrl alebo terminationUrl).
 6. V prípade nepoužitia metódy [Ahoj.openApplicationIframe](openApplicationIframe) a otvorení Ahoj platby formulára / sprievodcu žiadosti o úver priamo v okne / záložke webového prehliadača je potrebné použiť dodatočné maskovanie jeho URL adresy pomocou nasledujúceho mechanizmu: 
 
