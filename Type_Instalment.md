@@ -1,5 +1,7 @@
 # Dátový typ: Instalment
 
+Objekt obsahuje informácie ohľadom splátky úveru.
+
 ____
 
 #### Príklad
