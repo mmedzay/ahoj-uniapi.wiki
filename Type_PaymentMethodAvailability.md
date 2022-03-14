@@ -3,7 +3,7 @@ ____
 **PaymentMethodAvailability** predstavuje dostupnosť platobnej metódy.
 
 #### Príklad 1
-Obchodné miesto má platobnú metódu k dispozícii (available = true), pričom pre danú cenu: A je k dispozícii (disabled = false), B nie je k dispozícii (desabled = true)
+Obchodné miesto má platobnú metódu k dispozícii (available = true), pričom pre danú cenu objednávky bez doručovacích nákladov: A je k dispozícii (disabled = false), B nie je k dispozícii (disabled = true)
 
 ```json
 {
