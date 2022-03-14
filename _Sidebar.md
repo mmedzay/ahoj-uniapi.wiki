@@ -29,6 +29,8 @@
     * [ApplicationInfo](Type_-ApplicationInfo) 
     * [PaymentMethodAvailability](Type_PaymentMethodAvailability) 
     * [Promotion](Type_Promotion) 
+    * [ValueRuleOfInteger](Type_ValueRuleOfInteger) 
+    * [ValueRuleOfBigDecimal](Type_ValueRuleOfBigDecimal) 
 1. Validačné pravidlá
     * [Mobilné telefónne číslo klienta](Validation_mobile)
     * [Email klienta](Validation_email)
