@@ -418,7 +418,6 @@ API_KEY: example123apikey
         "code": "SK",
         "name": "Slovakia"
       },
-      "name": "My address",
       "referenceNumber": "56",
       "registerNumber": "12345",
       "street": "Hviezdoslavova",
