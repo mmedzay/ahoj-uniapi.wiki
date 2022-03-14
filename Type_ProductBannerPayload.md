@@ -22,7 +22,7 @@ ____
 
 #### Parametre
 
-| Názov                   | Dátový typ                                  | Popis                         |
-|-------------------------|---------------------------------------------|-------------------------------|
-| `goodsAndServicesPrice` | `number`                                    | Suma jednotkovej ceny za tovar a všetkých doplnkových služieb zvolených Zákazníkom. Suma je uvádzaná v EUR s DPH. (Max 2 desatinné miesta - zaokrúhlené na centy)        |
-| `calculatedProduct`     | [`CalculatedProduct`](Type_CalculatedProduct) | Výsledok kalkulácie produktu. |
+| Názov                   | Dátový typ                                    | Popis                                                                                                                                                             |
+| ----------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `goodsAndServicesPrice` | `number`                                      | Suma jednotkovej ceny za tovar a všetkých doplnkových služieb zvolených Zákazníkom. Suma je uvádzaná v EUR s DPH. (Max 2 desatinné miesta - zaokrúhlené na centy) |
+| `calculatedProduct`     | [`CalculatedProduct`](Type_CalculatedProduct) | Výsledok kalkulácie parametrov Ahoj platby.                                                                                                                       |
