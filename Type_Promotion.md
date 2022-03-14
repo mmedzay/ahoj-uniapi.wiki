@@ -5,20 +5,20 @@ ____
 
 #### Parametre
 
-| Názov                   | Dátový typ                                  | Popis                         |
-|-------------------------|---------------------------------------------|-------------------------------|
-| `code` | `string`        | Kód akcie.       |
-| `name` | `string`        | 	Názov akcie.       |
-| `description` | `string`        | Popis akcie.       |
-| `instalmentIntervalDays ` | `number`        | Doba predpisu prvej splátky úveru od momentu prevzatia objednávky klientom v dňoch.     |
-| `minGoodsPrice ` | `number`        | Minimálna cena financovania objednávky bez doručovacích nákladov v €       |
-| `minGoodsItemPrice ` | `number`        | Minimálna cena tovarovej položky v €     |
-| `maxGoodsPrice ` | `number`        | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre existujúceho klienta       |
-| `maxGoodsPriceProspect ` | `number`        | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre nového klienta      |
-| `instalmentCount ` | `Integer`        | Rozsah hodnôt pre počet splátok  (od, do, krok)    |
-| `deposit ` | `Decimal`        | Rozsah hodnôt pre výšku akontácie v € (od, do, krok)      |
-| `depositPercent ` | `Decimal`        | Rozsah hodnôt pre výšku akontácie v % (od, do, krok)      |
-| `productType ` | Objekt typu  `ProductType`     | (code - kód, name - názov, instalmentDayOfMonth - deň mesiaca predpisu druhej a ďalšej splátky úveru)     |
+| Názov                     | Dátový typ                 | Popis                                                                                                 |
+| ------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `code`                    | `string`                   | Kód akcie.                                                                                            |
+| `name`                    | `string`                   | Názov akcie.                                                                                          |
+| `description`             | `string`                   | Popis akcie.                                                                                          |
+| `instalmentIntervalDays ` | `number`                   | Doba predpisu prvej splátky úveru od momentu prevzatia objednávky klientom v dňoch.                   |
+| `minGoodsPrice `          | `number`                   | Minimálna cena financovania objednávky bez doručovacích nákladov v €                                  |
+| `minGoodsItemPrice `      | `number`                   | Minimálna cena tovarovej položky v €                                                                  |
+| `maxGoodsPrice `          | `number`                   | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre existujúceho klienta         |
+| `maxGoodsPriceProspect `  | `number`                   | Maximálna cena financovania objednávky bez doručovacích nákladov v € pre nového klienta               |
+| `instalmentCount `        | `	ValueRuleOfInteger`                  | Rozsah hodnôt pre počet splátok  (od, do, krok)                                                       |
+| `deposit `                | `ValueRuleOfBigDecimal`                  | Rozsah hodnôt pre výšku akontácie v € (od, do, krok)                                                  |
+| `depositPercent `         | `ValueRuleOfBigDecimal`                  | Rozsah hodnôt pre výšku akontácie v % (od, do, krok)                                                  |
+| `productType `            | Objekt typu  `ProductType` | (code - kód, name - názov, instalmentDayOfMonth - deň mesiaca predpisu druhej a ďalšej splátky úveru) |
 
 #### Príklad
 ```json
