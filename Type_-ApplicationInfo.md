@@ -103,22 +103,23 @@ ____
 
 #### Parametre
 
-| Názov               | Dátový typ | Popis             |
-|---------------------|:----------:|:------------------|
-| businessPlace              |  `string `  | Kód predajného miesta podľa Ahoj konvencie.             |
-| contractNumber |  `string `  | Číslo zmluvy resp. žiadosti, v skoršej fáze spracovania. |
-| orderNumber     |  `string `  | Číslo eshop objednávky.    |
-| product              |  `Product`  | Trieda reprezentuje základné údaje finančného produktu. Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov produktu. Obsahuje aj vypočítané údaje úveru (výška splátky, počet splátok..), predmet financovania (tovary, služby, doprava) a vybrané údaje klienta.            |
-| state              |  `ContractState `  | Vymenovaný zoznam stavovzmluvy resp. žiadosti, v skoršej fáze spracovania žiadostí .          |
+| Názov          |    Dátový typ    | Popis                                                                                                                                                   |
+| -------------- | :--------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| businessPlace  |    `string `     | Kód predajného miesta podľa Ahoj konvencie.                                                                                                             |
+| contractNumber |    `string `     | Číslo zmluvy resp. žiadosti, v skoršej fáze spracovania.                                                                                                |
+| orderNumber    |    `string `     | Číslo eshop objednávky.                                                                                                                                 |
+| product        |    `Product`     | Obsahuje produktové nastavenia akcie, vypočítané parametre úveru (výška splátky, počet splátok, ...), predmet financovania (tovary, služby, doručenie). |
+| state          | `ContractState ` | Vymenovaný zoznam stavovzmluvy resp. žiadosti, v skoršej fáze spracovania žiadostí .                                                                    |
+| customer       |    `Customer`    | Obsahuje vybrané údaje (osobné, kontaktné, adresné, ...) klienta.                                                                                       |
 
-| Hodnota `contractState`  | Popis |  Ukončenie procesu | Akcia integrátora |
-|:-------|:------|:------|:------|
-| DRAFT  | Rozpracovaná - Spracováva sa Ahoj platba | nie | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi |
-| SENT  | Odoslaná - Spracováva sa Ahoj platba | nie | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi |
-| APPROVED  | Schválená žiadosť - Spracováva sa Ahoj platba (klientom ešte nepodpísaná zmluva o úvere) | nie |  Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi (tovar nie je možné ešte expedovať) |
-| REJECTED  | Zamietnutá - Ahoj platba  | áno | Ponuka iného spôsobu platby klientovi |
-| DELETED  | Zmazaná - Ahoj platba | áno | Ponuka iného spôsobu platby klientovi |
-| CANCELLED  | Zrušená - Ahoj platba | áno | Ponuka iného spôsobu platby klientovi |
-| SIGNED  | Podpísaná - Potvrdená Ahoj platba | áno | Expedovať tovar |
+| Hodnota `contractState` | Popis                                                                                    | Ukončenie procesu | Akcia integrátora                                                                                  |
+| :---------------------- | :--------------------------------------------------------------------------------------- | :---------------- | :------------------------------------------------------------------------------------------------- |
+| DRAFT                   | Rozpracovaná - Spracováva sa Ahoj platba                                                 | nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi                                     |
+| SENT                    | Odoslaná - Spracováva sa Ahoj platba                                                     | nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi                                     |
+| APPROVED                | Schválená žiadosť - Spracováva sa Ahoj platba (klientom ešte nepodpísaná zmluva o úvere) | nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi (tovar nie je možné ešte expedovať) |
+| REJECTED                | Zamietnutá - Ahoj platba                                                                 | áno               | Ponuka iného spôsobu platby klientovi                                                              |
+| DELETED                 | Zmazaná - Ahoj platba                                                                    | áno               | Ponuka iného spôsobu platby klientovi                                                              |
+| CANCELLED               | Zrušená - Ahoj platba                                                                    | áno               | Ponuka iného spôsobu platby klientovi                                                              |
+| SIGNED                  | Podpísaná - Potvrdená Ahoj platba                                                        | áno               | Expedovať tovar                                                                                    |
 
 
