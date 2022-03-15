@@ -13,7 +13,7 @@ definovanú vo vstupných parametroch metódy [/application-url](Ahoj-API-Endpoi
 6. V prípade nepoužitia metódy [Ahoj.openApplicationIframe](openApplicationIframe) a otvorení Ahoj platby formulára / sprievodcu žiadosti o úver priamo v okne / záložke webového prehliadača je potrebné použiť dodatočné maskovanie jeho URL adresy pomocou nasledujúceho mechanizmu: 
 
   - 6.1. URL adresu Ahoj platby formulára / sprievodcu žiadosti o úver (applicationUrl) získanú prostredníctvom volania metódy [/application-url](Ahoj-API-Endpointy#Application-url) je potrebné zakódovať pomocou štandardnej URLEncode() operácie (=> encodedApplicationUrl), 
-  - 6.2. Zakódovaná URL adresa je vložená ako query parameter target do maskovanej URL adresy: https://eshop.ahoj.shopping/ahoj-nakup?target=<encodedApplicationUrl> (=> redirectUrl) 
+  - 6.2. Zakódovaná URL adresa je vložená ako query parameter target do maskovanej URL adresy: `https://eshop.ahoj.shopping/ahoj-nakup?target=<encodedApplicationUrl>` (=> redirectUrl) 
   - 6.3. Používateľský webový prehliadač je presmerovaný na maskovanú URL adresu (redirectUrl). 
 
 #### Sekvenčný diagram zobrazenia platobných metód, vytvorenia objednávky a Ahoj žiadosti:
