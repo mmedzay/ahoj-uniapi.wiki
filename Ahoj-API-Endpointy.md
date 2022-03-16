@@ -327,9 +327,9 @@ API_KEY: example123apikey
 {
   "product": {
     "depositAmount" : 0,
-    "instalmentCount" : 24,
+    "instalmentCount" : 1,
     "promotion": {
-      "code": "GL_CLASSIC_D0P_MPD3M",
+      "code": "DP_DEFER_IT",
     },
     "goods": [
       {
