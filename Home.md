@@ -47,10 +47,16 @@ Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prost
     * [Instalment](Type_Instalment)
     * [CheckoutPayload](Type_CheckoutPayload)
     * [PaymentMethod](Type_PaymentMethod)     
-    * [ApplicationInfo](Type_-ApplicationInfo)
-    * [Application](Type_Application)  
+    * [ApplicationInfo](Type_-ApplicationInfo) 
     * [PaymentMethodAvailability](Type_PaymentMethodAvailability) 
     * [Promotion](Type_Promotion) 
+    * [ValueRuleOfInteger](Type_ValueRuleOfInteger) 
+    * [ValueRuleOfBigDecimal](Type_ValueRuleOfBigDecimal) 
+1. Validačné pravidlá
+    * [Mobilné telefónne číslo klienta](Validation_mobile)
+    * [Email klienta](Validation_email)
+
+
 
 
 
