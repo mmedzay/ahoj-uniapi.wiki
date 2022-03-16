@@ -151,7 +151,7 @@ Metóda slúži na výpočet plnej sady finančných parametrov úveru bez navý
 |    API_KEY    | header | Autorizačný kľúč predajného miesta                   | Áno     |
 | businessPlace |  path  | Identifikátor pre predajné miesto služby Ahoj platby | Áno     |
 
-#### Telo volania (Vstupné parametre pre výpočet bezúčelového úveru)
+#### Telo volania (Vstupné parametre pre výpočet bezúročného úveru)
 Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov produktu.
 
 |       Názov        |  Typ   | Popis                                                                                                                                                           | Povinný |
