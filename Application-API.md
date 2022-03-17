@@ -48,7 +48,7 @@ doplnkových služieb k tovarom a poplatkami spojenými s doručením tovaru. Sl
 | product.goods[].id  | jednoznačný identifikátor tovaru na E-shope | string  | áno | 
 | product.goods[].codeText[]  | kód alebo viaceré kódy tovaru - EAN, ISBN, ISSN | string []  | nie | 
 | product.goods[].typeText  | zrozumiteľný kód, názov, prípadne identifikátor typu tovarovej položky - tovar, služba, prepravné náklady,  darčeková poukážka, zľavový kupón, objemová zľava,  nešpecifikovaná položka a pod. | string  | nie | 
-| product.goods[].commodityText[]  | kategórie tovaru | string []  | nie | 
+| product.goods[].commodityText  | kategórie tovaru | string []  | nie | 
 | product.goods[].nonMaterial  | informácia o tom či je produkt nehmotný/virtuálny napr. nákupná poukážka, SW licencia a iné | (boolean - hodnota „true“ ak je produkt nehmotný/virtuálny, inak „false“)  | nie | 
 | product.goods[].count  | počet objednaných kusov toho istého typu tovaru | integer number  | áno | 
 | product.goods[].additionalServices[]  | komplexný dátový typ zahŕňajúci informácie o doplnkových službách k tovaru (rozdelený do jednotlivých polí) |   | nie | 
