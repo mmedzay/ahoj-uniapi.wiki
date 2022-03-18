@@ -401,7 +401,7 @@ API_KEY: example123apikey
   "orderNumber": "ade52117-3d33-4eb0-bf4a-4c9d8087920b",
   "notificationCallbackUrl": "http://localhost:3000/notification",
   "salesChannel": "ESHOP",
-  "eshopWeb": "TEST_ESHOP"
+  "eshopWeb": "www.eshop.sk"
 }
 ```
 
