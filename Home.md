@@ -4,15 +4,14 @@ Tento dokument slúži ako podklad pre platformovo nezávislú integráciu regis
 ## Definícia pojmov a skratiek ##
 | Skratka | Popis |
 |:-------:|:---------|
-| Poskytovateľ  | Poskytovateľom produktov Ahoj platby je Ahoj, a. s | 
-| Ahoj platby “Kúp teraz, zaplať neskôr”  | Súbor komerčných produktov Ahoj platby, poskytovaných spoločnosťou Ahoj, a. s. | 
-| Ahoj platby „o 30 dní bez navýšenia“  |  Produkt zo súboru komerčných produktov Ahoj platby | 
-| Ahoj platby „v 3 platbách bez navýšenia“  |  Produkt zo súboru komerčných produktov Ahoj platby | 
+| Poskytovateľ  | Poskytovateľ je spoločnosť Ahoj, a.s., ktorá prevádzkuje Ahoj platby a zabezpečuje financovanie klientov pre spolupracujúce e-shopy. | 
+| Ahoj platby “Kúp teraz, zaplať neskôr”  | Portfólio odložených bezúročných platieb v Ahoj nazývaných „Kúp teraz, zaplať neskôr“, kde klient platí až po doručení tovaru podľa toho, aký produkt si zvolí. | 
+| Ahoj platby „o 30 dní bez navýšenia“  |  Jeden z produktov portfólia | 
+| Ahoj platby „v 3 platbách bez navýšenia“  |  Jeden z produktov portfólia | 
 | API Ahoj  | Application Programming Interface – aplikačné programové REST rozhranie back-endových služieb Ahoj|
-| Integrátor  | Prevádzkovateľ obchodného miesta, ktorý realizuje integráciu s Ahoj UNI API rozhraním |
-| Klient  | Osoba, ktorá využíva Ahoj platby. Má aktívny účet Ahoj zóny |
-| Zákazník  | Osoba, ktorá využíva služby Obchodníka / Obchodného miesta. |
-| Obchodné miesto | Elektronická služba spostredkujúca Ahoj platby |
+| Integrátor  | Prevádzkovateľ e-shopu, alebo IT firma, ktorá realizuje integráciu s Ahoj UNI API rozhraním |
+| Klient / Zákazník  | Osoba, ktorá pri nakúpe v e-shope využila Ahoj platbu |
+| Obchodné miesto | E-shop, ktorý ponúka na svojom webe Ahoj platby |
 | Ahoj.js  | Ahoj JavaScript-ová knižnica |
 
 Pod integráciou Ahoj UNI API rozhrania rozumieme definovanie technických prostriedkov na výmenu informácií medzi Ahoj API, Ahoj.js knižnicou a obchodným miestom za účelom realizácie poskytnutia služby Ahoj platby “Kúp teraz, zaplať neskôr”. Technicky je integrácia realizovaná kombináciou volaní na API Ahoj a použitím JavaScript knižnice Ahoj.js na client site strane integrátora.
