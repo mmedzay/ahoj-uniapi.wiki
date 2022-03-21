@@ -114,12 +114,12 @@ ____
 
 | Hodnota `contractState` | Popis                                                                                    | Ukončenie procesu | Akcia integrátora                                                                                  |
 | :---------------------- | :--------------------------------------------------------------------------------------- | :---------------- | :------------------------------------------------------------------------------------------------- |
-| DRAFT                   | Rozpracovaná - Spracováva sa Ahoj platba                                                 | nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi                                     |
-| SENT                    | Odoslaná - Spracováva sa Ahoj platba                                                     | nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi                                     |
-| APPROVED                | Schválená žiadosť - Spracováva sa Ahoj platba (klientom ešte nepodpísaná zmluva o úvere) | nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi (tovar nie je možné ešte expedovať) |
-| REJECTED                | Zamietnutá - Ahoj platba                                                                 | áno               | Ponuka iného spôsobu platby klientovi                                                              |
-| DELETED                 | Zmazaná - Ahoj platba                                                                    | áno               | Ponuka iného spôsobu platby klientovi                                                              |
-| CANCELLED               | Zrušená - Ahoj platba                                                                    | áno               | Ponuka iného spôsobu platby klientovi                                                              |
-| SIGNED                  | Podpísaná - Potvrdená Ahoj platba                                                        | áno               | Expedovať tovar                                                                                    |
+| DRAFT                   | Rozpracovaná - Spracováva sa Ahoj platba                                                 | Nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi                                     |
+| SENT                    | Odoslaná - Spracováva sa Ahoj platba                                                     | Nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi                                     |
+| APPROVED                | Schválená žiadosť - Spracováva sa Ahoj platba (klientom ešte nepodpísaná zmluva o úvere) | Nie               | Počkať na dokončenie procesu poskytnutia Ahoj platby klientovi (tovar nie je možné ešte expedovať) |
+| REJECTED                | Zamietnutá - Ahoj platba                                                                 | Áno               | Ponuka iného spôsobu platby klientovi                                                              |
+| DELETED                 | Zmazaná - Ahoj platba                                                                    | Áno               | Ponuka iného spôsobu platby klientovi                                                              |
+| CANCELLED               | Zrušená - Ahoj platba                                                                    | Áno               | Ponuka iného spôsobu platby klientovi                                                              |
+| SIGNED                  | Podpísaná - Potvrdená Ahoj platba                                                        | Áno               | Expedovať tovar                                                                                    |
 
 
