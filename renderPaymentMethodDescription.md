@@ -29,6 +29,7 @@ Metóda na generovanie popisu platobnej metódy.
 
     const odlozToCheckoutPayload = {
         goodsAndServicesPrice: 123.45,  /** cena tovarov a služieb vrátane doručovacích nákladov  **/
+        goodsDeliveryCosts: 4.90,
         calculatedProduct: null // produkt Ahoj platby „o 30 dní bez navýšenia výsledok kalkulácie nepoužíva,
     }
 
