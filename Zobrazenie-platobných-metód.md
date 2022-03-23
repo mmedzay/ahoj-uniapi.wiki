@@ -42,6 +42,7 @@ Príklad v šablónovacom jazyku [EJS](https://ejs.co/):
     // Objekt potrebný na vygenerovanie popisu platobnej metódy
     const checkoutPayload = {
         goodsAndServicesPrice: 123.45,
+        goodsDeliveryPrice: 4.90,
         calculatedProduct: {
             /** Tu bude výsledok kalkulácie produktu **/
         }
