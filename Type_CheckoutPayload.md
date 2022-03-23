@@ -20,7 +20,7 @@ ____
 | Názov                   | Dátový typ                                  | Popis                                                                          | Povinný                                                    |
 | ----------------------- | ------------------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------------------- |
 | `goodsAndServicesPrice` | `number`                                    | Celková cena objednávky (s DPH) bez dopravných nákladov, zaokrúhlená na centy. | áno      
-| `goodsDeliveryCosts ` | `number`                                    | Cena nákladov na dopravu tovaru v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov | nie                                                   |
+| `goodsDeliveryCosts ` | `number`                                    | Cena nákladov na dopravu tovaru v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov | áno                                                   |
 | `calculatedProduct`     | [CalculatedProduct](Type_CalculatedProduct) | Výsledok kalkulácie parametrov Ahoj platby.                                    | nie (Pre Ahoj platby „v 3 platbách bez navýšenia“ povinný) |
 | `disabled`              | `boolean`                                   | Má byť popis platobnej metódy deaktivovaný? (true = Áno, deaktivovaný)         | nie                                                        |
  
