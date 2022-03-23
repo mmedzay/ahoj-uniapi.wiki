@@ -21,7 +21,7 @@ Metóda na generovanie popisu platobnej metódy.
 
     // Objekt obsahujúci údaje o generovaní platobnej metódy
     const rozlozToCheckoutPayload = {
-        goodsAndServicesPrice: 123.45, /** cena tovarov a služieb bez doručovacích nákladov  **/
+        goodsAndServicesPrice: 123.45, /** Cena tovarov a služieb bez doručovacích nákladov  **/
         goodsDeliveryCosts: 4.90, /** Cena nákladov na dopravu tovaru v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov **/
         calculatedProduct: {
             /** tu bude výsledok kalkulácie produktu Ahoj platby „v 3 platbách bez navýšenia“, získaný prostredníctvom volania API metódy [POST] /eshop/{businessPlace}/calculation  **/
@@ -29,7 +29,7 @@ Metóda na generovanie popisu platobnej metódy.
     }
 
     const odlozToCheckoutPayload = {
-        goodsAndServicesPrice: 123.45,  /** cena tovarov a služieb bez doručovacích nákladov  **/
+        goodsAndServicesPrice: 123.45,  /** Cena tovarov a služieb bez doručovacích nákladov  **/
         goodsDeliveryCosts: 4.90, /** Cena nákladov na dopravu tovaru v EUR s DPH zaokrúhlená na € centy (najviac 2 desatinné miesta), v ktorej sú zohľadnené všetky poskytnuté zľavy vrátane zľavových kupónov **/
         calculatedProduct: null // produkt Ahoj platby „o 30 dní bez navýšenia výsledok kalkulácie nepoužíva,
     }
