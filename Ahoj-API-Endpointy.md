@@ -164,7 +164,7 @@ Ide primárne o vstupné údaje potrebné pre výpočet ďalších parametrov pr
 
 
 #### Návratová hodnota
-[`CalculatedProduct`](https://github.com/mmedzay/ahoj-uniapi/wiki/Type_CalculatedProduct): Objekt reprezentuje finančné parametre pre zvolený produkt Ahoj platby. Ide o rozšírenie triedy Produktu o parametre, ktoré sú výstupom kalkulácie.
+[`CalculatedProduct`](Type_CalculatedProduct): Objekt reprezentuje finančné parametre pre zvolený produkt Ahoj platby. Ide o rozšírenie triedy Produktu o parametre, ktoré sú výstupom kalkulácie.
 
 
 #### Príklad volania:
