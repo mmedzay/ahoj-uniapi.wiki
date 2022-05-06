@@ -399,6 +399,7 @@ API_KEY: example123apikey
   },
   "businessPlace": "TEST_ESHOP",
   "eshopRegisteredCustomer": false,
+  "eshopCustomerOrderCount": 2,
   "orderNumber": "ade52117-3d33-4eb0-bf4a-4c9d8087920b",
   "notificationCallbackUrl": "http://localhost:3000/notification",
   "salesChannel": "ESHOP",
